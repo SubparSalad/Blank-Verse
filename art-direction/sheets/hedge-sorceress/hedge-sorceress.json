@@ -1,0 +1,131 @@
+{
+ "name": "Hedge Sorceress",
+ "cell": [
+  320,
+  240
+ ],
+ "ground_point": [
+  168,
+  22
+ ],
+ "faces": "left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Idle",
+   "detail": "the book reads itself",
+   "frames": [
+    "01_idle_1.png",
+    "01_idle_2.png",
+    "01_idle_3.png",
+    "01_idle_4.png"
+   ],
+   "times": "16 14 20 14"
+  },
+  {
+   "row": 1,
+   "name": "Walk",
+   "detail": "",
+   "frames": [
+    "02_walk_1.png",
+    "02_walk_2.png",
+    "02_walk_3.png",
+    "02_walk_4.png",
+    "02_walk_5.png",
+    "02_walk_6.png"
+   ],
+   "times": "10 10 10 10 10 10"
+  },
+  {
+   "row": 2,
+   "name": "Warning 1",
+   "detail": "the crystal brightens",
+   "frames": [
+    "03_warning_1_1.png",
+    "03_warning_1_2.png",
+    "03_warning_1_3.png"
+   ],
+   "times": "10 10 20"
+  },
+  {
+   "row": 3,
+   "name": "Attack 1",
+   "detail": "throws the light (the bolt is an effect)",
+   "frames": [
+    "04_attack_1_1.png",
+    "04_attack_1_2.png",
+    "04_attack_1_3.png",
+    "04_attack_1_4.png"
+   ],
+   "times": "4 18 12 14"
+  },
+  {
+   "row": 4,
+   "name": "Warning 2",
+   "detail": "the book rises and sheds pages",
+   "frames": [
+    "05_warning_2_1.png",
+    "05_warning_2_2.png",
+    "05_warning_2_3.png"
+   ],
+   "times": "10 10 20"
+  },
+  {
+   "row": 5,
+   "name": "Attack 2",
+   "detail": "sends the pages (the storm of them is an effect)",
+   "frames": [
+    "06_attack_2_1.png",
+    "06_attack_2_2.png",
+    "06_attack_2_3.png",
+    "06_attack_2_4.png"
+   ],
+   "times": "4 10 16 14"
+  },
+  {
+   "row": 6,
+   "name": "Hit",
+   "detail": "high and low",
+   "frames": [
+    "07_hit_1.png",
+    "07_hit_2.png"
+   ],
+   "times": "28 28"
+  },
+  {
+   "row": 7,
+   "name": "Held in time",
+   "detail": "",
+   "frames": [
+    "08_held_in_time_1.png"
+   ],
+   "times": "hold"
+  },
+  {
+   "row": 8,
+   "name": "Staggered",
+   "detail": "hat over her eyes",
+   "frames": [
+    "09_staggered_1.png",
+    "09_staggered_2.png"
+   ],
+   "times": "18 18"
+  },
+  {
+   "row": 9,
+   "name": "Defeated",
+   "detail": "shuts the book and hands it over",
+   "frames": [
+    "10_defeated_1.png",
+    "10_defeated_2.png",
+    "10_defeated_3.png",
+    "10_defeated_4.png"
+   ],
+   "times": "10 20 16 hold"
+  }
+ ],
+ "title": "Hedge Sorceress",
+ "sub": "New foe, fits any story. First pass, free method. # drawings.",
+ "spoiler": null
+}

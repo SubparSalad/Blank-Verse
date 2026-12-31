@@ -1,0 +1,145 @@
+{
+ "name": "Hutch rabbit",
+ "cell": [
+  64,
+  56
+ ],
+ "foot": [
+  30,
+  46
+ ],
+ "coats": [
+  "grey",
+  "white",
+  "banded",
+  "sandy"
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Sits down",
+   "frames": 3,
+   "times": "40 40 6"
+  },
+  {
+   "row": 1,
+   "name": "Sits side",
+   "frames": 3,
+   "times": "40 40 6"
+  },
+  {
+   "row": 2,
+   "name": "Sits up",
+   "frames": 2,
+   "times": "40 40"
+  },
+  {
+   "row": 3,
+   "name": "Hops down",
+   "frames": 4,
+   "times": "6 5 7 6"
+  },
+  {
+   "row": 4,
+   "name": "Hops side",
+   "frames": 4,
+   "times": "6 5 7 6"
+  },
+  {
+   "row": 5,
+   "name": "Hops up",
+   "frames": 4,
+   "times": "6 5 7 6"
+  },
+  {
+   "row": 6,
+   "name": "Bolts",
+   "frames": 4,
+   "times": "3 3 4 3"
+  },
+  {
+   "row": 7,
+   "name": "Twitches its nose",
+   "frames": 4,
+   "times": "5 5 5 20"
+  },
+  {
+   "row": 8,
+   "name": "Stands up to look",
+   "frames": 4,
+   "times": "8 24 24 24"
+  },
+  {
+   "row": 9,
+   "name": "Turns one ear",
+   "frames": 3,
+   "times": "18 18 24"
+  },
+  {
+   "row": 10,
+   "name": "Washes its face",
+   "frames": 3,
+   "times": "7 7 10"
+  },
+  {
+   "row": 11,
+   "name": "Combs an ear",
+   "frames": 2,
+   "times": "9 9"
+  },
+  {
+   "row": 12,
+   "name": "Nibbles a leaf",
+   "frames": 3,
+   "times": "6 6 12"
+  },
+  {
+   "row": 13,
+   "name": "Eats a carrot",
+   "frames": 3,
+   "times": "8 8 16"
+  },
+  {
+   "row": 14,
+   "name": "Thumps",
+   "frames": 3,
+   "times": "6 6 30"
+  },
+  {
+   "row": 15,
+   "name": "Jumps and twists",
+   "frames": 4,
+   "times": "6 7 8 7"
+  },
+  {
+   "row": 16,
+   "name": "Flattens",
+   "frames": 2,
+   "times": "30 30"
+  },
+  {
+   "row": 17,
+   "name": "Loaf",
+   "frames": 3,
+   "times": "20 20 30"
+  },
+  {
+   "row": 18,
+   "name": "Stretches out",
+   "frames": 2,
+   "times": "40 24"
+  },
+  {
+   "row": 19,
+   "name": "Asleep",
+   "frames": 2,
+   "times": "56 56"
+  },
+  {
+   "row": 20,
+   "name": "Held in time",
+   "frames": 1,
+   "times": "hold"
+  }
+ ]
+}

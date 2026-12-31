@@ -1,0 +1,56 @@
+rate 300
+skip 1
+opt control 2
+new
+set ch 3
+set st 30
+set canhold
+set ch1hold
+set joinzen
+set joinbri
+party caz,sev,zen,bri 20
+room solanterre 6 15.6
+until 60 st=31
+until 40 free
+print arrived
+go 11,5.2
+until 200 joineva
+until 90 free
+print prince
+use ferryman
+until 90 st=33
+until 60 free
+print wave foot
+door wave2
+until 20 free
+use wave_turn
+until 20 free
+use wave_bubble
+until 20 free
+door wavepool
+until 20 free
+go 7,8
+until 400 brinedone
+until 60 free
+print brine
+door logcabin
+until 20 free
+go 8,5.6
+until 300 fest
+until 60 free
+print festival
+wait 1
+wait 1
+use torqf
+until 20 free
+go 11,5
+until 300 st=36
+until 60 free
+print the wick
+use wick_plaque
+until 20 free
+go 15,.5
+until 400 ch>=4
+until 60 free
+print chapter 3 done
+quit

@@ -1,0 +1,123 @@
+// Chapter 1 Asides. A Graver starts each one; stand still and they talk, walk on and they stop.
+== aside_sand if st<14 left1
+GALLIARD: Caz. Is it all like this?
+CAZ: All like what?
+GALLIARD: Flat, with nobody shouting at it.
+@pose me think
+CAZ: It’s a road, Galliard.
+GALLIARD: I don’t care for it. Where does the sea go?
+@pose me point
+CAZ: It’s behind us. It’s still there.
+GALLIARD: Check, would you? Every so often.
+== aside_hat if st<14 left1
+GALLIARD: I had a hat, you know. When I was a man.
+CAZ/open: You never said!
+GALLIARD: It has only just come back to me. It had a brim.
+@pose me nod
+CAZ: That’s most hats.
+GALLIARD: It was very much the hat for it.
+CAZ: For what?
+GALLIARD: ...No. It’s gone. But I remember I looked splendid.
+== aside_goats if st<14 left1 battles>=6
+GALLIARD: Were we rude to that crab?
+CAZ: It started it.
+GALLIARD: It was in its own house. We walked through the wall.
+@pose me slump
+CAZ: ...I’ll go round the next one.
+GALLIARD: Tell it I said sorry. Tell it I was asleep.
+== aside_pie if haspie
+GALLIARD: What does it smell like?
+CAZ: Bay leaf. Onions. The crust’s gone a bit dark on one side.
+GALLIARD: Which side?
+@pose me hips
+CAZ: The good side.
+GALLIARD: You could eat a corner.
+CAZ: It’s round.
+GALLIARD: You could make a corner.
+@pose me shake
+CAZ: She’d count.
+== aside_foot if ch1arrest st<15
+GALLIARD: Go on. Say it.
+CAZ: I wasn’t going to say anything.
+GALLIARD: You have looked at that ankle eleven times.
+@pose me reach
+CAZ: They used square rivets, Galliard! Square ones! You’d have to turn every hole by hand!
+GALLIARD: And do we like that?
+CAZ: Nobody’s ever been so careful about a foot!
+== aside_drums if ch1hold
+GALLIARD: Caz, when there’s a fight, do you hear drums?
+@pose me think
+CAZ: What sort of drums?
+GALLIARD: Quick ones. And a fiddle. They stop when we stop.
+OTTOLINE: I thought that was me!
+SEVERINE: There are no drums.
+GALLIARD: You were tapping your foot, officer.
+@wait 1
+SEVERINE: It is a brisk way to stand.
+== aside_nine if ch1hold st<17
+OTTOLINE: Nine of these, dear? You’ve taken nine to bits?
+@pose me nod
+CAZ: Nine and a half. One fell in the sea while I was at lunch.
+SEVERINE: What was inside them?
+CAZ: Springs, mostly. Birds’ nests. Once there was a boot.
+SEVERINE: Whose boot?
+@pose me -
+CAZ: I never thought to ask. I put it on the shelf. It’s still there.
+== aside_up if ch1shin st<17
+GALLIARD: How high are we now?
+CAZ: Not very.
+GALLIARD: That was your voice for very.
+@pose me shake
+CAZ: It’s about four houses.
+GALLIARD: On top of each other?
+OTTOLINE: Look at the ceiling, darling. I always look at the ceiling.
+GALLIARD: The ceiling is going up and down!
+== aside_jam if ch1mess st<17
+@pose me think
+CAZ: The one by the stove. With the plate.
+SEVERINE: The cook.
+CAZ: He’s got to catch it. When he wakes up. Somebody ought to tell him he’s got to catch it.
+@wait 1
+SEVERINE: I will put a cushion there.
+CAZ: Will you?
+SEVERINE: I will put it in the report. Then I will put a cushion there.
+== aside_rules if ch1hold
+OTTOLINE: Severine has a joke, you know.
+SEVERINE: Ottoline.
+CAZ/open: Has she? What is it?
+OTTOLINE: She’s been working on it for two years. It’s about a duck.
+@pose me laugh
+GALLIARD: I like it already.
+SEVERINE: It is not ready.
+== aside_brask if st>=17 st<18
+GALLIARD: He asked who won.
+CAZ: Yes.
+GALLIARD: I was there, Caz. I was a hero. It’s the one thing I’m sure of.
+@pose me think
+CAZ: So who did win?
+GALLIARD: ...I keep looking for that bit. It’s like the stair that isn’t there.
+== aside_turnip if st>=17
+SEVERINE: He commanded the largest walker ever built.
+CAZ: And now he’s got a stall.
+SEVERINE: He has arranged the turnips by rank.
+@pose me hips
+CAZ: Which one’s the captain?
+SEVERINE: The one at the back. He says it leads from there.
+OTTOLINE: She bought four, dear. She’s told nobody.
+== aside_tansy if ch1milk
+GALLIARD: I felt it go, Caz. The little Rest. It was like putting down a bucket.
+CAZ: Did it hurt?
+GALLIARD: No. It said thank you. Things don’t, as a rule.
+@pose me nod
+CAZ: Mum’s is bigger.
+GALLIARD: Mum’s is bigger. So we’ll need to be bigger as well.
+== aside_tape if ch1milk
+OTTOLINE: The Warden cried, darling. You can say it out loud.
+SEVERINE: I noted it.
+OTTOLINE: You noted it.
+@wait 1
+SEVERINE: I have written “dust” in the report. There was no dust.
+@pose me nod
+CAZ: I saw some dust.
+@wait 1
+SEVERINE: Thank you, Hallowmast.

@@ -1,0 +1,155 @@
+{
+ "name": "Snowgather",
+ "cell": [
+  224,
+  150
+ ],
+ "ground_point": [
+  120,
+  20
+ ],
+ "faces": "left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Idle",
+   "detail": "middle size",
+   "frames": [
+    "01_idle_1.png",
+    "01_idle_2.png",
+    "01_idle_3.png",
+    "01_idle_4.png"
+   ],
+   "times": "16 14 16 14"
+  },
+  {
+   "row": 1,
+   "name": "Walk",
+   "detail": "creeps, the ball nodding",
+   "frames": [
+    "02_walk_1.png",
+    "02_walk_2.png",
+    "02_walk_3.png",
+    "02_walk_4.png"
+   ],
+   "times": "12 10 12 10"
+  },
+  {
+   "row": 2,
+   "name": "Idle, small",
+   "detail": "just started out",
+   "frames": [
+    "03_idle_small_1.png",
+    "03_idle_small_2.png"
+   ],
+   "times": "18 18"
+  },
+  {
+   "row": 3,
+   "name": "Idle, big",
+   "detail": "left alone too long",
+   "frames": [
+    "04_idle_big_1.png",
+    "04_idle_big_2.png"
+   ],
+   "times": "22 22"
+  },
+  {
+   "row": 4,
+   "name": "Grows",
+   "detail": "rolls up fresh snow",
+   "frames": [
+    "05_grows_1.png",
+    "05_grows_2.png",
+    "05_grows_3.png"
+   ],
+   "times": "14 14 24"
+  },
+  {
+   "row": 5,
+   "name": "Warning 1",
+   "detail": "tucks in and rocks back",
+   "frames": [
+    "06_warning_1_1.png",
+    "06_warning_1_2.png",
+    "06_warning_1_3.png"
+   ],
+   "times": "12 10 26"
+  },
+  {
+   "row": 6,
+   "name": "Attack 1",
+   "detail": "rolls right over",
+   "frames": [
+    "07_attack_1_1.png",
+    "07_attack_1_2.png",
+    "07_attack_1_3.png",
+    "07_attack_1_4.png"
+   ],
+   "times": "5 5 5 5"
+  },
+  {
+   "row": 7,
+   "name": "Warning 2",
+   "detail": "rears up, ball held high",
+   "frames": [
+    "08_warning_2_1.png",
+    "08_warning_2_2.png"
+   ],
+   "times": "14 30"
+  },
+  {
+   "row": 8,
+   "name": "Attack 2",
+   "detail": "slams it down",
+   "frames": [
+    "09_attack_2_1.png",
+    "09_attack_2_2.png",
+    "09_attack_2_3.png"
+   ],
+   "times": "4 22 16"
+  },
+  {
+   "row": 9,
+   "name": "Hit",
+   "detail": "",
+   "frames": [
+    "10_hit_1.png"
+   ],
+   "times": "28"
+  },
+  {
+   "row": 10,
+   "name": "Held in time",
+   "detail": "",
+   "frames": [
+    "11_held_in_time_1.png"
+   ],
+   "times": "hold"
+  },
+  {
+   "row": 11,
+   "name": "Staggered",
+   "detail": "snow knocked off, a very small shell",
+   "frames": [
+    "12_staggered_1.png",
+    "12_staggered_2.png"
+   ],
+   "times": "16 16"
+  },
+  {
+   "row": 12,
+   "name": "Defeated",
+   "detail": "too ashamed to look up",
+   "frames": [
+    "13_defeated_1.png",
+    "13_defeated_2.png"
+   ],
+   "times": "14 hold"
+  }
+ ],
+ "title": "Snowgather",
+ "sub": "Snow foe. A snail that rolls itself a bigger shell. # drawings.",
+ "spoiler": null
+}

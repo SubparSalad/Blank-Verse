@@ -1,0 +1,104 @@
+{
+ "name": "Slow Jelly",
+ "cell": [
+  176,
+  164
+ ],
+ "ground_point": [
+  92,
+  16
+ ],
+ "faces": "left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Idle",
+   "detail": "",
+   "frames": [
+    "01_idle_1.png",
+    "01_idle_2.png",
+    "01_idle_3.png",
+    "01_idle_4.png"
+   ],
+   "times": "14 12 14 16"
+  },
+  {
+   "row": 1,
+   "name": "Move",
+   "detail": "drifts",
+   "frames": [
+    "02_move_1.png",
+    "02_move_2.png",
+    "02_move_3.png",
+    "02_move_4.png"
+   ],
+   "times": "10 8 10 10"
+  },
+  {
+   "row": 2,
+   "name": "Warning",
+   "detail": "draws up and hums",
+   "frames": [
+    "03_warning_1.png",
+    "03_warning_2.png",
+    "03_warning_3.png"
+   ],
+   "times": "10 10 10"
+  },
+  {
+   "row": 3,
+   "name": "Attack",
+   "detail": "stings all round",
+   "frames": [
+    "04_attack_1.png",
+    "04_attack_2.png",
+    "04_attack_3.png",
+    "04_attack_4.png"
+   ],
+   "times": "4 8 10 10"
+  },
+  {
+   "row": 4,
+   "name": "Hit",
+   "detail": "",
+   "frames": [
+    "05_hit_1.png"
+   ],
+   "times": "28"
+  },
+  {
+   "row": 5,
+   "name": "Held in time",
+   "detail": "",
+   "frames": [
+    "06_held_in_time_1.png"
+   ],
+   "times": "hold"
+  },
+  {
+   "row": 6,
+   "name": "Staggered",
+   "detail": "",
+   "frames": [
+    "07_staggered_1.png",
+    "07_staggered_2.png"
+   ],
+   "times": "16 16"
+  },
+  {
+   "row": 7,
+   "name": "Defeated",
+   "detail": "settles like a dropped hat",
+   "frames": [
+    "08_defeated_1.png",
+    "08_defeated_2.png",
+    "08_defeated_3.png"
+   ],
+   "times": "8 10 hold"
+  }
+ ],
+ "title": "Slow Jelly",
+ "sub": "Chapter 3 foe. First pass, free method. # drawings.",
+ "spoiler": null
+}

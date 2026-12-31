@@ -1,0 +1,344 @@
+// Chapter 2 places. Plans only: the finished pictures wait for the approved art method. "box w h letter=side:from-to" draws the outline.
+@@ kessel
+name Tor Kessel
+theme town
+music kessel
+bt field
+box 36 17 x=s:16-19
+key x door map kessel
+spot sevlib at=25,8.4
+spot a at=18,14.6
+spot gate at=18,13.6
+spot wall at=8,2
+spot wallfoot at=8,4
+spot mumname at=7,2
+spot lullwall at=10.4,4
+spot lullout at=2.4,13
+spot libdoor at=28,4.6
+spot libsteps at=26.6,7.4
+spot zenclose at=27.6,6.6
+spot g1 at=20,12.8
+spot g2 at=16,12.8
+spot g3 at=21.4,14
+spot g4 at=14.6,14
+spot kids at=15,9
+spot kids2 at=17.4,9
+spot kids3 at=16.2,10
+spot zcrowd at=19.6,12
+spot i at=5,11.8
+spot l at=31.6,6.4
+put house 28 2.4 0 w=8 d=3
+put house 5 8 0 w=6 d=3
+put stall 12 11.6 0
+put stall 31 12 0
+put fountain 18 7.4 0
+put lamp 12 6 0
+put lamp 23.4 6 0
+put bench 7 5.6 0
+put sign 8.8 9.8 0
+put well 24 9.6 0
+well at=24,9.6
+door kinn:e 4 at=4.4,9.6,1.2,1
+obj cellar_door at=31.6,5.2
+obj duty_kessel at=8.8,9.8
+obj wall_look at=4,2.6
+obj wall_mum at=7,2.6
+obj wall_sev at=12.6,2.6
+obj pump at=22,14
+obj t_books at=33.4,9
+shop t_smithk man 0 kessel at=31,13.4
+npc baker mer 0 label=t_baker stay at=12,13
+npc ladder man 4 label=t_ladder at=14,4
+npc oldk old 4 label=t_oldk at=5.6,4.4
+npc guard grd 0 label=t_guard2 at=20.6,5
+npc schol sch 0 label=t_schol at=25,5.4 if st>=22
+npc kmaid wom 6 label=t_kmaid at=33.6,7
+npc kid1 gir 2 label=t_kid1 at=15,9 if st>=24
+npc kid2 boy 6 label=t_kid2 at=17.4,11 if st>=24
+npc kid3 boy 4 label=t_kid3 at=16.2,10.6 if st>=24
+npc greenhat mer 0 label=t_greenhat at=9.6,13.6 if st=29 !greenhat
+npc sevj sev 0 label=joke at=22.4,4 if st=29 daysleave !joked
+enter kessel_in if st=20
+trig zen_out at=23,5,7,5 if st=21 ch2wall
+trig council at=15,5,6,3 if st=28 !councildone
+enter jail_in if st=41 !jaildone
+@@ kinn
+name The Second Helping
+theme wood
+music inn
+camp 1
+box 18 11 e=s:8-9
+key e door kessel:i 0
+spot a at=9,8.8
+spot e at=9,8.6
+spot table at=6,5.6
+spot t3 at=4,6.4
+spot t4 at=8.4,6.4
+spot lulltable at=10,4.6
+spot window at=14.6,3
+put table 6 6.8 0
+put counter 5 2.6 0
+put stove 9 1.6 0
+put bed 16 2.6 0
+obj t_window at=14.6,2 if st>=24
+npc innks wom 0 label=t_innks far at=5,1.8
+@@ cellar
+name The Library Cellar
+theme wood
+music lowroad
+bt border
+box 22 12 e=s:2-3
+key e door kessel:l 0
+spot a at=3,10
+spot stairs at=3,10
+spot st1 at=4.6,9.6
+spot st2 at=2.4,8.8
+spot barrels at=11,7
+spot vault at=17,4.4
+spot rack at=17.6,3.6
+spot rack2 at=15.6,4.6
+spot bristep at=13.6,8.6
+put barrel 9 3 0
+put barrel 10.4 3 0
+put barrel 11.8 3 0
+put rack 17.6 2.4 0
+put shelf 6 1.4 0
+@@ mill
+name Pennyfold Mill
+theme field
+music road
+bt field
+box 22 12 x=w:5-7
+key x door map mill
+spot c1 at=7,6.6
+spot c2 at=6,7.8
+spot c3 at=5,5.8
+spot a at=2.6,6.4
+spot rest at=13,5.4
+spot sacks at=11.6,6.8
+put house 13 2.6 0 w=5 d=3
+put sack 9 6.6 0
+npc miller man 0 pose=lie held stay at=13,5 if !rmill
+npc son1 boy 2 pose=reach held stay at=11.8,5.4 if !rmill
+npc son2 boy 6 pose=reach held stay at=14.2,5.4 if !rmill
+rest 2.4 at=13,5.4 if !rmill
+trig mill_in at=6,3,3,8 if st=23 !rmill
+@@ school
+name Ambling School
+theme wood
+music road
+bt field
+box 20 12 x=s:9-10
+key x door map school
+spot c1 at=8,9
+spot c2 at=12,9
+spot c3 at=13.6,9.4
+spot a at=10,9.6
+spot rest at=10,4.6
+spot front at=10,7.4
+npc teach wom 4 pose=reach held stay at=10,2.6 if !rschool
+npc p1 gir 4 held stay at=7,4.6 if !rschool
+npc p2 boy 4 held stay at=9,4.6 if !rschool
+npc p3 gir 4 held stay at=11,4.6 if !rschool
+npc p4 boy 4 held stay at=13,4.6 if !rschool
+npc p5 boy 4 held stay at=8,6 if !rschool
+npc p6 gir 4 held stay at=12,6 if !rschool
+rest 4.2 at=10,4.6 if !rschool
+trig school_in at=6,8,8,1.4 if st=23 rmill !rschool
+@@ bridge
+name Saddle Bridge
+theme field
+music road
+bt field
+box 26 12 x=w:5-7
+key x door map bridge
+spot c1 at=8,7
+spot c2 at=7,5.6
+spot c3 at=9.4,8.2
+spot a at=2.6,6.4
+spot rest at=15,5.4
+spot clear at=19,8
+spot wheel at=12.6,6.6
+put crates 15 4 0
+npc coach old 2 held stay at=16.6,5 if !rbridge
+npc lady wom 0 held stay at=14.2,5.6 if !rbridge
+rest 3 at=15,5.4 if !rbridge
+trig bridge_in at=6,3,3,8 if st=23 rschool !rbridge
+@@ vesperine
+name Vesperine
+theme town
+music vesp
+bt field
+box 34 15 x=s:15-18
+key x door map vesp
+spot quay3 at=20.6,7.4
+spot a at=17,12.6
+spot island at=17,2
+spot quay at=17,6
+spot q1 at=15,6.8
+spot q2 at=19,6.8
+spot reeve at=19,10.6
+spot i at=6,11.4
+put house 6 7.6 0 w=6 d=3
+put house 28 7.6 0 w=6 d=3
+put boat 12 3 0
+put well 24 11.4 0
+put sign 9.8 9.4 0
+well at=24,11.4
+door vinn:e 4 at=5.4,9.2,1.2,1
+shop t_vmer mer 0 lake at=28,10.4
+obj duty_vesp at=9.8,9.4
+obj boatland at=14.6,4
+obj plates at=30.6,10
+npc vfish sai 4 label=t_vfish at=21,4
+npc vrow wom 2 label=t_vrow at=10,5
+npc vold old 4 label=t_vold at=24,5
+npc vkid boy 0 label=t_vkid at=12.6,11
+npc reevet old 0 label=t_reeve at=19,10.6 if vespin
+enter vesp_in if st=24 !vespin
+@@ vinn
+name The Lantern Rower
+theme wood
+music inn
+camp 1
+box 18 11 e=s:8-9
+key e door vesperine:i 0
+spot a at=9,8.8
+spot e at=9,8.6
+spot table at=6,5.6
+spot t2 at=4,6.4
+spot t3 at=8.4,6.4
+spot t4 at=10,5.4
+put table 6 6.8 0
+put counter 5 2.6 0
+npc vinnk wom 0 label=t_vinn far at=5,1.8
+@@ isle
+name The Wedding Island
+theme town
+music amber
+bt amber
+box 22 13
+spot a at=11,10.4
+spot landing at=11,10.4
+spot i1 at=9.4,10.8
+spot i2 at=12.6,10.8
+spot i3 at=14,10.2
+spot reeve at=12,11.4
+spot reeve2 at=11.8,9.6
+spot d at=11,5.6
+put house 11 2.6 0 w=10 d=3
+door ball:e 4 at=10.4,4.4,1.2,1
+obj t_isleplates at=6,9
+@@ ball
+name The Held Wedding
+theme wood
+music amber
+bt amber
+box 32 18 e=s:15-16
+key e door isle:d 0
+spot sevnear at=17.4,13.4
+spot zennear at=16,14
+spot w1 at=14.4,9
+spot w2 at=17.6,9.2
+spot w3 at=19,10
+spot a at=16,15.4
+spot e at=16,15.4
+spot dais at=16,3
+spot middle at=16,8
+spot renzo at=20.6,14.6
+spot beside at=18.8,14.8
+spot sevsit at=22,15
+put longtable 8 7 0
+put longtable 24 7 0
+put pillar 5 11 0
+put pillar 27 11 0
+npc cook wom 0 label=look_cook held stay pose=reach at=9.6,11
+npc fid man 0 label=look_band held stay at=26,3.4
+npc drum man 0 label=look_band held stay at=28,3.4
+npc lotte gir 4 label=look_lotte held stay pose=reach at=20,9.6
+npc bride wom 0 label=look_bride held stay at=15,5
+npc groom man 2 label=look_groom held stay pose=reach at=13.4,5
+npc uncle old 0 label=look_uncle held stay pose=sit at=6,8.4
+npc count old 0 label=look_count held stay at=18.4,4.6
+npc under gir 0 label=look_child held stay pose=sit at=25,9
+npc renzo ren 6 label=look_renzo held stay pose=laugh at=20.6,14.6 if !ballsolved
+npc renzo2 ren 6 label=bri_found held stay pose=laugh at=20.6,14.6 if ballsolved
+npc brib bri 0 label=bri_sits stay pose=sit at=19.6,15.4 if !brifound
+trig ball_first at=12,12.4,8,2 if !ballfirst
+rest 40 at=16,8
+@@ lowroad
+name The Low Road
+theme brass
+music lowroad
+bt border
+box 28 14 x=s:3-4 n=n:22-23
+key x door map low
+key n door low2:s 4
+spot c1 at=6,11
+spot c2 at=7.6,11.6
+spot c3 at=5.4,9.8
+spot a at=4,12
+spot nn at=23,2.6
+spot pipes at=14,2.4
+put pipe 8 2 0
+put pipe 14 2 0
+put pipe 19 2 0
+put well 6 7 0
+well at=6,7
+obj pipe_low at=8,2.8
+obj pipe_wrong at=14,2.8
+obj pipe_high at=19,2.8
+gate lg 2 lowdoor at=23,1.4
+enter low_in if st=27 !lowin
+@@ low2
+name The Low Road: The Listening Room
+theme brass
+music lowroad
+bt border
+box 24 13 s=s:3-4 n=n:19-20
+key s door lowroad:nn 0
+key n door bronze:s 4
+spot a at=4,11
+spot nn at=20,2.6
+spot s at=4,11
+trig late_low at=9,3,4,8 if !latelow
+@@ bronze
+name The Low Road: The Survey
+theme brass
+music lowroad
+bt border
+box 20 12 s=s:3-4
+key s door low2:nn 0
+spot c1 at=8.4,7
+spot c2 at=11.6,6.6
+spot c3 at=7.4,8.2
+spot a at=4,10
+spot s at=4,10
+spot table at=10,5.6
+spot tordoor at=16.6,3
+put table 10 4 0
+trig survey at=6,4,9,5 if st=27 lowdoor !survey
+@@ throne
+name The Hall of the Kings of Karstholm
+theme town
+music tense
+box 24 14
+spot a at=12,11.6
+spot hallend at=12,11
+spot throne at=12,3
+spot drey at=8,5.4
+spot gen at=16,5.4
+spot lullk at=14.2,4.4
+spot sevk at=10.4,9.6
+spot zenk at=13.8,10.6
+spot brik at=15.2,11.4
+spot middle at=12,7
+put bigchair 12 2 0
+@@ wallwalk
+name The City Wall
+theme town
+music joke
+box 24 9
+spot a at=12,6
+spot bench at=11,5
+spot bench2 at=13,5

@@ -1,0 +1,119 @@
+{
+ "name": "Duckling",
+ "cell": [
+  48,
+  40
+ ],
+ "foot": [
+  22,
+  32
+ ],
+ "coats": [
+  "yellow",
+  "brown"
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Stand down",
+   "frames": 3,
+   "times": "36 36 6"
+  },
+  {
+   "row": 1,
+   "name": "Stand side",
+   "frames": 3,
+   "times": "36 36 6"
+  },
+  {
+   "row": 2,
+   "name": "Stand up",
+   "frames": 2,
+   "times": "36 36"
+  },
+  {
+   "row": 3,
+   "name": "Walk down",
+   "frames": 4,
+   "times": "4 4 4 4"
+  },
+  {
+   "row": 4,
+   "name": "Walk side",
+   "frames": 4,
+   "times": "4 4 4 4"
+  },
+  {
+   "row": 5,
+   "name": "Walk up",
+   "frames": 4,
+   "times": "4 4 4 4"
+  },
+  {
+   "row": 6,
+   "name": "Run",
+   "frames": 4,
+   "times": "3 3 3 3"
+  },
+  {
+   "row": 7,
+   "name": "Peeps",
+   "frames": 2,
+   "times": "10 14"
+  },
+  {
+   "row": 8,
+   "name": "Wags its tail",
+   "frames": 2,
+   "times": "3 3"
+  },
+  {
+   "row": 9,
+   "name": "Flaps",
+   "frames": 2,
+   "times": "3 3"
+  },
+  {
+   "row": 10,
+   "name": "Nibbles",
+   "frames": 2,
+   "times": "6 6"
+  },
+  {
+   "row": 11,
+   "name": "Tumbles",
+   "frames": 3,
+   "times": "5 16 20"
+  },
+  {
+   "row": 12,
+   "name": "Sits",
+   "frames": 2,
+   "times": "40 30"
+  },
+  {
+   "row": 13,
+   "name": "Asleep",
+   "frames": 2,
+   "times": "50 50"
+  },
+  {
+   "row": 14,
+   "name": "Swims",
+   "frames": 2,
+   "times": "10 10"
+  },
+  {
+   "row": 15,
+   "name": "Dives, bottom up",
+   "frames": 2,
+   "times": "10 10"
+  },
+  {
+   "row": 16,
+   "name": "Held in time",
+   "frames": 1,
+   "times": "hold"
+  }
+ ]
+}

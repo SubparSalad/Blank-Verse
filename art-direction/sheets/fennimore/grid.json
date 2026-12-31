@@ -1,0 +1,145 @@
+{
+ "name": "Fennimore",
+ "cell": [
+  160,
+  152
+ ],
+ "foot": [
+  70,
+  136
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Stand down",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 1,
+   "name": "Stand side",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 2,
+   "name": "Stand up",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 3,
+   "name": "Walk down",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 4,
+   "name": "Walk side",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 5,
+   "name": "Walk up",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 6,
+   "name": "Talk",
+   "frames": 3,
+   "times": "10 8 10"
+  },
+  {
+   "row": 7,
+   "name": "With the staff, down",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 8,
+   "name": "With the staff, side",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 9,
+   "name": "With the staff, walk",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 10,
+   "name": "Holds the door",
+   "frames": 3,
+   "times": "20 14 20"
+  },
+  {
+   "row": 11,
+   "name": "Lets go",
+   "frames": 3,
+   "times": "24 24 60"
+  },
+  {
+   "row": 12,
+   "name": "Plays cards",
+   "frames": 3,
+   "times": "40 40 30"
+  },
+  {
+   "row": 13,
+   "name": "Counts",
+   "frames": 2,
+   "times": "20 40"
+  },
+  {
+   "row": 14,
+   "name": "I\u2019m actually cold!",
+   "frames": 2,
+   "times": "5 5"
+  },
+  {
+   "row": 15,
+   "name": "Carries the sword",
+   "frames": 4,
+   "times": "9 9 9 9"
+  },
+  {
+   "row": 16,
+   "name": "Twelve candles",
+   "frames": 3,
+   "times": "50 14 50"
+  },
+  {
+   "row": 17,
+   "name": "Run",
+   "frames": 4,
+   "times": "6 6 6 6"
+  },
+  {
+   "row": 18,
+   "name": "Laugh",
+   "frames": 2,
+   "times": "8 8"
+  },
+  {
+   "row": 19,
+   "name": "Surprise",
+   "frames": 1,
+   "times": "40"
+  },
+  {
+   "row": 20,
+   "name": "Sad",
+   "frames": 1,
+   "times": "60"
+  },
+  {
+   "row": 21,
+   "name": "Bright red",
+   "frames": 1,
+   "times": "60"
+  }
+ ]
+}

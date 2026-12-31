@@ -1,0 +1,182 @@
+{
+ "name": "Mountain Kite",
+ "cell": [
+  168,
+  124
+ ],
+ "foot": [
+  84,
+  104
+ ],
+ "faces": "right; mirror for left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Perched down",
+   "frames": 2,
+   "times": "50 24",
+   "files": [
+    "01_perched_down_1.png",
+    "01_perched_down_2.png"
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Perched side",
+   "frames": 2,
+   "times": "50 30",
+   "files": [
+    "02_perched_side_1.png",
+    "02_perched_side_2.png"
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Perched up",
+   "frames": 2,
+   "times": "50 24",
+   "files": [
+    "03_perched_up_1.png",
+    "03_perched_up_2.png"
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Notices you",
+   "frames": 2,
+   "times": "20 30",
+   "files": [
+    "04_notices_you_1.png",
+    "04_notices_you_2.png"
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Calls",
+   "frames": 2,
+   "times": "10 26",
+   "files": [
+    "05_calls_1.png",
+    "05_calls_2.png"
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Spreads and takes off",
+   "frames": 3,
+   "times": "7 6 6",
+   "files": [
+    "06_spreads_and_takes_off_1.png",
+    "06_spreads_and_takes_off_2.png",
+    "06_spreads_and_takes_off_3.png"
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Flies side",
+   "frames": 4,
+   "times": "8 8 8 8",
+   "files": [
+    "07_flies_side_1.png",
+    "07_flies_side_2.png",
+    "07_flies_side_3.png",
+    "07_flies_side_4.png"
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Flies down",
+   "frames": 4,
+   "times": "8 8 8 8",
+   "files": [
+    "08_flies_down_1.png",
+    "08_flies_down_2.png",
+    "08_flies_down_3.png",
+    "08_flies_down_4.png"
+   ]
+  },
+  {
+   "row": 8,
+   "name": "Flies up",
+   "frames": 4,
+   "times": "8 8 8 8",
+   "files": [
+    "09_flies_up_1.png",
+    "09_flies_up_2.png",
+    "09_flies_up_3.png",
+    "09_flies_up_4.png"
+   ]
+  },
+  {
+   "row": 9,
+   "name": "Soars",
+   "frames": 2,
+   "times": "40 40",
+   "files": [
+    "10_soars_1.png",
+    "10_soars_2.png"
+   ]
+  },
+  {
+   "row": 10,
+   "name": "Circles",
+   "frames": 3,
+   "times": "18 18 18",
+   "files": [
+    "11_circles_1.png",
+    "11_circles_2.png",
+    "11_circles_3.png"
+   ]
+  },
+  {
+   "row": 11,
+   "name": "Stoops",
+   "frames": 2,
+   "times": "8 8",
+   "files": [
+    "12_stoops_1.png",
+    "12_stoops_2.png"
+   ]
+  },
+  {
+   "row": 12,
+   "name": "Lands",
+   "frames": 2,
+   "times": "7 7",
+   "files": [
+    "13_lands_1.png",
+    "13_lands_2.png"
+   ]
+  },
+  {
+   "row": 13,
+   "name": "Preens",
+   "frames": 2,
+   "times": "12 12",
+   "files": [
+    "14_preens_1.png",
+    "14_preens_2.png"
+   ]
+  },
+  {
+   "row": 14,
+   "name": "Sleep",
+   "frames": 2,
+   "times": "56 56",
+   "files": [
+    "15_sleep_1.png",
+    "15_sleep_2.png"
+   ]
+  },
+  {
+   "row": 15,
+   "name": "Held in time",
+   "frames": 1,
+   "times": "hold",
+   "files": [
+    "16_held_in_time_1.png"
+   ]
+  }
+ ]
+}

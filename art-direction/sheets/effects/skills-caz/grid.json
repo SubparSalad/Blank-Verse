@@ -1,0 +1,158 @@
+{
+ "name": "Caz: skills",
+ "cell": [
+  337,
+  179
+ ],
+ "anchor": [
+  103,
+  150
+ ],
+ "anchor_is": "the floor point named in each note; faces right",
+ "unit": "times in 1/60 second",
+ "faces": "right",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Hullsplitter",
+   "times": "11 4 3 4 5 6",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Overhead chop that splits the floor. Verve 15. Anchor at Caz’s feet",
+   "frames": [
+    "01_hullsplitter_1.png",
+    "01_hullsplitter_2.png",
+    "01_hullsplitter_3.png",
+    "01_hullsplitter_4.png",
+    "01_hullsplitter_5.png",
+    "01_hullsplitter_6.png"
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Dead Stop",
+   "times": "12 3 3 4 6",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Iron jaws slam shut round the foe. Then use the stopped time sheet. Verve 25. Anchor on the floor under it",
+   "frames": [
+    "02_dead_stop_1.png",
+    "02_dead_stop_2.png",
+    "02_dead_stop_3.png",
+    "02_dead_stop_4.png",
+    "02_dead_stop_5.png"
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Crane Swing",
+   "times": "13 5 4 5 4 5 4 8",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Three turns that drag foes into a heap. Verve 20. Anchor at Caz’s feet",
+   "frames": [
+    "03_crane_swing_1.png",
+    "03_crane_swing_2.png",
+    "03_crane_swing_3.png",
+    "03_crane_swing_4.png",
+    "03_crane_swing_5.png",
+    "03_crane_swing_6.png",
+    "03_crane_swing_7.png",
+    "03_crane_swing_8.png"
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Cast Off",
+   "times": "3 3 3 3 3 3",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "The axe in flight, shouting all the way. Flies out and comes back. Verve 18",
+   "frames": [
+    "04_cast_off_1.png",
+    "04_cast_off_2.png",
+    "04_cast_off_3.png",
+    "04_cast_off_4.png",
+    "04_cast_off_5.png",
+    "04_cast_off_6.png"
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Cutting Torch",
+   "times": "11 4 5 4 6 6 8",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "A rising cut, white hot like a torch, sparks pouring off. Verve 25. Anchor at Caz’s feet",
+   "frames": [
+    "05_cutting_torch_1.png",
+    "05_cutting_torch_2.png",
+    "05_cutting_torch_3.png",
+    "05_cutting_torch_4.png",
+    "05_cutting_torch_5.png",
+    "05_cutting_torch_6.png",
+    "05_cutting_torch_7.png"
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Keelpost",
+   "times": "4 4 8 6 30 30",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "A ribbed post stands where the axe went in. Foes cannot pass. Hold the last two while it lasts. Verve 25",
+   "frames": [
+    "06_keelpost_1.png",
+    "06_keelpost_2.png",
+    "06_keelpost_3.png",
+    "06_keelpost_4.png",
+    "06_keelpost_5.png",
+    "06_keelpost_6.png"
+   ]
+  },
+  {
+   "row": 6,
+   "name": "All Hands",
+   "times": "6 4 4 4 5 7",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "A yard whistle, and every friend turns on one target. Verve 30. Anchor at Caz’s feet",
+   "frames": [
+    "07_all_hands_1.png",
+    "07_all_hands_2.png",
+    "07_all_hands_3.png",
+    "07_all_hands_4.png",
+    "07_all_hands_5.png",
+    "07_all_hands_6.png"
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Bring Them Home",
+   "times": "10 6 6 8 8 20 6 6 8 10",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Lines go out to every foe, hold them fast, then let go all at once. Verve 100. Anchor at Caz’s feet",
+   "frames": [
+    "08_bring_them_home_1.png",
+    "08_bring_them_home_2.png",
+    "08_bring_them_home_3.png",
+    "08_bring_them_home_4.png",
+    "08_bring_them_home_5.png",
+    "08_bring_them_home_6.png",
+    "08_bring_them_home_7.png",
+    "08_bring_them_home_8.png",
+    "08_bring_them_home_9.png",
+    "08_bring_them_home_10.png"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "name": "Hedgehog",
+ "cell": [
+  72,
+  56
+ ],
+ "foot": [
+  36,
+  44
+ ],
+ "faces": "right; mirror for left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Stand down",
+   "frames": 2,
+   "times": "30 8",
+   "files": [
+    "01_stand_down_1.png",
+    "01_stand_down_2.png"
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Stand side",
+   "frames": 2,
+   "times": "30 8",
+   "files": [
+    "02_stand_side_1.png",
+    "02_stand_side_2.png"
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Stand up",
+   "frames": 2,
+   "times": "34 10",
+   "files": [
+    "03_stand_up_1.png",
+    "03_stand_up_2.png"
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Toddles down",
+   "frames": 4,
+   "times": "7 7 7 7",
+   "files": [
+    "04_toddles_down_1.png",
+    "04_toddles_down_2.png",
+    "04_toddles_down_3.png",
+    "04_toddles_down_4.png"
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Toddles side",
+   "frames": 4,
+   "times": "7 7 7 7",
+   "files": [
+    "05_toddles_side_1.png",
+    "05_toddles_side_2.png",
+    "05_toddles_side_3.png",
+    "05_toddles_side_4.png"
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Toddles up",
+   "frames": 4,
+   "times": "7 7 7 7",
+   "files": [
+    "06_toddles_up_1.png",
+    "06_toddles_up_2.png",
+    "06_toddles_up_3.png",
+    "06_toddles_up_4.png"
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Sniffs",
+   "frames": 3,
+   "times": "9 9 24",
+   "files": [
+    "07_sniffs_1.png",
+    "07_sniffs_2.png",
+    "07_sniffs_3.png"
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Freezes and bristles",
+   "frames": 1,
+   "times": "30",
+   "files": [
+    "08_freezes_and_bristles_1.png"
+   ]
+  },
+  {
+   "row": 8,
+   "name": "Curls up",
+   "frames": 3,
+   "times": "5 5 40",
+   "files": [
+    "09_curls_up_1.png",
+    "09_curls_up_2.png",
+    "09_curls_up_3.png"
+   ]
+  },
+  {
+   "row": 9,
+   "name": "Peeks out",
+   "frames": 3,
+   "times": "10 26 14",
+   "files": [
+    "10_peeks_out_1.png",
+    "10_peeks_out_2.png",
+    "10_peeks_out_3.png"
+   ]
+  },
+  {
+   "row": 10,
+   "name": "Rolls away",
+   "frames": 4,
+   "times": "4 4 4 4",
+   "files": [
+    "11_rolls_away_1.png",
+    "11_rolls_away_2.png",
+    "11_rolls_away_3.png",
+    "11_rolls_away_4.png"
+   ]
+  },
+  {
+   "row": 11,
+   "name": "Eats",
+   "frames": 2,
+   "times": "8 8",
+   "files": [
+    "12_eats_1.png",
+    "12_eats_2.png"
+   ]
+  },
+  {
+   "row": 12,
+   "name": "Scratches",
+   "frames": 2,
+   "times": "4 4",
+   "files": [
+    "13_scratches_1.png",
+    "13_scratches_2.png"
+   ]
+  },
+  {
+   "row": 13,
+   "name": "Sleep",
+   "frames": 2,
+   "times": "46 46",
+   "files": [
+    "14_sleep_1.png",
+    "14_sleep_2.png"
+   ]
+  },
+  {
+   "row": 14,
+   "name": "Held in time",
+   "frames": 1,
+   "times": "hold",
+   "files": [
+    "15_held_in_time_1.png"
+   ]
+  }
+ ]
+}

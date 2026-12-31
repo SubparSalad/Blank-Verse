@@ -1,0 +1,103 @@
+{
+ "name": "Cold-country mother",
+ "cell": [
+  160,
+  152
+ ],
+ "foot": [
+  70,
+  136
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Stand down",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 1,
+   "name": "Stand side",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 2,
+   "name": "Stand up",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 3,
+   "name": "Walk down",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 4,
+   "name": "Walk side",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 5,
+   "name": "Walk up",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 6,
+   "name": "Talk",
+   "frames": 3,
+   "times": "10 8 10"
+  },
+  {
+   "row": 7,
+   "name": "Rocks the baby",
+   "frames": 4,
+   "times": "20 20 20 40"
+  },
+  {
+   "row": 8,
+   "name": "Baby pulls her cap",
+   "frames": 3,
+   "times": "16 20 40"
+  },
+  {
+   "row": 9,
+   "name": "Warms her hands",
+   "frames": 3,
+   "times": "20 40 40"
+  },
+  {
+   "row": 10,
+   "name": "Shows the baby a bird",
+   "frames": 2,
+   "times": "16 30"
+  },
+  {
+   "row": 11,
+   "name": "Laugh",
+   "frames": 2,
+   "times": "8 8"
+  },
+  {
+   "row": 12,
+   "name": "Surprise",
+   "frames": 1,
+   "times": "40"
+  },
+  {
+   "row": 13,
+   "name": "Sad",
+   "frames": 1,
+   "times": "60"
+  },
+  {
+   "row": 14,
+   "name": "Asleep at last",
+   "frames": 1,
+   "times": "60"
+  }
+ ]
+}

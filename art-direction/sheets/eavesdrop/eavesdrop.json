@@ -1,0 +1,136 @@
+{
+ "name": "Eavesdrop",
+ "cell": [
+  208,
+  176
+ ],
+ "ground_point": [
+  108,
+  20
+ ],
+ "faces": "left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Idle",
+   "detail": "hovers, hugging its stolen roof",
+   "frames": [
+    "01_idle_1.png",
+    "01_idle_2.png",
+    "01_idle_3.png",
+    "01_idle_4.png"
+   ],
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 1,
+   "name": "Fly",
+   "detail": "the roof swings behind",
+   "frames": [
+    "02_fly_1.png",
+    "02_fly_2.png",
+    "02_fly_3.png",
+    "02_fly_4.png"
+   ],
+   "times": "7 7 7 7"
+  },
+  {
+   "row": 2,
+   "name": "Warning 1",
+   "detail": "listens for whoever spoke",
+   "frames": [
+    "03_warning_1_1.png",
+    "03_warning_1_2.png",
+    "03_warning_1_3.png"
+   ],
+   "times": "12 12 24"
+  },
+  {
+   "row": 3,
+   "name": "Attack 1",
+   "detail": "drops the eaves on them",
+   "frames": [
+    "04_attack_1_1.png",
+    "04_attack_1_2.png",
+    "04_attack_1_3.png",
+    "04_attack_1_4.png"
+   ],
+   "times": "6 6 6 22"
+  },
+  {
+   "row": 4,
+   "name": "Idle, roofless",
+   "detail": "small and quick without it",
+   "frames": [
+    "05_idle_roofless_1.png",
+    "05_idle_roofless_2.png"
+   ],
+   "times": "7 7"
+  },
+  {
+   "row": 5,
+   "name": "Warning 2",
+   "detail": "climbs and draws in its wings",
+   "frames": [
+    "06_warning_2_1.png",
+    "06_warning_2_2.png"
+   ],
+   "times": "10 24"
+  },
+  {
+   "row": 6,
+   "name": "Attack 2",
+   "detail": "dives and bites",
+   "frames": [
+    "07_attack_2_1.png",
+    "07_attack_2_2.png",
+    "07_attack_2_3.png",
+    "07_attack_2_4.png"
+   ],
+   "times": "5 12 8 10"
+  },
+  {
+   "row": 7,
+   "name": "Hit",
+   "detail": "",
+   "frames": [
+    "08_hit_1.png"
+   ],
+   "times": "28"
+  },
+  {
+   "row": 8,
+   "name": "Held in time",
+   "detail": "",
+   "frames": [
+    "09_held_in_time_1.png"
+   ],
+   "times": "hold"
+  },
+  {
+   "row": 9,
+   "name": "Staggered",
+   "detail": "dizzy, wings dragging",
+   "frames": [
+    "10_staggered_1.png",
+    "10_staggered_2.png"
+   ],
+   "times": "14 14"
+  },
+  {
+   "row": 10,
+   "name": "Defeated",
+   "detail": "sits on what is left of its roof",
+   "frames": [
+    "11_defeated_1.png",
+    "11_defeated_2.png",
+    "11_defeated_3.png"
+   ],
+   "times": "10 10 hold"
+  }
+ ],
+ "title": "Eavesdrop",
+ "sub": "Snow foe. A bat that will not give the roof back. # drawings.",
+ "spoiler": null
+}

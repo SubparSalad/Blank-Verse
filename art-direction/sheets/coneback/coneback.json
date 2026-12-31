@@ -1,0 +1,148 @@
+{
+ "name": "Coneback",
+ "cell": [
+  176,
+  128
+ ],
+ "ground_point": [
+  90,
+  18
+ ],
+ "faces": "left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Idle",
+   "detail": "wrings its claws",
+   "frames": [
+    "01_idle_1.png",
+    "01_idle_2.png",
+    "01_idle_3.png",
+    "01_idle_4.png"
+   ],
+   "times": "14 14 14 14"
+  },
+  {
+   "row": 1,
+   "name": "Walk",
+   "detail": "waddles upright",
+   "frames": [
+    "02_walk_1.png",
+    "02_walk_2.png",
+    "02_walk_3.png",
+    "02_walk_4.png"
+   ],
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 2,
+   "name": "Warning 1",
+   "detail": "scales rise, back turned",
+   "frames": [
+    "03_warning_1_1.png",
+    "03_warning_1_2.png",
+    "03_warning_1_3.png"
+   ],
+   "times": "8 8 12"
+  },
+  {
+   "row": 3,
+   "name": "Attack 1",
+   "detail": "spins and slaps its tail down",
+   "frames": [
+    "04_attack_1_1.png",
+    "04_attack_1_2.png",
+    "04_attack_1_3.png",
+    "04_attack_1_4.png"
+   ],
+   "times": "4 5 16 8"
+  },
+  {
+   "row": 4,
+   "name": "Warning 2",
+   "detail": "tucks itself in",
+   "frames": [
+    "05_warning_2_1.png",
+    "05_warning_2_2.png",
+    "05_warning_2_3.png"
+   ],
+   "times": "8 8 12"
+  },
+  {
+   "row": 5,
+   "name": "Attack 2",
+   "detail": "rolls (repeat as needed)",
+   "frames": [
+    "06_attack_2_1.png",
+    "06_attack_2_2.png",
+    "06_attack_2_3.png",
+    "06_attack_2_4.png"
+   ],
+   "times": "4 4 4 4"
+  },
+  {
+   "row": 6,
+   "name": "Unroll",
+   "detail": "",
+   "frames": [
+    "07_unroll_1.png",
+    "07_unroll_2.png",
+    "07_unroll_3.png"
+   ],
+   "times": "5 8 8"
+  },
+  {
+   "row": 7,
+   "name": "Shut",
+   "detail": "guards from every side",
+   "frames": [
+    "08_shut_1.png",
+    "08_shut_2.png"
+   ],
+   "times": "5 hold"
+  },
+  {
+   "row": 8,
+   "name": "Hit",
+   "detail": "",
+   "frames": [
+    "09_hit_1.png"
+   ],
+   "times": "28"
+  },
+  {
+   "row": 9,
+   "name": "Held in time",
+   "detail": "",
+   "frames": [
+    "10_held_in_time_1.png"
+   ],
+   "times": "hold"
+  },
+  {
+   "row": 10,
+   "name": "Staggered",
+   "detail": "stuck open, soft underneath",
+   "frames": [
+    "11_staggered_1.png",
+    "11_staggered_2.png"
+   ],
+   "times": "14 14"
+  },
+  {
+   "row": 11,
+   "name": "Defeated",
+   "detail": "sits down and hides behind its tail",
+   "frames": [
+    "12_defeated_1.png",
+    "12_defeated_2.png",
+    "12_defeated_3.png"
+   ],
+   "times": "8 10 hold"
+  }
+ ],
+ "title": "Coneback",
+ "sub": "Forest foe. Shuts tight, rolls, and is soft only when its scales stick open. # drawings.",
+ "spoiler": null
+}

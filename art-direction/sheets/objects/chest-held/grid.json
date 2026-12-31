@@ -1,0 +1,139 @@
+{
+ "name": "Held trunk",
+ "what": "stopped in amber. Once freed it is an ordinary trunk",
+ "cell": [
+  81,
+  54
+ ],
+ "ground_point": [
+  40,
+  40
+ ],
+ "solid": [
+  52,
+  36
+ ],
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Held",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      40,
+      36,
+      "ffb450",
+      50
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Struck",
+   "frames": 3,
+   "times": "4 4 held",
+   "lights": [
+    [
+     [
+      41,
+      36,
+      "ffb450",
+      50
+     ]
+    ],
+    [
+     [
+      39,
+      36,
+      "ffb450",
+      50
+     ]
+    ],
+    [
+     [
+      40,
+      36,
+      "ffb450",
+      50
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Breaking free",
+   "frames": 4,
+   "times": "5 6 7 held",
+   "lights": [
+    [
+     [
+      41,
+      36,
+      "ffb450",
+      50
+     ]
+    ],
+    [
+     [
+      40,
+      36,
+      "ffb450",
+      50
+     ]
+    ],
+    [
+     [
+      40,
+      36,
+      "ffb450",
+      50
+     ]
+    ],
+    [
+     [
+      40,
+      36,
+      "ffb450",
+      50
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Held, turned left",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      31,
+      35,
+      "ffb450",
+      50
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Held, turned right",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      49,
+      35,
+      "ffb450",
+      50
+     ]
+    ]
+   ]
+  }
+ ]
+}

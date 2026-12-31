@@ -1,0 +1,38 @@
+{
+ "name": "Bundle",
+ "what": "somebody packed this",
+ "cell": [
+  27,
+  23
+ ],
+ "ground_point": [
+  14,
+  19
+ ],
+ "solid": null,
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Lying there",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Glinting",
+   "frames": 5,
+   "times": "40 4 6 4 40",
+   "lights": [
+    [],
+    [],
+    [],
+    [],
+    []
+   ]
+  }
+ ]
+}

@@ -1,0 +1,107 @@
+rate 300
+skip 1
+opt control 2
+begin
+until 40 free
+use plate
+until 200 free
+print plate done
+go 31,6
+until 400 st=12
+print crane done
+until 200 st=13
+until 60 free
+print packed
+go 6.4,8.4
+wait 1
+until 20 free
+go 31,6
+until 60 left1
+until 30 free
+use well
+until 20 free
+go .5,4
+wait 1
+until 30 onmap
+print on the map
+mapgo under
+until 30 free
+print town
+go 13,9
+until 60 free
+door underfoot
+use pieman
+until 30 free
+print pie
+door toe
+use sevin
+until 90 free
+print lunch
+door underfoot
+go 13,9
+until 60 free
+print dropped
+go 13,8
+until 20 there ankle
+until 40 free
+print ankle
+go 12,9
+until 200 ch1hold
+until 200 free
+print held
+use c2
+until 9 free
+ride p1 2 8,2.5
+use c1
+until 9 free
+door shin
+until 60 free
+go 9.5,14.5
+until 60 free
+print shin
+use c1
+until 60 free
+ride p1 2 5.5,8
+use c2
+until 60 free
+print mid shin
+ride p2 4 13.5,2.5
+door mess
+go 2.5,6
+until 60 free
+print mess
+door loft
+until 60 free
+go 2.5,9
+until 60 free
+print loft
+ride p1 2 4.5,2.5
+use c1
+until 9 free
+use l1
+until 9 free
+ride p1 0 4.5,7.4
+go 15.5,9
+until 90 free
+use well
+until 20 free
+go 16,5
+until 90 free
+use c2
+until 9 free
+print to knee
+door knee
+go 10,6
+until 400 ch1brask
+until 300 free
+print brask done
+door map
+until 20 onmap
+mapgo milk
+until 20 free
+go 7,6
+until 200 ch>=2
+until 60 free
+print chapter 1 done
+door map
+quit

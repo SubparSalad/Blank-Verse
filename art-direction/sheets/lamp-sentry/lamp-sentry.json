@@ -1,0 +1,119 @@
+{
+ "name": "Lamp Sentry",
+ "cell": [
+  268,
+  214
+ ],
+ "ground_point": [
+  156,
+  20
+ ],
+ "faces": "left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Idle",
+   "detail": "lamp post grounded",
+   "frames": [
+    "01_idle_1.png",
+    "01_idle_2.png",
+    "01_idle_3.png",
+    "01_idle_4.png"
+   ],
+   "times": "16 16 16 16"
+  },
+  {
+   "row": 1,
+   "name": "Walk",
+   "detail": "heavy",
+   "frames": [
+    "02_walk_1.png",
+    "02_walk_2.png",
+    "02_walk_3.png",
+    "02_walk_4.png",
+    "02_walk_5.png",
+    "02_walk_6.png"
+   ],
+   "times": "9 9 9 9 9 9"
+  },
+  {
+   "row": 2,
+   "name": "Warning 1",
+   "detail": "the lamp post goes back and flares",
+   "frames": [
+    "03_warning_1_1.png",
+    "03_warning_1_2.png",
+    "03_warning_1_3.png"
+   ],
+   "times": "10 16 22"
+  },
+  {
+   "row": 3,
+   "name": "Attack 1",
+   "detail": "slams the lamp post down",
+   "frames": [
+    "04_attack_1_1.png",
+    "04_attack_1_2.png",
+    "04_attack_1_3.png",
+    "04_attack_1_4.png",
+    "04_attack_1_5.png"
+   ],
+   "times": "5 4 20 8 10"
+  },
+  {
+   "row": 4,
+   "name": "Hit",
+   "detail": "",
+   "frames": [
+    "05_hit_1.png"
+   ],
+   "times": "28"
+  },
+  {
+   "row": 5,
+   "name": "Held in time",
+   "detail": "",
+   "frames": [
+    "06_held_in_time_1.png"
+   ],
+   "times": "hold"
+  },
+  {
+   "row": 6,
+   "name": "Staggered",
+   "detail": "down on one knee, lamp fading",
+   "frames": [
+    "07_staggered_1.png",
+    "07_staggered_2.png"
+   ],
+   "times": "14 14"
+  },
+  {
+   "row": 7,
+   "name": "Defeated",
+   "detail": "kneels and goes dark, never broken up",
+   "frames": [
+    "08_defeated_1.png",
+    "08_defeated_2.png",
+    "08_defeated_3.png"
+   ],
+   "times": "8 10 hold"
+  },
+  {
+   "row": 8,
+   "name": "Entrance",
+   "detail": "wakes from its post",
+   "frames": [
+    "09_entrance_1.png",
+    "09_entrance_2.png",
+    "09_entrance_3.png",
+    "09_entrance_4.png"
+   ],
+   "times": "30 12 12 24"
+  }
+ ],
+ "title": "Lamp Sentry",
+ "sub": "Chapter 1 foe. First pass, free method. # drawings.",
+ "spoiler": null
+}

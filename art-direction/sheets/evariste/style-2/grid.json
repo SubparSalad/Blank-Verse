@@ -1,0 +1,78 @@
+{
+ "cell": [
+  192,
+  168
+ ],
+ "foot": [
+  84,
+  148
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Entrance, marches in",
+   "frames": 4,
+   "times": "9 9 24 8"
+  },
+  {
+   "row": 1,
+   "name": "Ready, carries her like a mace",
+   "frames": 4,
+   "times": "13 13 13 13"
+  },
+  {
+   "row": 2,
+   "name": "Waiting, straightens her ribbon",
+   "frames": 4,
+   "times": "14 14 26 26"
+  },
+  {
+   "row": 3,
+   "name": "Run, quick march",
+   "frames": 6,
+   "times": "6 6 6 6 6 6"
+  },
+  {
+   "row": 4,
+   "name": "Attack 1, knocks at the door",
+   "frames": 5,
+   "times": "9 4 22 5* 6"
+  },
+  {
+   "row": 5,
+   "name": "Attack 2, the boot",
+   "frames": 5,
+   "times": "8 4 20 6* 6"
+  },
+  {
+   "row": 6,
+   "name": "Attack 3, a deep bow",
+   "frames": 5,
+   "times": "9 5 24 8* 6"
+  },
+  {
+   "row": 7,
+   "name": "Air attack, rides her down",
+   "frames": 3,
+   "times": "8 5 18*"
+  },
+  {
+   "row": 8,
+   "name": "First Stone",
+   "frames": 6,
+   "times": "18 14 20 6 28* 6"
+  },
+  {
+   "row": 9,
+   "name": "Guard, and struck",
+   "frames": 2,
+   "times": "held 10"
+  },
+  {
+   "row": 10,
+   "name": "Victory, she takes the applause",
+   "frames": 4,
+   "times": "20 12 22 40"
+  }
+ ]
+}

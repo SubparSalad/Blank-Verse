@@ -1,0 +1,82 @@
+{
+ "name": "Post box",
+ "what": "drop a letter in the brass mouth. The red flag stands up when there is post for you",
+ "cell": [
+  58,
+  72
+ ],
+ "ground_point": [
+  22,
+  66
+ ],
+ "solid": [
+  16,
+  16
+ ],
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Waiting",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 1,
+   "name": "A letter goes in",
+   "frames": 4,
+   "times": "5 5 5 held",
+   "lights": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Post for you",
+   "frames": 4,
+   "times": "6 5 6 held",
+   "lights": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Opening",
+   "frames": 4,
+   "times": "6 5 5 held",
+   "lights": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Opened, a letter inside",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Opened, empty",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  }
+ ]
+}

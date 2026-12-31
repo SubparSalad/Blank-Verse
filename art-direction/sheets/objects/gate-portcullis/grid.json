@@ -1,0 +1,67 @@
+{
+ "name": "Portcullis",
+ "what": "forts and prisons. A chain and weight lift it",
+ "cell": [
+  98,
+  123
+ ],
+ "ground_point": [
+  49,
+  113
+ ],
+ "solid": [
+  88,
+  18
+ ],
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Shut",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Lifting",
+   "frames": 8,
+   "times": "6 7 7 7 7 5 5 held",
+   "lights": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Dropping",
+   "frames": 6,
+   "times": "5 4 3 6 5 held",
+   "lights": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Open",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  }
+ ]
+}

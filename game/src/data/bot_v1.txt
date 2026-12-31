@@ -1,0 +1,21 @@
+opt control 2
+skip 0
+begin
+wait 6
+shot v_open
+skip 1
+until 40 free
+wait 1
+shot v_strand
+play supper
+wait 5
+shot v_supper
+skip 1
+until 200 free
+room underfoot
+wait 1
+shot v_under
+room toe
+wait 1
+shot v_toe
+quit

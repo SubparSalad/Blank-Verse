@@ -1,0 +1,391 @@
+// Chapter 5 and the epilogue. Plans only, as in rooms2.txt. Most share a layout with an earlier place.
+@@ silentroad
+name The Silent Road
+theme field
+music -
+box 46 13 x=w:6-7
+bt field
+spot a at=3,7
+spot c1 at=4.4,6
+spot c2 at=3,9
+spot c3 at=5,8.4
+spot c4 at=6,6.4
+spot c5 at=6.6,8.6
+spot lullfar at=36,7
+spot lullnear at=31.4,7
+spot lullgone at=20,8.6
+put cart 14 4 0 w=4
+put well 24 4 0
+well at=24,4
+obj road_dog at=11,9.4
+obj road_cart at=14,5.4
+obj road_girl at=21,9
+npc rgirl gir 6 held stay pose=reach label=nothing at=21.6,8.6
+npc rman man 2 held stay pose=shout label=nothing at=12,4.6
+npc rwom wom 2 held stay label=nothing at=16.8,5
+trig road_lull at=28,1,2,11 if st=51 !roadlull
+trig road_end at=43,1,2,11 if st=51
+@@ larkendell
+name Larkendell
+theme town
+music lull
+box 24 14
+put house 6 2.6 0 w=6 d=3
+put house 17 2.6 0 w=6 d=3
+spot a at=4,10
+spot puddle at=12,8
+spot pudspot at=12,8.2
+spot pudside at=14,8.4
+spot sevlane at=19,9
+spot sevside at=17.6,9
+@@ cabin
+name The Lantern
+theme wood
+music -
+bt cabin
+box 18 11
+spot a at=9,8.6
+spot door at=9,8.6
+spot wheel at=9,3
+spot swingspot at=9,5
+spot c1 at=6.6,8
+spot c2 at=5.4,9
+spot c3 at=11.6,8
+spot c4 at=12.8,9
+spot c5 at=7.6,9.4
+spot f1 at=4,6
+spot f2 at=13.6,6
+spot f3 at=5.6,8
+spot f4 at=12,8.2
+spot f5 at=14.6,8.4
+put wheel 9 2 0
+@@ amberheld
+name The Amberwold
+theme field
+music amber
+bt amber
+box 40 18 x=w:7-9
+spot a at=3,8.6
+spot c1 at=4.6,8
+spot c2 at=3.6,10
+spot c3 at=5.6,9.6
+spot c4 at=6,7.2
+spot c5 at=7,8.8
+spot battlefield at=18,8
+spot ringside at=33,11
+spot ring at=33,6
+spot lullring at=35.6,8.4
+spot grey at=34,7
+spot r1 at=31.6,11.6
+spot r2 at=30,12.4
+spot r3 at=34.6,12
+spot r4 at=36,12.6
+spot r5 at=29.6,10.8
+npc gri mer 4 held stay label=nothing at=34,5.8
+npc ring1 ott 6 held stay label=nothing at=35,4.8
+npc ring2 dag 6 held stay label=nothing at=34.6,3.6
+npc ring3 pel 0 held stay label=nothing at=33.4,3.2
+npc ring4 mel 0 held stay label=nothing at=32.2,3.4
+npc ring5 cel 2 held stay label=nothing at=31.4,4.4
+npc ring6 fen 2 held stay label=nothing at=32,5.6
+trig road5 at=1,6,3,5 if st=51
+@@ amberfree
+name The Amberwold
+theme field
+music amber
+bt amber
+box 40 18 x=w:7-9
+spot a at=3,8.6
+spot c1 at=4.6,8
+spot c2 at=3.6,10
+spot c3 at=5.6,9.6
+spot c4 at=6,7.2
+spot c5 at=7,8.8
+spot battlefield at=18,8
+spot ringside at=33,11
+spot ring at=33,6
+spot lullring at=35.6,8.4
+spot grey at=34,7
+spot r1 at=31.6,11.6
+spot r2 at=30,12.4
+spot r3 at=34.6,12
+spot r4 at=36,12.6
+spot r5 at=29.6,10.8
+spot braspot at=18,8
+npc x1 sol 2 stay label=nothing at=12,6
+npc x2 sol 2 stay label=nothing at=11,9
+npc x3 grd 6 stay label=nothing at=24,6
+npc x4 grd 6 stay label=nothing at=25,9
+npc x5 boy 2 stay label=nothing at=21,10.6
+@@ ringfree
+name The Amberwold
+theme field
+music amber
+bt amber
+box 40 18 x=w:7-9
+spot a at=3,8.6
+spot c1 at=4.6,8
+spot c2 at=3.6,10
+spot c3 at=5.6,9.6
+spot c4 at=6,7.2
+spot c5 at=7,8.8
+spot battlefield at=18,8
+spot ringside at=33,11
+spot ring at=33,6
+spot lullring at=35.6,8.4
+spot grey at=34,7
+spot r1 at=31.6,11.6
+spot r2 at=30,12.4
+spot r3 at=34.6,12
+spot r4 at=36,12.6
+spot r5 at=29.6,10.8
+spot g1 at=35,4.8
+spot g2 at=36,7.4
+spot g3 at=32.6,3.4
+spot g4 at=34,3.4
+spot g5 at=31,5
+spot g6 at=32,7
+@@ solheld
+name Solanterre
+theme town
+music sola
+bt beach
+box 38 18 x=s:4-7
+spot a at=6,15.6
+spot gate at=16,9.4
+spot c1 at=14.6,10
+spot c2 at=17.4,10
+spot c3 at=19,10.6
+spot c4 at=13,10.8
+spot light at=28,2
+spot palacedoor at=11,5
+spot ferryman at=33.6,13
+spot ferryside at=32,13.8
+spot quayend at=30,13.6
+spot fc1 at=28.6,13
+spot fc2 at=28.4,14.4
+spot fc3 at=27,13.8
+spot fc4 at=26.6,12.6
+spot i at=6,11.4
+put house 11 2.8 0 w=8 d=3
+put house 6 7.8 0 w=5 d=3
+put house 24 5 0 w=5 d=3
+put stall 20 14.8 0
+put well 13.4 13.6 0
+put sign 9.4 9.4 0
+spot wellspot at=13.4,14.8
+spot wellside at=15,14.4
+npc sq que 6 held stay label=nothing at=20,8
+npc s1 wom 6 held stay label=nothing at=22.4,11.6
+npc s2 man 6 held stay label=nothing at=24,9
+npc s3 old 6 held stay label=nothing at=18,12.6
+npc ferryb bas 6 held stay pose=reach label=nothing at=33.6,13
+npc fgirl gir 2 held stay label=nothing at=32,12.6
+trig bastien5 at=26,11,5,5 if st=52 !basdone
+trig wick5_in at=34.6,8,2.6,8 again=1 if st=52
+@@ strandfree
+name Sennet Strand
+theme beach
+music strand
+bt beach
+map
+##########################################
+#........................................#
+#........................................#
+.........................................#
+..................................444....#
+..................................444....#
+#.............................11.........#
+#.............................11.........#
+#........................................#
+#........................................#
+#,,,.....................................#
+#.............,,,,.......................#
+~~~~~~~...............~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+end
+spot h at=8,6.3
+spot a at=2.6,4.4
+spot mumf at=31,6.4
+spot seat at=31,6.9
+put wreckhut 8 3 0
+put wreckhut 14 3 0 w=4.4
+put well 19 4 0
+put hulk 25 2.4 0
+put hulk 36.5 2.2 0
+put rib 21.5 9 0
+put gear 28 9.6 0
+put plates 23 6.2 0
+put crates 5 8 0
+put barrel 11 4.8 0
+put barrel 11.8 5.2 0
+put boat 12 10.4 0
+put lamp 17 6.4 0
+put fence 4 5.6 0 w=3
+put bucket 20.6 5.2 0
+put laundry 11 8 0 w=5
+spot axespot at=25.4,7
+@@ strandn2
+like strandn
+spot seat5 at=22,9
+spot stand5 at=22,10.4
+spot w1 at=20,9
+spot w2 at=18.4,9
+spot w3 at=16.6,6.2
+spot w4 at=18.8,6.2
+spot w5 at=21.0,6.2
+spot w6 at=23.2,6.2
+spot w7 at=25.4,6.2
+spot w8 at=24,9
+spot w9 at=26,9
+spot w10 at=28,9
+@@ tarrsupper
+name Tarriance
+theme town
+music tarr
+bt field
+box 36 14 x=w:6-8 e=e:6-8
+spot a at=2.6,7.6
+spot i at=8,5.6
+spot longtable at=18,8
+spot c1 at=4,7
+spot c2 at=3.4,9
+spot c3 at=5.2,8.6
+spot c4 at=5.4,6.2
+spot c5 at=6.4,7.6
+put longtable 18 9 0 w=16
+put well 6 11.4 0
+put sign 10.4 5.4 0
+spot t1 at=10.6,6.4
+spot t2 at=12.7,6.4
+spot t3 at=14.8,6.4
+spot t4 at=16.9,6.4
+spot t5 at=19.0,6.4
+spot t6 at=21.1,6.4
+spot t7 at=23.2,6.4
+spot t8 at=11.6,11.4
+spot t9 at=13.9,11.4
+spot t10 at=16.2,11.4
+spot t11 at=18.5,11.4
+spot t12 at=20.8,11.4
+spot t13 at=23.1,11.4
+spot cakespot at=19,11.4
+spot zenspot at=17,11.4
+obj sup_sev at=10.6,7.2 if ch=6
+obj sup_zen at=12.7,7.2 if ch=6
+obj sup_bri at=14.8,7.2 if ch=6
+obj sup_eva at=16.9,7.2 if ch=6
+obj sup_tor at=19,7.2 if ch=6
+obj sup_bra at=16.2,12 if ch=6
+obj sup_king at=20.8,12 if ch=6
+obj sup_mum at=11.6,12 if ch=6
+@@ wfloor1
+name The Wick: Floor 1
+theme town
+music wick0
+box 20 16 n=n:14-15
+spot a at=5,13
+spot door at=5,13
+spot c1 at=6.4,13.4
+spot c2 at=3.6,12.6
+spot c3 at=5,14.2
+spot c4 at=7.8,12.4
+key n trig up1 again=1
+spot stairs at=5,13
+spot c5 at=9,13.4
+spot zsit at=11,5
+spot standby at=12.6,6
+spot doorside at=14.6,4.4
+trig bye_cel at=11,2,7,3.4 if !byecel
+foe lf1 late enc=late,lateb once at=9,8
+@@ wfloor2
+name The Wick: Floor 2
+theme town
+music wick1
+box 20 16 n=n:14-15
+spot a at=5,13
+spot door at=5,13
+spot c1 at=6.4,13.4
+spot c2 at=3.6,12.6
+spot c3 at=5,14.2
+spot c4 at=7.8,12.4
+key n trig up2 again=1
+spot stairs at=5,13
+spot c5 at=9,13.4
+spot zsit at=11,5
+spot standby at=12.6,6
+spot doorside at=14.6,4.4
+trig bye_ott at=11,2,7,3.4 if !byeott
+foe lf2 lateb enc=lateb,lateb once at=8,7
+@@ wfloor3
+name The Wick: Floor 3
+theme town
+music wick2
+box 20 16 n=n:14-15
+spot a at=5,13
+spot door at=5,13
+spot c1 at=6.4,13.4
+spot c2 at=3.6,12.6
+spot c3 at=5,14.2
+spot c4 at=7.8,12.4
+key n trig up3 again=1
+spot stairs at=5,13
+spot c5 at=9,13.4
+spot zsit at=11,5
+spot standby at=12.6,6
+spot doorside at=14.6,4.4
+trig bye_twins at=11,2,7,3.4 if !byetwins
+foe lf3 lateb enc=late,lateb once at=9,8
+@@ wfloor4
+name The Wick: Floor 4
+theme town
+music wick3
+box 20 16 n=n:14-15
+spot a at=5,13
+spot door at=5,13
+spot c1 at=6.4,13.4
+spot c2 at=3.6,12.6
+spot c3 at=5,14.2
+spot c4 at=7.8,12.4
+key n trig up4 again=1
+spot stairs at=5,13
+spot c5 at=9,13.4
+spot zsit at=11,5
+spot standby at=12.6,6
+spot doorside at=14.6,4.4
+trig bye_dag at=11,2,7,3.4 if !byedag
+foe lf4 late enc=late,lateb once at=9,8
+@@ wfloor5
+name The Wick: Floor 5
+theme town
+music wick4
+box 20 16 n=n:14-15
+spot a at=5,13
+spot door at=5,13
+spot c1 at=6.4,13.4
+spot c2 at=3.6,12.6
+spot c3 at=5,14.2
+spot c4 at=7.8,12.4
+key n trig up5 again=1
+spot stairs at=5,13
+spot c5 at=9,13.4
+spot zsit at=11,5
+spot standby at=12.6,6
+spot doorside at=14.6,4.4
+trig bye_fen at=11,2,7,3.4 if !byefen
+@@ wicktop5
+name The Top of the Wick
+theme town
+music -
+box 22 12
+spot a at=5,9.6
+spot stairs at=5,9.6
+spot c1 at=6.4,9
+spot c2 at=8,10
+spot c3 at=4,8.2
+spot c4 at=9.4,8.6
+spot barge at=14,2
+spot glass at=13,4
+spot c5 at=3,10
+obj bucket5 at=7,5
+obj aboard at=13,4 if st=54

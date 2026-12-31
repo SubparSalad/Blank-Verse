@@ -1,0 +1,135 @@
+{
+ "name": "Old Twoleaf",
+ "cell": [
+  256,
+  160
+ ],
+ "ground_point": [
+  156,
+  15
+ ],
+ "faces": "left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Idle",
+   "detail": "its two leaves ripple along the ground",
+   "frames": [
+    "01_idle_1.png",
+    "01_idle_2.png",
+    "01_idle_3.png",
+    "01_idle_4.png"
+   ],
+   "times": "14 14 14 14"
+  },
+  {
+   "row": 1,
+   "name": "Walk",
+   "detail": "drags itself on three roots",
+   "frames": [
+    "02_walk_1.png",
+    "02_walk_2.png",
+    "02_walk_3.png",
+    "02_walk_4.png"
+   ],
+   "times": "10 10 10 10"
+  },
+  {
+   "row": 2,
+   "name": "Warning 1",
+   "detail": "draws one leaf back overhead",
+   "frames": [
+    "03_warning_1_1.png",
+    "03_warning_1_2.png"
+   ],
+   "times": "10 24"
+  },
+  {
+   "row": 3,
+   "name": "Attack 1",
+   "detail": "cracks it like a whip",
+   "frames": [
+    "04_attack_1_1.png",
+    "04_attack_1_2.png",
+    "04_attack_1_3.png",
+    "04_attack_1_4.png"
+   ],
+   "times": "5 6 12 12"
+  },
+  {
+   "row": 4,
+   "name": "Warning 2",
+   "detail": "raises both leaves",
+   "frames": [
+    "05_warning_2_1.png",
+    "05_warning_2_2.png"
+   ],
+   "times": "12 24"
+  },
+  {
+   "row": 5,
+   "name": "Attack 2",
+   "detail": "closes them like a trap",
+   "frames": [
+    "06_attack_2_1.png",
+    "06_attack_2_2.png",
+    "06_attack_2_3.png",
+    "06_attack_2_4.png"
+   ],
+   "times": "6 6 20 12"
+  },
+  {
+   "row": 6,
+   "name": "Drinks fog",
+   "detail": "holds its leaves up and heals",
+   "frames": [
+    "07_drinks_fog_1.png",
+    "07_drinks_fog_2.png"
+   ],
+   "times": "24 40"
+  },
+  {
+   "row": 7,
+   "name": "Hit",
+   "detail": "",
+   "frames": [
+    "08_hit_1.png"
+   ],
+   "times": "28"
+  },
+  {
+   "row": 8,
+   "name": "Held in time",
+   "detail": "",
+   "frames": [
+    "09_held_in_time_1.png"
+   ],
+   "times": "hold"
+  },
+  {
+   "row": 9,
+   "name": "Staggered",
+   "detail": "tangled in its own leaves",
+   "frames": [
+    "10_staggered_1.png",
+    "10_staggered_2.png"
+   ],
+   "times": "16 16"
+  },
+  {
+   "row": 10,
+   "name": "Defeated",
+   "detail": "wraps itself up and sleeps",
+   "frames": [
+    "11_defeated_1.png",
+    "11_defeated_2.png",
+    "11_defeated_3.png"
+   ],
+   "times": "10 12 hold"
+  }
+ ],
+ "title": "Old Twoleaf",
+ "sub": "Desert foe. A thousand years old, with two leaves, and it knows how to use them. # drawings.",
+ "spoiler": null
+}

@@ -1,0 +1,127 @@
+{
+ "name": "Bollard Bull",
+ "cell": [
+  216,
+  160
+ ],
+ "ground_point": [
+  106,
+  20
+ ],
+ "faces": "left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Idle",
+   "detail": "dozes with one eye on the boats",
+   "frames": [
+    "01_idle_1.png",
+    "01_idle_2.png",
+    "01_idle_3.png",
+    "01_idle_4.png"
+   ],
+   "times": "18 16 22 16"
+  },
+  {
+   "row": 1,
+   "name": "Move",
+   "detail": "heaves himself along",
+   "frames": [
+    "02_move_1.png",
+    "02_move_2.png",
+    "02_move_3.png",
+    "02_move_4.png"
+   ],
+   "times": "10 10 10 10"
+  },
+  {
+   "row": 2,
+   "name": "Warning 1",
+   "detail": "rears up",
+   "frames": [
+    "03_warning_1_1.png",
+    "03_warning_1_2.png",
+    "03_warning_1_3.png"
+   ],
+   "times": "8 10 16"
+  },
+  {
+   "row": 3,
+   "name": "Attack 1",
+   "detail": "falls on you",
+   "frames": [
+    "04_attack_1_1.png",
+    "04_attack_1_2.png",
+    "04_attack_1_3.png",
+    "04_attack_1_4.png"
+   ],
+   "times": "4 14 10 10"
+  },
+  {
+   "row": 4,
+   "name": "Warning 2",
+   "detail": "braces, tail up",
+   "frames": [
+    "05_warning_2_1.png",
+    "05_warning_2_2.png",
+    "05_warning_2_3.png"
+   ],
+   "times": "9 10 16"
+  },
+  {
+   "row": 5,
+   "name": "Attack 2",
+   "detail": "belly slide, tusks first",
+   "frames": [
+    "06_attack_2_1.png",
+    "06_attack_2_2.png",
+    "06_attack_2_3.png",
+    "06_attack_2_4.png"
+   ],
+   "times": "5 8 9 14"
+  },
+  {
+   "row": 6,
+   "name": "Hit",
+   "detail": "",
+   "frames": [
+    "07_hit_1.png"
+   ],
+   "times": "28"
+  },
+  {
+   "row": 7,
+   "name": "Held in time",
+   "detail": "",
+   "frames": [
+    "08_held_in_time_1.png"
+   ],
+   "times": "hold"
+  },
+  {
+   "row": 8,
+   "name": "Staggered",
+   "detail": "head swimming",
+   "frames": [
+    "09_staggered_1.png",
+    "09_staggered_2.png"
+   ],
+   "times": "18 18"
+  },
+  {
+   "row": 9,
+   "name": "Defeated",
+   "detail": "goes back to sleep",
+   "frames": [
+    "10_defeated_1.png",
+    "10_defeated_2.png",
+    "10_defeated_3.png"
+   ],
+   "times": "10 12 hold"
+  }
+ ],
+ "title": "Bollard Bull",
+ "sub": "New foe, fits any story. Free method. # drawings.",
+ "spoiler": null
+}

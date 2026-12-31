@@ -1,0 +1,103 @@
+{
+ "name": "Stone slab",
+ "what": "dungeons. It sinks into the floor when the ring is pushed",
+ "cell": [
+  90,
+  121
+ ],
+ "ground_point": [
+  45,
+  111
+ ],
+ "solid": [
+  80,
+  18
+ ],
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Shut",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Ready",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      45,
+      61,
+      "ffb450",
+      50
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Sinking",
+   "frames": 7,
+   "times": "8 6 6 6 6 8 held",
+   "lights": [
+    [
+     [
+      45,
+      61,
+      "ffb450",
+      50
+     ]
+    ],
+    [
+     [
+      45,
+      73,
+      "ffb450",
+      50
+     ]
+    ],
+    [
+     [
+      45,
+      89,
+      "ffb450",
+      50
+     ]
+    ],
+    [
+     [
+      45,
+      108,
+      "ffb450",
+      50
+     ]
+    ],
+    [
+     [
+      45,
+      129,
+      "ffb450",
+      50
+     ]
+    ],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Open",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  }
+ ]
+}

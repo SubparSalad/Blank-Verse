@@ -1,0 +1,223 @@
+{
+ "name": "Bracken Fox",
+ "cell": [
+  120,
+  92
+ ],
+ "foot": [
+  64,
+  78
+ ],
+ "faces": "right; mirror for left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Stand down",
+   "frames": 2,
+   "times": "40 10",
+   "files": [
+    "01_stand_down_1.png",
+    "01_stand_down_2.png"
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Stand side",
+   "frames": 3,
+   "times": "40 10 26",
+   "files": [
+    "02_stand_side_1.png",
+    "02_stand_side_2.png",
+    "02_stand_side_3.png"
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Stand up",
+   "frames": 2,
+   "times": "40 10",
+   "files": [
+    "03_stand_up_1.png",
+    "03_stand_up_2.png"
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Trot down",
+   "frames": 4,
+   "times": "7 7 7 7",
+   "files": [
+    "04_trot_down_1.png",
+    "04_trot_down_2.png",
+    "04_trot_down_3.png",
+    "04_trot_down_4.png"
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Trot side",
+   "frames": 4,
+   "times": "7 7 7 7",
+   "files": [
+    "05_trot_side_1.png",
+    "05_trot_side_2.png",
+    "05_trot_side_3.png",
+    "05_trot_side_4.png"
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Trot up",
+   "frames": 4,
+   "times": "7 7 7 7",
+   "files": [
+    "06_trot_up_1.png",
+    "06_trot_up_2.png",
+    "06_trot_up_3.png",
+    "06_trot_up_4.png"
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Runs down",
+   "frames": 5,
+   "times": "5 5 5 5 5",
+   "files": [
+    "07_runs_down_1.png",
+    "07_runs_down_2.png",
+    "07_runs_down_3.png",
+    "07_runs_down_4.png",
+    "07_runs_down_5.png"
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Runs side",
+   "frames": 5,
+   "times": "5 5 5 5 5",
+   "files": [
+    "08_runs_side_1.png",
+    "08_runs_side_2.png",
+    "08_runs_side_3.png",
+    "08_runs_side_4.png",
+    "08_runs_side_5.png"
+   ]
+  },
+  {
+   "row": 8,
+   "name": "Runs up",
+   "frames": 5,
+   "times": "5 5 5 5 5",
+   "files": [
+    "09_runs_up_1.png",
+    "09_runs_up_2.png",
+    "09_runs_up_3.png",
+    "09_runs_up_4.png",
+    "09_runs_up_5.png"
+   ]
+  },
+  {
+   "row": 9,
+   "name": "Notices you",
+   "frames": 2,
+   "times": "34 8",
+   "files": [
+    "10_notices_you_1.png",
+    "10_notices_you_2.png"
+   ]
+  },
+  {
+   "row": 10,
+   "name": "Looks back once",
+   "frames": 2,
+   "times": "40 8",
+   "files": [
+    "11_looks_back_once_1.png",
+    "11_looks_back_once_2.png"
+   ]
+  },
+  {
+   "row": 11,
+   "name": "Listens, then dives for a mouse",
+   "frames": 5,
+   "times": "24 10 9 10 24",
+   "files": [
+    "12_listens_then_dives_for_a_mouse_1.png",
+    "12_listens_then_dives_for_a_mouse_2.png",
+    "12_listens_then_dives_for_a_mouse_3.png",
+    "12_listens_then_dives_for_a_mouse_4.png",
+    "12_listens_then_dives_for_a_mouse_5.png"
+   ]
+  },
+  {
+   "row": 12,
+   "name": "Sniffs a trail",
+   "frames": 2,
+   "times": "9 9",
+   "files": [
+    "13_sniffs_a_trail_1.png",
+    "13_sniffs_a_trail_2.png"
+   ]
+  },
+  {
+   "row": 13,
+   "name": "Shakes its coat",
+   "frames": 2,
+   "times": "4 4",
+   "files": [
+    "14_shakes_its_coat_1.png",
+    "14_shakes_its_coat_2.png"
+   ]
+  },
+  {
+   "row": 14,
+   "name": "Yips",
+   "frames": 2,
+   "times": "6 12",
+   "files": [
+    "15_yips_1.png",
+    "15_yips_2.png"
+   ]
+  },
+  {
+   "row": 15,
+   "name": "Sit",
+   "frames": 2,
+   "times": "40 14",
+   "files": [
+    "16_sit_1.png",
+    "16_sit_2.png"
+   ]
+  },
+  {
+   "row": 16,
+   "name": "Yawns",
+   "frames": 2,
+   "times": "10 20",
+   "files": [
+    "17_yawns_1.png",
+    "17_yawns_2.png"
+   ]
+  },
+  {
+   "row": 17,
+   "name": "Sleep, nose under tail",
+   "frames": 2,
+   "times": "44 44",
+   "files": [
+    "18_sleep_nose_under_tail_1.png",
+    "18_sleep_nose_under_tail_2.png"
+   ]
+  },
+  {
+   "row": 18,
+   "name": "Held in time",
+   "frames": 1,
+   "times": "hold",
+   "files": [
+    "19_held_in_time_1.png"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,347 @@
+{
+ "name": "Weather, finds and field marks",
+ "cell": [
+  136,
+  176
+ ],
+ "anchor": [
+  66,
+  126
+ ],
+ "anchor_is": "the floor or the middle of the thing, as each row’s note says",
+ "unit": "times in 1/60 second",
+ "faces": "right",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Rain, a tile to repeat",
+   "times": "3 3 3 3",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "A tile 128 by 96, centred on the anchor. Lay them edge to edge over the picture",
+   "frames": [
+    "01_rain_a_tile_to_repeat_1.png",
+    "01_rain_a_tile_to_repeat_2.png",
+    "01_rain_a_tile_to_repeat_3.png",
+    "01_rain_a_tile_to_repeat_4.png"
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Rain hits the floor",
+   "times": "3 3 3 3",
+   "loop": true,
+   "layer": "ground",
+   "blend": "normal",
+   "use": "Scatter along the floor while it rains",
+   "frames": [
+    "02_rain_hits_the_floor_1.png",
+    "02_rain_hits_the_floor_2.png",
+    "02_rain_hits_the_floor_3.png",
+    "02_rain_hits_the_floor_4.png"
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Snow, a tile to repeat",
+   "times": "7 7 7 7 7 7",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "A tile 128 by 96. Lay them edge to edge",
+   "frames": [
+    "03_snow_a_tile_to_repeat_1.png",
+    "03_snow_a_tile_to_repeat_2.png",
+    "03_snow_a_tile_to_repeat_3.png",
+    "03_snow_a_tile_to_repeat_4.png",
+    "03_snow_a_tile_to_repeat_5.png",
+    "03_snow_a_tile_to_repeat_6.png"
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Leaves, a tile to repeat",
+   "times": "7 7 7 7 7 7 7 7",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Green, yellow and russet. A tile 128 by 96",
+   "frames": [
+    "04_leaves_a_tile_to_repeat_1.png",
+    "04_leaves_a_tile_to_repeat_2.png",
+    "04_leaves_a_tile_to_repeat_3.png",
+    "04_leaves_a_tile_to_repeat_4.png",
+    "04_leaves_a_tile_to_repeat_5.png",
+    "04_leaves_a_tile_to_repeat_6.png",
+    "04_leaves_a_tile_to_repeat_7.png",
+    "04_leaves_a_tile_to_repeat_8.png"
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Fireflies",
+   "times": "8 8 8 8 8 8",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Night. Anchor in the middle of the swarm",
+   "frames": [
+    "05_fireflies_1.png",
+    "05_fireflies_2.png",
+    "05_fireflies_3.png",
+    "05_fireflies_4.png",
+    "05_fireflies_5.png",
+    "05_fireflies_6.png"
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Chimney smoke",
+   "times": "9 9 9 9 9 9",
+   "loop": true,
+   "layer": "behind",
+   "blend": "normal",
+   "use": "Anchor on the top of the chimney",
+   "frames": [
+    "06_chimney_smoke_1.png",
+    "06_chimney_smoke_2.png",
+    "06_chimney_smoke_3.png",
+    "06_chimney_smoke_4.png",
+    "06_chimney_smoke_5.png",
+    "06_chimney_smoke_6.png"
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Campfire",
+   "times": "6 6 6 6 6 6",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Logs, stones, flame and rising embers. Anchor on the floor",
+   "frames": [
+    "07_campfire_1.png",
+    "07_campfire_2.png",
+    "07_campfire_3.png",
+    "07_campfire_4.png",
+    "07_campfire_5.png",
+    "07_campfire_6.png"
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Ripples on water",
+   "times": "7 7 7 7 7 7",
+   "loop": true,
+   "layer": "ground",
+   "blend": "normal",
+   "use": "Where a drop, a line or a step touches water",
+   "frames": [
+    "08_ripples_on_water_1.png",
+    "08_ripples_on_water_2.png",
+    "08_ripples_on_water_3.png",
+    "08_ripples_on_water_4.png",
+    "08_ripples_on_water_5.png",
+    "08_ripples_on_water_6.png"
+   ]
+  },
+  {
+   "row": 8,
+   "name": "Something found",
+   "times": "3 3 5 5 6 6 8",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Over a chest, a sparkle on the floor or a gift. Anchor on the thing",
+   "frames": [
+    "09_something_found_1.png",
+    "09_something_found_2.png",
+    "09_something_found_3.png",
+    "09_something_found_4.png",
+    "09_something_found_5.png",
+    "09_something_found_6.png",
+    "09_something_found_7.png"
+   ]
+  },
+  {
+   "row": 9,
+   "name": "Coins spill",
+   "times": "3 3 3 4 4 5 12",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Money from a chest, a pot or a beaten foe. Anchor on the floor",
+   "frames": [
+    "10_coins_spill_1.png",
+    "10_coins_spill_2.png",
+    "10_coins_spill_3.png",
+    "10_coins_spill_4.png",
+    "10_coins_spill_5.png",
+    "10_coins_spill_6.png",
+    "10_coins_spill_7.png"
+   ]
+  },
+  {
+   "row": 10,
+   "name": "Level up, far side",
+   "times": "4 4 4 4 4 4 5 8",
+   "loop": false,
+   "layer": "behind",
+   "blend": "normal",
+   "use": "Draw behind the figure, at the same time as the near side",
+   "frames": [
+    "11_level_up_far_side_1.png",
+    "11_level_up_far_side_2.png",
+    "11_level_up_far_side_3.png",
+    "11_level_up_far_side_4.png",
+    "11_level_up_far_side_5.png",
+    "11_level_up_far_side_6.png",
+    "11_level_up_far_side_7.png",
+    "11_level_up_far_side_8.png"
+   ]
+  },
+  {
+   "row": 11,
+   "name": "Level up, near side",
+   "times": "4 4 4 4 4 4 5 8",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Rings climb the body and break into stars over the head. Anchor on the floor",
+   "frames": [
+    "12_level_up_near_side_1.png",
+    "12_level_up_near_side_2.png",
+    "12_level_up_near_side_3.png",
+    "12_level_up_near_side_4.png",
+    "12_level_up_near_side_5.png",
+    "12_level_up_near_side_6.png",
+    "12_level_up_near_side_7.png",
+    "12_level_up_near_side_8.png"
+   ]
+  },
+  {
+   "row": 12,
+   "name": "Saving spot",
+   "times": "9 9 9 9 9 9",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "A floating open book with turning pages. Anchor in the middle of it",
+   "frames": [
+    "13_saving_spot_1.png",
+    "13_saving_spot_2.png",
+    "13_saving_spot_3.png",
+    "13_saving_spot_4.png",
+    "13_saving_spot_5.png",
+    "13_saving_spot_6.png"
+   ]
+  },
+  {
+   "row": 13,
+   "name": "Footprints",
+   "times": "30 30 20 20 20",
+   "loop": false,
+   "layer": "ground",
+   "blend": "normal",
+   "use": "Left in sand, snow or mud. They wear away, drawing by drawing",
+   "frames": [
+    "14_footprints_1.png",
+    "14_footprints_2.png",
+    "14_footprints_3.png",
+    "14_footprints_4.png",
+    "14_footprints_5.png"
+   ]
+  },
+  {
+   "row": 14,
+   "name": "Surprise",
+   "times": "3 3 4 30",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Someone sees something. Also a foe spotting the party",
+   "frames": [
+    "15_surprise_1.png",
+    "15_surprise_2.png",
+    "15_surprise_3.png",
+    "15_surprise_4.png"
+   ]
+  },
+  {
+   "row": 15,
+   "name": "Question",
+   "times": "3 3 4 30",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Puzzled",
+   "frames": [
+    "16_question_1.png",
+    "16_question_2.png",
+    "16_question_3.png",
+    "16_question_4.png"
+   ]
+  },
+  {
+   "row": 16,
+   "name": "Cross",
+   "times": "3 3 5 5",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Annoyed or angry. Play twice",
+   "frames": [
+    "17_cross_1.png",
+    "17_cross_2.png",
+    "17_cross_3.png",
+    "17_cross_4.png"
+   ]
+  },
+  {
+   "row": 17,
+   "name": "Sweat drop",
+   "times": "5 5 6 20",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Awkward. Slides down beside the head",
+   "frames": [
+    "18_sweat_drop_1.png",
+    "18_sweat_drop_2.png",
+    "18_sweat_drop_3.png",
+    "18_sweat_drop_4.png"
+   ]
+  },
+  {
+   "row": 18,
+   "name": "At a loss",
+   "times": "8 10 10 24",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Dots arrive one at a time",
+   "frames": [
+    "19_at_a_loss_1.png",
+    "19_at_a_loss_2.png",
+    "19_at_a_loss_3.png",
+    "19_at_a_loss_4.png"
+   ]
+  },
+  {
+   "row": 19,
+   "name": "Glad",
+   "times": "3 3 5 8",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "A bright idea or good news",
+   "frames": [
+    "20_glad_1.png",
+    "20_glad_2.png",
+    "20_glad_3.png",
+    "20_glad_4.png"
+   ]
+  }
+ ]
+}

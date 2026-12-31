@@ -1,0 +1,128 @@
+{
+ "name": "Torquil: skills",
+ "cell": [
+  476,
+  230
+ ],
+ "anchor": [
+  194,
+  179
+ ],
+ "anchor_is": "the floor point named in each note; faces right",
+ "unit": "times in 1/60 second",
+ "faces": "right",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Two, to Be Sure",
+   "times": "3 3 3 3",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Two arrows, one a breath behind. Flies right. Verve 14",
+   "frames": [
+    "01_two_to_be_sure_1.png",
+    "01_two_to_be_sure_2.png",
+    "01_two_to_be_sure_3.png",
+    "01_two_to_be_sure_4.png"
+   ]
+  },
+  {
+   "row": 1,
+   "name": "One Breath",
+   "times": "10 9 3 4 6 8 8",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "A held breath, then arrows pin the ground round the foe. Then use the stopped time sheet. Verve 25. Anchor on the floor under it",
+   "frames": [
+    "02_one_breath_1.png",
+    "02_one_breath_2.png",
+    "02_one_breath_3.png",
+    "02_one_breath_4.png",
+    "02_one_breath_5.png",
+    "02_one_breath_6.png",
+    "02_one_breath_7.png"
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Forgive the Arrow",
+   "times": "8 4 4 4 5 6 8",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "One heavy shot that cannot miss. Verve 30. Anchor on the middle of the foe",
+   "frames": [
+    "03_forgive_the_arrow_1.png",
+    "03_forgive_the_arrow_2.png",
+    "03_forgive_the_arrow_3.png",
+    "03_forgive_the_arrow_4.png",
+    "03_forgive_the_arrow_5.png",
+    "03_forgive_the_arrow_6.png",
+    "03_forgive_the_arrow_7.png"
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Weather Report",
+   "times": "6 6 5 5 5 6 8 10",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Dry, with arrows later. Verve 28. Anchor on the floor in the middle of the foes",
+   "frames": [
+    "04_weather_report_1.png",
+    "04_weather_report_2.png",
+    "04_weather_report_3.png",
+    "04_weather_report_4.png",
+    "04_weather_report_5.png",
+    "04_weather_report_6.png",
+    "04_weather_report_7.png",
+    "04_weather_report_8.png"
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Grace Before Meals",
+   "times": "6 6 6 6 6 10 10 10 12",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Candles light one by one, then warmth for everyone. Play when the chant ends. Verve 30. Anchor on the floor in the middle of the party",
+   "frames": [
+    "05_grace_before_meals_1.png",
+    "05_grace_before_meals_2.png",
+    "05_grace_before_meals_3.png",
+    "05_grace_before_meals_4.png",
+    "05_grace_before_meals_5.png",
+    "05_grace_before_meals_6.png",
+    "05_grace_before_meals_7.png",
+    "05_grace_before_meals_8.png",
+    "05_grace_before_meals_9.png"
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Letters to Elodie",
+   "times": "10 6 6 6 6 6 6 8 8 10 14",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Every letter that was never sent goes at once. Verve 100. Anchor at Torquil’s feet",
+   "frames": [
+    "06_letters_to_elodie_1.png",
+    "06_letters_to_elodie_2.png",
+    "06_letters_to_elodie_3.png",
+    "06_letters_to_elodie_4.png",
+    "06_letters_to_elodie_5.png",
+    "06_letters_to_elodie_6.png",
+    "06_letters_to_elodie_7.png",
+    "06_letters_to_elodie_8.png",
+    "06_letters_to_elodie_9.png",
+    "06_letters_to_elodie_10.png",
+    "06_letters_to_elodie_11.png"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,140 @@
+{
+ "name": "Dead Letters",
+ "cell": [
+  268,
+  140
+ ],
+ "ground_point": [
+  180,
+  22
+ ],
+ "faces": "left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Idle",
+   "detail": "hovers; the letters turn",
+   "frames": [
+    "01_idle_1.png",
+    "01_idle_2.png",
+    "01_idle_3.png",
+    "01_idle_4.png"
+   ],
+   "times": "11 11 11 11"
+  },
+  {
+   "row": 1,
+   "name": "Move",
+   "detail": "",
+   "frames": [
+    "02_move_1.png",
+    "02_move_2.png",
+    "02_move_3.png",
+    "02_move_4.png"
+   ],
+   "times": "6 6 6 6"
+  },
+  {
+   "row": 2,
+   "name": "Scatter",
+   "detail": "lets a blow pass through",
+   "frames": [
+    "03_scatter_1.png",
+    "03_scatter_2.png",
+    "03_scatter_3.png"
+   ],
+   "times": "4 14 6"
+  },
+  {
+   "row": 3,
+   "name": "Warning 1",
+   "detail": "draws itself up tight",
+   "frames": [
+    "04_warning_1_1.png",
+    "04_warning_1_2.png",
+    "04_warning_1_3.png"
+   ],
+   "times": "8 9 13"
+  },
+  {
+   "row": 4,
+   "name": "Attack 1",
+   "detail": "swoops through as one long stream",
+   "frames": [
+    "05_attack_1_1.png",
+    "05_attack_1_2.png",
+    "05_attack_1_3.png",
+    "05_attack_1_4.png"
+   ],
+   "times": "4 14 6 9"
+  },
+  {
+   "row": 5,
+   "name": "Warning 2",
+   "detail": "both hands up, the robe loosens",
+   "frames": [
+    "06_warning_2_1.png",
+    "06_warning_2_2.png",
+    "06_warning_2_3.png"
+   ],
+   "times": "8 10 14"
+  },
+  {
+   "row": 6,
+   "name": "Attack 2",
+   "detail": "deals a ring of letters, then shuts it",
+   "frames": [
+    "07_attack_2_1.png",
+    "07_attack_2_2.png",
+    "07_attack_2_3.png",
+    "07_attack_2_4.png",
+    "07_attack_2_5.png"
+   ],
+   "times": "5 10 8 12 8"
+  },
+  {
+   "row": 7,
+   "name": "Hit",
+   "detail": "",
+   "frames": [
+    "08_hit_1.png"
+   ],
+   "times": "28"
+  },
+  {
+   "row": 8,
+   "name": "Held in time",
+   "detail": "",
+   "frames": [
+    "09_held_in_time_1.png"
+   ],
+   "times": "hold"
+  },
+  {
+   "row": 9,
+   "name": "Staggered",
+   "detail": "the paper sags",
+   "frames": [
+    "10_staggered_1.png",
+    "10_staggered_2.png"
+   ],
+   "times": "16 16"
+  },
+  {
+   "row": 10,
+   "name": "Defeated",
+   "detail": "falls, and is sealed; last drawing: tied up, ready to post",
+   "frames": [
+    "11_defeated_1.png",
+    "11_defeated_2.png",
+    "11_defeated_3.png",
+    "11_defeated_4.png"
+   ],
+   "times": "8 10 20 hold"
+  }
+ ],
+ "title": "Dead Letters",
+ "sub": "Haunted foe. First pass, free method. # drawings.",
+ "spoiler": null
+}

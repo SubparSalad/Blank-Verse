@@ -1,0 +1,243 @@
+{
+ "name": "Seal Pup",
+ "cell": [
+  84,
+  64
+ ],
+ "foot": [
+  42,
+  52
+ ],
+ "faces": "right; mirror for left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Rest down",
+   "frames": 3,
+   "times": "60 5 40",
+   "files": [
+    "01_rest_down_1.png",
+    "01_rest_down_2.png",
+    "01_rest_down_3.png"
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Rest side",
+   "frames": 3,
+   "times": "60 5 40",
+   "files": [
+    "02_rest_side_1.png",
+    "02_rest_side_2.png",
+    "02_rest_side_3.png"
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Rest up",
+   "frames": 2,
+   "times": "60 40",
+   "files": [
+    "03_rest_up_1.png",
+    "03_rest_up_2.png"
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Shuffles down",
+   "frames": 3,
+   "times": "9 7 11",
+   "files": [
+    "04_shuffles_down_1.png",
+    "04_shuffles_down_2.png",
+    "04_shuffles_down_3.png"
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Shuffles side",
+   "frames": 3,
+   "times": "9 7 11",
+   "files": [
+    "05_shuffles_side_1.png",
+    "05_shuffles_side_2.png",
+    "05_shuffles_side_3.png"
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Shuffles up",
+   "frames": 3,
+   "times": "9 7 11",
+   "files": [
+    "06_shuffles_up_1.png",
+    "06_shuffles_up_2.png",
+    "06_shuffles_up_3.png"
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Bends like a banana",
+   "frames": 2,
+   "times": "50 50",
+   "files": [
+    "07_bends_like_a_banana_1.png",
+    "07_bends_like_a_banana_2.png"
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Yawns",
+   "frames": 3,
+   "times": "10 26 10",
+   "files": [
+    "08_yawns_1.png",
+    "08_yawns_2.png",
+    "08_yawns_3.png"
+   ]
+  },
+  {
+   "row": 8,
+   "name": "Notices you",
+   "frames": 2,
+   "times": "26 30",
+   "files": [
+    "09_notices_you_1.png",
+    "09_notices_you_2.png"
+   ]
+  },
+  {
+   "row": 9,
+   "name": "Scratches its belly",
+   "frames": 3,
+   "times": "8 8 16",
+   "files": [
+    "10_scratches_its_belly_1.png",
+    "10_scratches_its_belly_2.png",
+    "10_scratches_its_belly_3.png"
+   ]
+  },
+  {
+   "row": 10,
+   "name": "Claps the ground",
+   "frames": 3,
+   "times": "8 6 10",
+   "files": [
+    "11_claps_the_ground_1.png",
+    "11_claps_the_ground_2.png",
+    "11_claps_the_ground_3.png"
+   ]
+  },
+  {
+   "row": 11,
+   "name": "Slips into the water",
+   "frames": 3,
+   "times": "8 8 8",
+   "files": [
+    "12_slips_into_the_water_1.png",
+    "12_slips_into_the_water_2.png",
+    "12_slips_into_the_water_3.png"
+   ]
+  },
+  {
+   "row": 12,
+   "name": "Bobs in the water",
+   "frames": 3,
+   "times": "40 40 8",
+   "files": [
+    "13_bobs_in_the_water_1.png",
+    "13_bobs_in_the_water_2.png",
+    "13_bobs_in_the_water_3.png"
+   ]
+  },
+  {
+   "row": 13,
+   "name": "Bobs, facing away",
+   "frames": 2,
+   "times": "40 40",
+   "files": [
+    "14_bobs_facing_away_1.png",
+    "14_bobs_facing_away_2.png"
+   ]
+  },
+  {
+   "row": 14,
+   "name": "Swims on top, side",
+   "frames": 4,
+   "times": "9 9 9 9",
+   "files": [
+    "15_swims_on_top_side_1.png",
+    "15_swims_on_top_side_2.png",
+    "15_swims_on_top_side_3.png",
+    "15_swims_on_top_side_4.png"
+   ]
+  },
+  {
+   "row": 15,
+   "name": "Swims on top, down",
+   "frames": 4,
+   "times": "9 9 9 9",
+   "files": [
+    "16_swims_on_top_down_1.png",
+    "16_swims_on_top_down_2.png",
+    "16_swims_on_top_down_3.png",
+    "16_swims_on_top_down_4.png"
+   ]
+  },
+  {
+   "row": 16,
+   "name": "Swims on top, up",
+   "frames": 4,
+   "times": "9 9 9 9",
+   "files": [
+    "17_swims_on_top_up_1.png",
+    "17_swims_on_top_up_2.png",
+    "17_swims_on_top_up_3.png",
+    "17_swims_on_top_up_4.png"
+   ]
+  },
+  {
+   "row": 17,
+   "name": "Swims under water",
+   "frames": 4,
+   "times": "8 8 8 8",
+   "files": [
+    "18_swims_under_water_1.png",
+    "18_swims_under_water_2.png",
+    "18_swims_under_water_3.png",
+    "18_swims_under_water_4.png"
+   ]
+  },
+  {
+   "row": 18,
+   "name": "Rolls over under water",
+   "frames": 3,
+   "times": "9 16 9",
+   "files": [
+    "19_rolls_over_under_water_1.png",
+    "19_rolls_over_under_water_2.png",
+    "19_rolls_over_under_water_3.png"
+   ]
+  },
+  {
+   "row": 19,
+   "name": "Sleep",
+   "frames": 2,
+   "times": "60 60",
+   "files": [
+    "20_sleep_1.png",
+    "20_sleep_2.png"
+   ]
+  },
+  {
+   "row": 20,
+   "name": "Held in time",
+   "frames": 1,
+   "times": "hold",
+   "files": [
+    "21_held_in_time_1.png"
+   ]
+  }
+ ]
+}

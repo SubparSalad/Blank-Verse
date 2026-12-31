@@ -1,0 +1,134 @@
+{
+ "name": "Hired Duellist",
+ "cell": [
+  236,
+  166
+ ],
+ "ground_point": [
+  138,
+  20
+ ],
+ "faces": "left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Idle",
+   "detail": "on guard",
+   "frames": [
+    "01_idle_1.png",
+    "01_idle_2.png",
+    "01_idle_3.png",
+    "01_idle_4.png"
+   ],
+   "times": "13 13 13 13"
+  },
+  {
+   "row": 1,
+   "name": "Run",
+   "detail": "",
+   "frames": [
+    "02_run_1.png",
+    "02_run_2.png",
+    "02_run_3.png",
+    "02_run_4.png",
+    "02_run_5.png",
+    "02_run_6.png"
+   ],
+   "times": "6 6 6 6 6 6"
+  },
+  {
+   "row": 2,
+   "name": "Warning 1",
+   "detail": "salutes, then draws the arm back",
+   "frames": [
+    "03_warning_1_1.png",
+    "03_warning_1_2.png",
+    "03_warning_1_3.png"
+   ],
+   "times": "14 8 12"
+  },
+  {
+   "row": 3,
+   "name": "Attack 1",
+   "detail": "one very long lunge",
+   "frames": [
+    "04_attack_1_1.png",
+    "04_attack_1_2.png",
+    "04_attack_1_3.png",
+    "04_attack_1_4.png"
+   ],
+   "times": "3 18 8 8"
+  },
+  {
+   "row": 4,
+   "name": "Attack 2",
+   "detail": "high, low, then the lunge",
+   "frames": [
+    "05_attack_2_1.png",
+    "05_attack_2_2.png",
+    "05_attack_2_3.png",
+    "05_attack_2_4.png",
+    "05_attack_2_5.png",
+    "05_attack_2_6.png",
+    "05_attack_2_7.png"
+   ],
+   "times": "7 9 7 11 16 8 8"
+  },
+  {
+   "row": 5,
+   "name": "Parry",
+   "detail": "turns the blade and answers",
+   "frames": [
+    "06_parry_1.png",
+    "06_parry_2.png",
+    "06_parry_3.png",
+    "06_parry_4.png"
+   ],
+   "times": "4 16 12 8"
+  },
+  {
+   "row": 6,
+   "name": "Hit",
+   "detail": "high and low",
+   "frames": [
+    "07_hit_1.png",
+    "07_hit_2.png"
+   ],
+   "times": "28 28"
+  },
+  {
+   "row": 7,
+   "name": "Held in time",
+   "detail": "",
+   "frames": [
+    "08_held_in_time_1.png"
+   ],
+   "times": "hold"
+  },
+  {
+   "row": 8,
+   "name": "Staggered",
+   "detail": "leans on the sword",
+   "frames": [
+    "09_staggered_1.png",
+    "09_staggered_2.png"
+   ],
+   "times": "16 16"
+  },
+  {
+   "row": 9,
+   "name": "Defeated",
+   "detail": "takes off her hat to you",
+   "frames": [
+    "10_defeated_1.png",
+    "10_defeated_2.png",
+    "10_defeated_3.png"
+   ],
+   "times": "10 14 hold"
+  }
+ ],
+ "title": "Hired Duellist",
+ "sub": "New foe, fits any story. First pass, free method. # drawings.",
+ "spoiler": null
+}

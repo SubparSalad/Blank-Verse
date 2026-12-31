@@ -1,0 +1,72 @@
+{
+ "name": "Fruit basket",
+ "what": "it does not break, it spills",
+ "cell": [
+  65,
+  38
+ ],
+ "ground_point": [
+  18,
+  30
+ ],
+ "solid": [
+  26,
+  26
+ ],
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Full",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Bumped",
+   "frames": 4,
+   "times": "4 4 4 held",
+   "lights": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Tipping over",
+   "frames": 6,
+   "times": "5 5 5 5 6 6",
+   "lights": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Spilt",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Empty",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  }
+ ]
+}

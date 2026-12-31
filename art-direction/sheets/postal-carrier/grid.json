@@ -1,0 +1,109 @@
+{
+ "name": "Postal carrier",
+ "cell": [
+  160,
+  152
+ ],
+ "foot": [
+  70,
+  136
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Stand down",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 1,
+   "name": "Stand side",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 2,
+   "name": "Stand up",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 3,
+   "name": "Walk down",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 4,
+   "name": "Walk side",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 5,
+   "name": "Walk up",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 6,
+   "name": "Talk",
+   "frames": 3,
+   "times": "10 8 10"
+  },
+  {
+   "row": 7,
+   "name": "Runs the round",
+   "frames": 4,
+   "times": "6 6 6 6"
+  },
+  {
+   "row": 8,
+   "name": "Letter for you!",
+   "frames": 2,
+   "times": "30 30"
+  },
+  {
+   "row": 9,
+   "name": "Sounds the horn",
+   "frames": 2,
+   "times": "14 40"
+  },
+  {
+   "row": 10,
+   "name": "It\u2019s in here somewhere",
+   "frames": 2,
+   "times": "12 12"
+  },
+  {
+   "row": 11,
+   "name": "Out of breath",
+   "frames": 2,
+   "times": "16 16"
+  },
+  {
+   "row": 12,
+   "name": "Salutes",
+   "frames": 1,
+   "times": "50"
+  },
+  {
+   "row": 13,
+   "name": "Laugh",
+   "frames": 2,
+   "times": "8 8"
+  },
+  {
+   "row": 14,
+   "name": "Surprise",
+   "frames": 1,
+   "times": "40"
+  },
+  {
+   "row": 15,
+   "name": "Sad",
+   "frames": 1,
+   "times": "60"
+  }
+ ]
+}

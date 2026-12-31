@@ -1,0 +1,83 @@
+{
+ "name": "Notice board",
+ "what": "jobs and news. A brass pin and a glow mark a new one",
+ "cell": [
+  66,
+  79
+ ],
+ "ground_point": [
+  33,
+  69
+ ],
+ "solid": [
+  58,
+  8
+ ],
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Notices up",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Stirred",
+   "frames": 4,
+   "times": "8 8 8 held",
+   "lights": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 2,
+   "name": "A new one",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      20,
+      21,
+      "ffd070",
+      20
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Cleared",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Notices up, turned left",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Notices up, turned right",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  }
+ ]
+}

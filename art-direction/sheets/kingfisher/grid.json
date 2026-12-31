@@ -1,0 +1,191 @@
+{
+ "name": "Kingfisher",
+ "cell": [
+  84,
+  72
+ ],
+ "foot": [
+  40,
+  58
+ ],
+ "faces": "right; mirror for left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Perched down",
+   "frames": 2,
+   "times": "40 20",
+   "files": [
+    "01_perched_down_1.png",
+    "01_perched_down_2.png"
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Perched side",
+   "frames": 3,
+   "times": "40 20 24",
+   "files": [
+    "02_perched_side_1.png",
+    "02_perched_side_2.png",
+    "02_perched_side_3.png"
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Perched up",
+   "frames": 2,
+   "times": "40 20",
+   "files": [
+    "03_perched_up_1.png",
+    "03_perched_up_2.png"
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Bobs its head",
+   "frames": 2,
+   "times": "7 7",
+   "files": [
+    "04_bobs_its_head_1.png",
+    "04_bobs_its_head_2.png"
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Hovers",
+   "frames": 2,
+   "times": "3 3",
+   "files": [
+    "05_hovers_1.png",
+    "05_hovers_2.png"
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Dives",
+   "frames": 3,
+   "times": "5 5 4",
+   "files": [
+    "06_dives_1.png",
+    "06_dives_2.png",
+    "06_dives_3.png"
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Bursts out with a fish",
+   "frames": 2,
+   "times": "5 5",
+   "files": [
+    "07_bursts_out_with_a_fish_1.png",
+    "07_bursts_out_with_a_fish_2.png"
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Knocks the fish on its branch",
+   "frames": 2,
+   "times": "6 6",
+   "files": [
+    "08_knocks_the_fish_on_its_branch_1.png",
+    "08_knocks_the_fish_on_its_branch_2.png"
+   ]
+  },
+  {
+   "row": 8,
+   "name": "Swallows",
+   "frames": 2,
+   "times": "14 20",
+   "files": [
+    "09_swallows_1.png",
+    "09_swallows_2.png"
+   ]
+  },
+  {
+   "row": 9,
+   "name": "Notices you",
+   "frames": 1,
+   "times": "20",
+   "files": [
+    "10_notices_you_1.png"
+   ]
+  },
+  {
+   "row": 10,
+   "name": "Flies side",
+   "frames": 4,
+   "times": "3 3 3 3",
+   "files": [
+    "11_flies_side_1.png",
+    "11_flies_side_2.png",
+    "11_flies_side_3.png",
+    "11_flies_side_4.png"
+   ]
+  },
+  {
+   "row": 11,
+   "name": "Flies down",
+   "frames": 4,
+   "times": "3 3 3 3",
+   "files": [
+    "12_flies_down_1.png",
+    "12_flies_down_2.png",
+    "12_flies_down_3.png",
+    "12_flies_down_4.png"
+   ]
+  },
+  {
+   "row": 12,
+   "name": "Flies up",
+   "frames": 4,
+   "times": "3 3 3 3",
+   "files": [
+    "13_flies_up_1.png",
+    "13_flies_up_2.png",
+    "13_flies_up_3.png",
+    "13_flies_up_4.png"
+   ]
+  },
+  {
+   "row": 13,
+   "name": "Lands",
+   "frames": 2,
+   "times": "6 6",
+   "files": [
+    "14_lands_1.png",
+    "14_lands_2.png"
+   ]
+  },
+  {
+   "row": 14,
+   "name": "Shakes off the water",
+   "frames": 2,
+   "times": "4 4",
+   "files": [
+    "15_shakes_off_the_water_1.png",
+    "15_shakes_off_the_water_2.png"
+   ]
+  },
+  {
+   "row": 15,
+   "name": "Sleep",
+   "frames": 2,
+   "times": "46 46",
+   "files": [
+    "16_sleep_1.png",
+    "16_sleep_2.png"
+   ]
+  },
+  {
+   "row": 16,
+   "name": "Held in time",
+   "frames": 1,
+   "times": "hold",
+   "files": [
+    "17_held_in_time_1.png"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "cell": [
+  160,
+  152
+ ],
+ "foot": [
+  70,
+  136
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Entrance, the axe lands first",
+   "frames": 4,
+   "times": "12 10 18 8"
+  },
+  {
+   "row": 1,
+   "name": "Ready, axe in front",
+   "frames": 4,
+   "times": "11 11 11 11"
+  },
+  {
+   "row": 2,
+   "name": "Waiting, balances the axe",
+   "frames": 4,
+   "times": "20 14 10 24"
+  },
+  {
+   "row": 3,
+   "name": "Run",
+   "frames": 6,
+   "times": "6 6 6 6 6 6"
+  },
+  {
+   "row": 4,
+   "name": "Attack 1, up from below",
+   "frames": 5,
+   "times": "4 4 18 4* 6"
+  },
+  {
+   "row": 5,
+   "name": "Attack 2, turns right round",
+   "frames": 5,
+   "times": "6 4 16 4* 5"
+  },
+  {
+   "row": 6,
+   "name": "Attack 3, changes hands",
+   "frames": 7,
+   "times": "5 8 6 4 22 5* 6"
+  },
+  {
+   "row": 7,
+   "name": "Air attack, turning",
+   "frames": 3,
+   "times": "7 4 16*"
+  },
+  {
+   "row": 8,
+   "name": "Hard Over",
+   "frames": 8,
+   "times": "8 6 5 6 4 26 8* 6"
+  },
+  {
+   "row": 9,
+   "name": "Guard, and struck",
+   "frames": 2,
+   "times": "held 10"
+  },
+  {
+   "row": 10,
+   "name": "Victory, back to back",
+   "frames": 4,
+   "times": "8 20 16 40"
+  }
+ ]
+}

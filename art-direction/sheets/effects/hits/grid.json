@@ -1,0 +1,250 @@
+{
+ "name": "Hits",
+ "cell": [
+  203,
+  181
+ ],
+ "anchor": [
+  100,
+  94
+ ],
+ "anchor_is": "where the blow lands",
+ "unit": "times in 1/60 second",
+ "faces": "right",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Light hit",
+   "times": "2 3 3 3 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "The first and second blow of a combo",
+   "frames": [
+    "01_light_hit_1.png",
+    "01_light_hit_2.png",
+    "01_light_hit_3.png",
+    "01_light_hit_4.png",
+    "01_light_hit_5.png"
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Heavy hit",
+   "times": "3 4 4 4 4 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Axe, hammer, a big foe",
+   "frames": [
+    "02_heavy_hit_1.png",
+    "02_heavy_hit_2.png",
+    "02_heavy_hit_3.png",
+    "02_heavy_hit_4.png",
+    "02_heavy_hit_5.png",
+    "02_heavy_hit_6.png"
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Last hit of a combo",
+   "times": "3 4 4 4 4 3 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Freeze the picture 7 ticks on the second drawing",
+   "frames": [
+    "03_last_hit_of_a_combo_1.png",
+    "03_last_hit_of_a_combo_2.png",
+    "03_last_hit_of_a_combo_3.png",
+    "03_last_hit_of_a_combo_4.png",
+    "03_last_hit_of_a_combo_5.png",
+    "03_last_hit_of_a_combo_6.png",
+    "03_last_hit_of_a_combo_7.png"
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Cut",
+   "times": "2 3 4 3 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Blades and claws. Turn it with the swing: mirror it for a rising cut",
+   "frames": [
+    "04_cut_1.png",
+    "04_cut_2.png",
+    "04_cut_3.png",
+    "04_cut_4.png",
+    "04_cut_5.png"
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Thrust",
+   "times": "2 3 4 3 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Spear and arrow. The lines leave on the far side",
+   "frames": [
+    "05_thrust_1.png",
+    "05_thrust_2.png",
+    "05_thrust_3.png",
+    "05_thrust_4.png",
+    "05_thrust_5.png"
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Blunt hit",
+   "times": "3 4 4 4 4 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Hammer, staff, fists and pillows",
+   "frames": [
+    "06_blunt_hit_1.png",
+    "06_blunt_hit_2.png",
+    "06_blunt_hit_3.png",
+    "06_blunt_hit_4.png",
+    "06_blunt_hit_5.png",
+    "06_blunt_hit_6.png"
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Hit on metal",
+   "times": "2 3 4 4 4 4 4",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Machines and bells. Sparks fall back down",
+   "frames": [
+    "07_hit_on_metal_1.png",
+    "07_hit_on_metal_2.png",
+    "07_hit_on_metal_3.png",
+    "07_hit_on_metal_4.png",
+    "07_hit_on_metal_5.png",
+    "07_hit_on_metal_6.png",
+    "07_hit_on_metal_7.png"
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Hit on stone",
+   "times": "3 4 4 5 5 5",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Stone skin, walls, shells. Every chip turns",
+   "frames": [
+    "08_hit_on_stone_1.png",
+    "08_hit_on_stone_2.png",
+    "08_hit_on_stone_3.png",
+    "08_hit_on_stone_4.png",
+    "08_hit_on_stone_5.png",
+    "08_hit_on_stone_6.png"
+   ]
+  },
+  {
+   "row": 8,
+   "name": "Hit on cloth and straw",
+   "times": "2 4 4 5 6 6",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Coats, uniforms, padded machines. Stuffing drifts",
+   "frames": [
+    "09_hit_on_cloth_and_straw_1.png",
+    "09_hit_on_cloth_and_straw_2.png",
+    "09_hit_on_cloth_and_straw_3.png",
+    "09_hit_on_cloth_and_straw_4.png",
+    "09_hit_on_cloth_and_straw_5.png",
+    "09_hit_on_cloth_and_straw_6.png"
+   ]
+  },
+  {
+   "row": 9,
+   "name": "Hit on jelly",
+   "times": "2 4 4 5 5 5",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Soft foes. Strands first, then drops",
+   "frames": [
+    "10_hit_on_jelly_1.png",
+    "10_hit_on_jelly_2.png",
+    "10_hit_on_jelly_3.png",
+    "10_hit_on_jelly_4.png",
+    "10_hit_on_jelly_5.png",
+    "10_hit_on_jelly_6.png"
+   ]
+  },
+  {
+   "row": 10,
+   "name": "No use",
+   "times": "2 3 3 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "A blow that bounces off armour. Small and cold on purpose",
+   "frames": [
+    "11_no_use_1.png",
+    "11_no_use_2.png",
+    "11_no_use_3.png",
+    "11_no_use_4.png"
+   ]
+  },
+  {
+   "row": 11,
+   "name": "Guard",
+   "times": "2 3 4 4 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "In front of the raised weapon",
+   "frames": [
+    "12_guard_1.png",
+    "12_guard_2.png",
+    "12_guard_3.png",
+    "12_guard_4.png",
+    "12_guard_5.png"
+   ]
+  },
+  {
+   "row": 12,
+   "name": "Guard, well timed",
+   "times": "2 3 4 4 5 6 6",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "A well timed guard gives Verve back, so a drop of it jumps out",
+   "frames": [
+    "13_guard_well_timed_1.png",
+    "13_guard_well_timed_2.png",
+    "13_guard_well_timed_3.png",
+    "13_guard_well_timed_4.png",
+    "13_guard_well_timed_5.png",
+    "13_guard_well_timed_6.png",
+    "13_guard_well_timed_7.png"
+   ]
+  },
+  {
+   "row": 13,
+   "name": "Light on the ground",
+   "times": "2 6 10 14 18",
+   "loop": false,
+   "layer": "ground, add light",
+   "blend": "add",
+   "use": "Lay it on the floor under the hit, brightening what is there. Full in 2 ticks, gone in 50",
+   "frames": [
+    "14_light_on_the_ground_1.png",
+    "14_light_on_the_ground_2.png",
+    "14_light_on_the_ground_3.png",
+    "14_light_on_the_ground_4.png",
+    "14_light_on_the_ground_5.png"
+   ]
+  }
+ ]
+}

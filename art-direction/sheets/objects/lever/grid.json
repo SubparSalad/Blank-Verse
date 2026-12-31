@@ -1,0 +1,248 @@
+{
+ "name": "Floor lever",
+ "what": "pull the brass knob",
+ "cell": [
+  72,
+  71
+ ],
+ "ground_point": [
+  36,
+  59
+ ],
+ "solid": [
+  42,
+  26
+ ],
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Left",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      36,
+      60,
+      "9fe8ee",
+      18
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Pulled across",
+   "frames": 6,
+   "times": "6 4 4 4 6 held",
+   "lights": [
+    [
+     [
+      36,
+      60,
+      "9fe8ee",
+      18
+     ]
+    ],
+    [
+     [
+      36,
+      60,
+      "9fe8ee",
+      18
+     ]
+    ],
+    [
+     [
+      36,
+      60,
+      "9fe8ee",
+      18
+     ]
+    ],
+    [
+     [
+      36,
+      60,
+      "9fe8ee",
+      18
+     ]
+    ],
+    [
+     [
+      36,
+      60,
+      "9fe8ee",
+      18
+     ]
+    ],
+    [
+     [
+      36,
+      60,
+      "9fe8ee",
+      18
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Right",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      36,
+      60,
+      "9fe8ee",
+      18
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Pulled back",
+   "frames": 6,
+   "times": "6 4 4 4 6 held",
+   "lights": [
+    [
+     [
+      36,
+      60,
+      "9fe8ee",
+      18
+     ]
+    ],
+    [
+     [
+      36,
+      60,
+      "9fe8ee",
+      18
+     ]
+    ],
+    [
+     [
+      36,
+      60,
+      "9fe8ee",
+      18
+     ]
+    ],
+    [
+     [
+      36,
+      60,
+      "9fe8ee",
+      18
+     ]
+    ],
+    [
+     [
+      36,
+      60,
+      "9fe8ee",
+      18
+     ]
+    ],
+    [
+     [
+      36,
+      60,
+      "9fe8ee",
+      18
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Stuck",
+   "frames": 4,
+   "times": "4 4 4 20",
+   "lights": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Handle missing",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Left, turned left",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      27,
+      59,
+      "9fe8ee",
+      18
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Right, turned left",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      27,
+      59,
+      "9fe8ee",
+      18
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 8,
+   "name": "Left, turned right",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      45,
+      59,
+      "9fe8ee",
+      18
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 9,
+   "name": "Right, turned right",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      45,
+      59,
+      "9fe8ee",
+      18
+     ]
+    ]
+   ]
+  }
+ ]
+}

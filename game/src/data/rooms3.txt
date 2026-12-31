@@ -1,0 +1,205 @@
+// Chapter 3 places. Plans only, as in rooms2.txt.
+@@ solanterre
+name Solanterre
+theme town
+music sola
+bt beach
+box 38 18 x=s:4-7
+key x door map sol
+spot a at=6,15.6
+spot gate at=16,9.4
+spot c1 at=14.6,10
+spot c2 at=17.4,10
+spot c3 at=19,10.6
+spot c4 at=13,10.8
+spot light at=28,2
+spot palacedoor at=11,5
+spot ferryman at=33.6,13
+spot ferryside at=32,13.8
+spot quayend at=30,13.6
+spot fc1 at=28.6,13
+spot fc2 at=28.4,14.4
+spot fc3 at=27,13.8
+spot fc4 at=26.6,12.6
+spot i at=6,11.4
+put house 11 2.8 0 w=8 d=3
+put house 6 7.8 0 w=5 d=3
+put house 24 5 0 w=5 d=3
+put stall 20 14.8 0
+put well 13.4 13.6 0
+put sign 9.4 9.4 0
+well at=13.4,13.6
+door sinn:e 4 at=5.4,9.4,1.2,1
+obj duty_sol at=9.4,9.4
+obj palace_shut at=9,4.6 if st>=32 st<35
+trig palace_in at=9,4.4,4,1.8 if st=31
+trig balcony_door at=9.4,4.4,3.4,1.9 again=1 if st=35
+obj t_shouse at=24,6.8
+shop t_smerch mer 0 sol at=20,16.2
+npc ferryman bas 4 stay label=ferry at=33.6,13 if st<34
+npc ferryman2 bas 4 stay label=ferry_idle at=33.6,13 if st=35
+npc sfish old 2 stay label=t_sfish at=26,10.6
+npc sbun wom 0 label=t_sbun at=22.4,11.6
+npc sguard sol 0 label=t_sguard at=14.6,5.6
+npc steach sch 0 stay label=t_steach at=26.6,7.4
+npc skid gir 0 pose=jump label=t_skid at=29,8.6
+npc snob wom 6 label=t_snob at=18.4,6.6
+npc torqf tor 0 label=t_torq at=21,8.6 if st=35 !torq2
+enter sol_in if st=30
+spot wellspot at=13.4,14.8
+spot wellside at=15,14.4
+enter sol4_in if st=41 jail_ok !sol4
+enter speech if st=45 !speechdone
+@@ sinn
+name The Long Morning
+theme wood
+music inn
+camp 1
+box 18 11 e=s:8-9
+key e door solanterre:i 0
+spot a at=9,8.8
+spot e at=9,8.6
+put table 6 6.8 0
+put counter 5 2.6 0
+npc sinnk wom 0 label=t_sinn far at=5,1.8
+spot sickbed at=12.6,3.4
+spot sickchair at=11,5
+spot s1 at=14,5
+spot s2 at=9.4,3.6
+spot s3 at=10,6.4
+enter zen4 if sol4 !zen4done
+@@ palace
+name The Palace of Solanterre
+theme town
+music sola
+box 30 15
+spot a at=12,12.6
+spot hallend at=12,11.4
+spot throne at=12,3
+spot evastand at=9.4,4
+spot kings at=14.6,3.4
+spot lullp at=13.6,9
+spot c1 at=10.4,10
+spot c2 at=13.8,11
+spot c3 at=9,11.6
+spot gallery at=21,9
+spot evag at=23.4,8
+spot c4 at=19.6,9.8
+spot c5 at=18.4,8.4
+spot c6 at=19.8,7
+spot hammer at=26,5.6
+spot side at=3,12
+@@ wavefoot
+name The Standing Wave
+theme brass
+music amber
+bt beach
+box 26 14 n=n:19-20
+key n door wave2:s 4
+spot a at=6,11
+spot landing at=6,10.4
+spot boat at=4,12
+spot c1 at=7.6,11
+spot c2 at=4.8,9.6
+spot c3 at=8.6,9.8
+spot c4 at=9.8,11.2
+spot top at=14,1
+spot nn at=20,2.6
+npc bubble mer 0 held stay label=wave_sailor at=13,5
+@@ wave2
+name The Standing Wave: Inside
+theme brass
+music amber
+bt beach
+box 28 16 s=s:3-4 n=n:23-24
+key s door wavefoot:nn 0
+key n door wavepool:s 4
+spot a at=4,13.6
+spot s at=4,13.6
+spot nn at=24,2.6
+spot fish at=9,3
+trig wave_first at=2,9,8,2 if !wave1
+obj wave_turn at=14,8 if !eva_turn
+obj wave_bubble at=20,11
+gate wg 2 eva_turn at=24,1.6
+@@ wavepool
+name The Standing Wave: The Crest
+theme brass
+music amber
+bt beach
+box 24 14 s=s:3-4 n=n:19-20
+key s door wave2:nn 0
+key n door logcabin:s 4
+spot a at=4,11.6
+spot s at=4,11.6
+spot nn at=20,2.6
+spot pool at=12,6
+trig brine_in at=6,3,3,9 if st=33 !brinedone
+@@ logcabin
+name The Records Ship
+theme wood
+music sad
+box 16 11 s=s:3-4
+key s door wavepool:nn 0
+spot a at=4,8.6
+spot s at=4,8.6
+spot log at=10,4.4
+spot z1 at=6,7
+spot z2 at=4.6,6
+spot z3 at=7.4,8.2
+spot z4 at=3,7.4
+trig logship at=6,3,4,4 if brinedone !logdone
+@@ guest
+name A Room in the Palace
+theme wood
+music lull
+box 16 11
+spot a at=8,8.4
+spot chair at=6,5.4
+spot lulldesk at=9.6,5
+spot table at=8,6
+spot door at=8,9
+put bed 13 2.6 0
+@@ balcony
+name The Palace Balcony
+theme town
+music supper
+box 24 11
+spot a at=12,5
+spot rail at=12,5
+spot front at=12,8
+spot crowd at=12,10
+spot lullb at=6,4
+spot queenb at=17.6,3.6
+spot c1 at=15,5
+spot c2 at=9.6,5
+spot c3 at=8,6.4
+spot c4 at=16.4,6.4
+@@ wickfoot
+name The Wick
+theme town
+music wick0
+box 20 16 n=n:14-15
+key n door wicktop:stairs 4
+spot a at=5,13
+spot door at=5,13
+spot c1 at=6.4,13.4
+spot c2 at=3.6,12.6
+spot c3 at=5,14.2
+spot c4 at=7.8,12.4
+obj wick_plaque at=10,2.4
+trig wick_mid at=2,6,16,2 if st=36 !wickmid
+@@ wicktop
+name The Top of the Wick
+theme town
+music -
+box 22 12
+spot a at=5,9.6
+spot stairs at=5,9.6
+spot c1 at=6.4,9
+spot c2 at=8,10
+spot c3 at=4,8.2
+spot c4 at=9.4,8.6
+spot barge at=14,2
+spot glass at=13,4
+enter wicktop_in if st=36

@@ -1,0 +1,168 @@
+{
+ "name": "Donkey",
+ "cell": [
+  176,
+  136
+ ],
+ "foot": [
+  80,
+  118
+ ],
+ "coats": [
+  "grey",
+  "brown",
+  "dun"
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Stand down",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 1,
+   "name": "Stand side",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 2,
+   "name": "Stand up",
+   "frames": 2,
+   "times": "44 44"
+  },
+  {
+   "row": 3,
+   "name": "Walk down",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 4,
+   "name": "Walk side",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 5,
+   "name": "Walk up",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 6,
+   "name": "Run",
+   "frames": 5,
+   "times": "5 5 5 5 5"
+  },
+  {
+   "row": 7,
+   "name": "Trots",
+   "frames": 4,
+   "times": "6 6 6 6"
+  },
+  {
+   "row": 8,
+   "name": "Brays",
+   "frames": 4,
+   "times": "10 14 10 20"
+  },
+  {
+   "row": 9,
+   "name": "Will not move",
+   "frames": 3,
+   "times": "14 12 40"
+  },
+  {
+   "row": 10,
+   "name": "Turns its ears",
+   "frames": 3,
+   "times": "10 10 24"
+  },
+  {
+   "row": 11,
+   "name": "Kicks out",
+   "frames": 4,
+   "times": "8 5 10 7"
+  },
+  {
+   "row": 12,
+   "name": "Grazes",
+   "frames": 4,
+   "times": "20 9 9 14"
+  },
+  {
+   "row": 13,
+   "name": "Chews, thinking",
+   "frames": 3,
+   "times": "10 10 10"
+  },
+  {
+   "row": 14,
+   "name": "Curls its lip",
+   "frames": 3,
+   "times": "8 16 24"
+  },
+  {
+   "row": 15,
+   "name": "Swishes at flies",
+   "frames": 4,
+   "times": "8 8 8 16"
+  },
+  {
+   "row": 16,
+   "name": "Turns to look",
+   "frames": 3,
+   "times": "10 50 6"
+  },
+  {
+   "row": 17,
+   "name": "Leans in for a scratch",
+   "frames": 3,
+   "times": "14 20 20"
+  },
+  {
+   "row": 18,
+   "name": "Startled",
+   "frames": 2,
+   "times": "6 20"
+  },
+  {
+   "row": 19,
+   "name": "Shakes itself",
+   "frames": 2,
+   "times": "5 5"
+  },
+  {
+   "row": 20,
+   "name": "Dozes on its feet",
+   "frames": 3,
+   "times": "60 60 10"
+  },
+  {
+   "row": 21,
+   "name": "Lies down",
+   "frames": 3,
+   "times": "56 40 6"
+  },
+  {
+   "row": 22,
+   "name": "Asleep",
+   "frames": 2,
+   "times": "56 56"
+  },
+  {
+   "row": 23,
+   "name": "Rolls in the dust",
+   "frames": 3,
+   "times": "10 10 10"
+  },
+  {
+   "row": 24,
+   "name": "Held in time",
+   "frames": 1,
+   "times": "hold"
+  }
+ ]
+}

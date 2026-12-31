@@ -1,0 +1,51 @@
+{
+ "name": "Great bell",
+ "what": "pull the red rope. A cracked one has turned green and lost it",
+ "cell": [
+  72,
+  82
+ ],
+ "ground_point": [
+  36,
+  76
+ ],
+ "solid": [
+  66,
+  18
+ ],
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Still",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Ringing",
+   "frames": 6,
+   "times": "8 6 8 8 6 8",
+   "lights": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Cracked and silent",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  }
+ ]
+}

@@ -1,0 +1,324 @@
+{
+ "cell": [
+  192,
+  168
+ ],
+ "foot": [
+  84,
+  148
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Entrance",
+   "frames": 4,
+   "times": "22 24 8 8"
+  },
+  {
+   "row": 1,
+   "name": "Ready",
+   "frames": 4,
+   "times": "12 12 12 12"
+  },
+  {
+   "row": 2,
+   "name": "Waiting, throws a verse away",
+   "frames": 3,
+   "times": "30 26 22"
+  },
+  {
+   "row": 3,
+   "name": "Run",
+   "frames": 6,
+   "times": "5 5 5 5 5 5"
+  },
+  {
+   "row": 4,
+   "name": "Dash",
+   "frames": 2,
+   "times": "5 5"
+  },
+  {
+   "row": 5,
+   "name": "Jump and land",
+   "frames": 5,
+   "times": "4 6 6 6 8*"
+  },
+  {
+   "row": 6,
+   "name": "Attack 1, jab",
+   "frames": 5,
+   "times": "4 9 3 16 5*"
+  },
+  {
+   "row": 7,
+   "name": "Attack 2, bonk",
+   "frames": 5,
+   "times": "4 10 3 18 6*"
+  },
+  {
+   "row": 8,
+   "name": "Attack 3, turn and rap",
+   "frames": 5,
+   "times": "6 4 5 18 6*"
+  },
+  {
+   "row": 9,
+   "name": "Air attack, parasol",
+   "frames": 3,
+   "times": "8 4 16*"
+  },
+  {
+   "row": 10,
+   "name": "Flourish, a verse",
+   "frames": 5,
+   "times": "16 14 14 6 22*"
+  },
+  {
+   "row": 11,
+   "name": "Sixty-Four Versions",
+   "frames": 9,
+   "times": "24 10 12 12 12 12 14 34 30"
+  },
+  {
+   "row": 12,
+   "name": "Hush Now, hold a foe",
+   "frames": 3,
+   "times": "16 10 22*"
+  },
+  {
+   "row": 13,
+   "name": "Weave",
+   "frames": 3,
+   "times": "8 8 8"
+  },
+  {
+   "row": 14,
+   "name": "Line Break",
+   "frames": 3,
+   "times": "5 8 5*"
+  },
+  {
+   "row": 15,
+   "name": "Guard, and struck",
+   "frames": 2,
+   "times": "held 10"
+  },
+  {
+   "row": 16,
+   "name": "Use an item",
+   "frames": 3,
+   "times": "10 22 20"
+  },
+  {
+   "row": 17,
+   "name": "Hit, high and low",
+   "frames": 2,
+   "times": "28 28"
+  },
+  {
+   "row": 18,
+   "name": "Knocked down",
+   "frames": 3,
+   "times": "10 6 held"
+  },
+  {
+   "row": 19,
+   "name": "Getting up",
+   "frames": 3,
+   "times": "14 12 6"
+  },
+  {
+   "row": 20,
+   "name": "Low health",
+   "frames": 2,
+   "times": "26 26"
+  },
+  {
+   "row": 21,
+   "name": "Dizzy",
+   "frames": 2,
+   "times": "16 16"
+  },
+  {
+   "row": 22,
+   "name": "Fallen",
+   "frames": 2,
+   "times": "30 30"
+  },
+  {
+   "row": 23,
+   "name": "Victory",
+   "frames": 5,
+   "times": "16 8 8 30 24"
+  },
+  {
+   "row": 24,
+   "name": "Stand down",
+   "frames": 3,
+   "times": "34 34 6"
+  },
+  {
+   "row": 25,
+   "name": "Stand, half turned",
+   "frames": 3,
+   "times": "34 34 6"
+  },
+  {
+   "row": 26,
+   "name": "Stand side",
+   "frames": 3,
+   "times": "34 34 6"
+  },
+  {
+   "row": 27,
+   "name": "Stand, half away",
+   "frames": 2,
+   "times": "34 34"
+  },
+  {
+   "row": 28,
+   "name": "Stand up",
+   "frames": 2,
+   "times": "34 34"
+  },
+  {
+   "row": 29,
+   "name": "Walk down",
+   "frames": 6,
+   "times": "7 7 7 7 7 7"
+  },
+  {
+   "row": 30,
+   "name": "Walk, half turned",
+   "frames": 6,
+   "times": "7 7 7 7 7 7"
+  },
+  {
+   "row": 31,
+   "name": "Walk side",
+   "frames": 6,
+   "times": "7 7 7 7 7 7"
+  },
+  {
+   "row": 32,
+   "name": "Walk, half away",
+   "frames": 6,
+   "times": "7 7 7 7 7 7"
+  },
+  {
+   "row": 33,
+   "name": "Walk up",
+   "frames": 6,
+   "times": "7 7 7 7 7 7"
+  },
+  {
+   "row": 34,
+   "name": "Talk",
+   "frames": 4,
+   "times": "9 9 9 12"
+  },
+  {
+   "row": 35,
+   "name": "Surprise",
+   "frames": 2,
+   "times": "8 40"
+  },
+  {
+   "row": 36,
+   "name": "Laugh",
+   "frames": 3,
+   "times": "7 7 14"
+  },
+  {
+   "row": 37,
+   "name": "Sad",
+   "frames": 2,
+   "times": "44 44"
+  },
+  {
+   "row": 38,
+   "name": "Angry",
+   "frames": 3,
+   "times": "6 6 16"
+  },
+  {
+   "row": 39,
+   "name": "Think",
+   "frames": 2,
+   "times": "50 40"
+  },
+  {
+   "row": 40,
+   "name": "Nod",
+   "frames": 3,
+   "times": "6 10 12"
+  },
+  {
+   "row": 41,
+   "name": "Sit",
+   "frames": 2,
+   "times": "60 8"
+  },
+  {
+   "row": 42,
+   "name": "Sleep",
+   "frames": 2,
+   "times": "56 56"
+  },
+  {
+   "row": 43,
+   "name": "Listen and note down",
+   "frames": 4,
+   "times": "26 26 8 8"
+  },
+  {
+   "row": 44,
+   "name": "Cleans her glasses",
+   "frames": 4,
+   "times": "10 10 10 10"
+  },
+  {
+   "row": 45,
+   "name": "No staff, stand down",
+   "frames": 3,
+   "times": "34 34 6"
+  },
+  {
+   "row": 46,
+   "name": "No staff, stand side",
+   "frames": 2,
+   "times": "34 34"
+  },
+  {
+   "row": 47,
+   "name": "No staff, stand up",
+   "frames": 2,
+   "times": "34 34"
+  },
+  {
+   "row": 48,
+   "name": "No staff, walk down",
+   "frames": 6,
+   "times": "7 7 7 7 7 7"
+  },
+  {
+   "row": 49,
+   "name": "No staff, walk side",
+   "frames": 6,
+   "times": "7 7 7 7 7 7"
+  },
+  {
+   "row": 50,
+   "name": "No staff, walk up",
+   "frames": 6,
+   "times": "7 7 7 7 7 7"
+  },
+  {
+   "row": 51,
+   "name": "Cough",
+   "frames": 2,
+   "times": "8 10"
+  }
+ ]
+}

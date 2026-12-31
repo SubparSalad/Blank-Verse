@@ -1,0 +1,85 @@
+{
+ "name": "Great-grandmother",
+ "cell": [
+  160,
+  152
+ ],
+ "foot": [
+  70,
+  136
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Stand down",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 1,
+   "name": "Stand side",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 2,
+   "name": "Stand up",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 3,
+   "name": "Walk down",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 4,
+   "name": "Walk side",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 5,
+   "name": "Walk up",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 6,
+   "name": "Talk",
+   "frames": 3,
+   "times": "10 8 10"
+  },
+  {
+   "row": 7,
+   "name": "Rocks by the fire",
+   "frames": 4,
+   "times": "16 16 16 16"
+  },
+  {
+   "row": 8,
+   "name": "Over her spectacles",
+   "frames": 2,
+   "times": "40 40"
+  },
+  {
+   "row": 9,
+   "name": "Tells an old tale",
+   "frames": 3,
+   "times": "24 24 24"
+  },
+  {
+   "row": 10,
+   "name": "Waves you closer",
+   "frames": 2,
+   "times": "12 12"
+  },
+  {
+   "row": 11,
+   "name": "Nods off",
+   "frames": 2,
+   "times": "60 60"
+  }
+ ]
+}

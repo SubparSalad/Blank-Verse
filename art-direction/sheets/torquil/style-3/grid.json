@@ -1,0 +1,78 @@
+{
+ "cell": [
+  192,
+  168
+ ],
+ "foot": [
+  84,
+  148
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Entrance, the arrow comes home",
+   "frames": 4,
+   "times": "20 10 14 8"
+  },
+  {
+   "row": 1,
+   "name": "Ready, the bow lies level",
+   "frames": 4,
+   "times": "18 18 18 18"
+  },
+  {
+   "row": 2,
+   "name": "Waiting, plays her string",
+   "frames": 4,
+   "times": "14 34 14 40"
+  },
+  {
+   "row": 3,
+   "name": "Run, aiming as he goes",
+   "frames": 6,
+   "times": "5 5 5 5 5 5"
+  },
+  {
+   "row": 4,
+   "name": "Attack 1, from the hip",
+   "frames": 5,
+   "times": "4 7 3 16* 5"
+  },
+  {
+   "row": 5,
+   "name": "Attack 2, changes hands",
+   "frames": 6,
+   "times": "6 9 3 16 4* 5"
+  },
+  {
+   "row": 6,
+   "name": "Attack 3, turns right round, three arrows",
+   "frames": 6,
+   "times": "5 5 10 3 20* 5"
+  },
+  {
+   "row": 7,
+   "name": "Air attack, sitting on the air",
+   "frames": 3,
+   "times": "8 3 16*"
+  },
+  {
+   "row": 8,
+   "name": "Three Good Mornings",
+   "frames": 7,
+   "times": "24 10 12 14 8 24* 24"
+  },
+  {
+   "row": 9,
+   "name": "Guard, and struck",
+   "frames": 2,
+   "times": "held 10"
+  },
+  {
+   "row": 10,
+   "name": "Victory, they bow to each other",
+   "frames": 4,
+   "times": "14 20 34 40"
+  }
+ ]
+}

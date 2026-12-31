@@ -1,0 +1,1131 @@
+// Chapter 3: The Lantern (scenes 3.1 to 3.9). Places are named spots, set by rooms3.txt.
+
+// ================= 3.1 the light
+== sol_in if st=30
+@st 31
+@put sev :c1 4
+@put zen :c2 4
+@put bri :c3 4
+@put lull :c4 4
+@music sola
+@cam :light 3 3
+@wait 1.4
+> White terraces go down to the water like a wedding cake that somebody has been very careful with. Above the masts, just above them, hangs a light.
+@wait 1.2
+> It’s about the colour of nine o’clock in the morning. It’s evening.
+@wait 1
+CAZ/open: Oh.
+@wait 1
+CAZ: What’s holding it up?
+SEVERINE: Faith, according to the pamphlet.
+@wait .6
+GALLIARD: Caz, could we stand under a roof?
+CAZ: It’s not raining.
+GALLIARD: I’d like to stand under a roof, please.
+@cam -
+@wait .8
+ZENOBIA: Well, Fen? You’ve not said a word since the hill. What sort of cloud is it?
+@wait 1.4
+ZENOBIA: Fen?
+@wait 1
+FENNIMORE: It’s lower.
+ZENOBIA: Lower than what?
+@wait 1.2
+FENNIMORE: Than I thought it would be. That’s all. From the... from the pictures.
+@wait .8
+> Fennimore has been in a cellar for forty years. There weren’t any pictures. Zenobia opens her mouth, looks at him, and shuts it again.
+@wait .8
+LULL: I’ve seen it eleven times. I still take my hat off.
+> He does. He doesn’t look at the light, though. He’s looking at the school under it, where they’re letting the children out.
+@wait 1
+LULL: Come along. The queen dines at seven, and she’s never once been late.
+@walk lull :palacedoor
+@rm lull
+@goal Climb the terraces to the palace. The queen is expecting the Warden’s party.
+@next palace
+@autosave
+
+== palace_shut
+> The palace. The door handles are shaped like little suns, and are warm.
+
+// ================= 3.2 the prince and the hammer
+== palace_in if st=31
+@fadeout
+@room palace :hallend 0
+@put queen :throne 6
+@put eva :evastand 6
+@put lull :lullp 0
+@put sev :c1 0
+@put zen :c2 0
+@put bri :c3 0
+@music sola
+@fadein
+QUEEN: Warden Lull. You write such careful letters.
+LULL: Majesty. You read them, then.
+@wait 1
+QUEEN: Every word.
+@wait 1.2
+> It’s a perfectly polite silence. You could cut yourself on it.
+@wait .8
+LULL: We’ve come about the archer. He wasn’t yours.
+QUEEN: No. I should have sent someone with better manners.
+BRISKA: His manners were lovely.
+@wait .8
+QUEEN: Then we’re agreed that nobody has done anything. You’ll stay for the festival. All of Halcyra ought to be seen eating at one table. My son will show you the city.
+@dir eva 4
+EVARISTE: Mother. I’ve an engagement.
+QUEEN: With whom?
+EVARISTE: A bath.
+@wait .8
+QUEEN: Evariste.
+EVARISTE: ...Welcome to Solanterre. It is white. It is on a hill. That concludes the tour.
+@fadeout
+@goto tour
+== tour
+@room palace :gallery 2
+@put eva :evag 6
+@put sev :c4 2
+@put zen :c5 2
+@put bri :c6 2
+@fadein
+EVARISTE: On your left, a painting of me. On your right, a better painting of me. Do keep up, I’m getting tired.
+CAZ: You’ve walked forty feet.
+EVARISTE: In these shoes.
+@wait .6
+CAZ/open: What’s THAT?
+@cam :hammer 1
+@wait .8
+> On a velvet cushion, behind a rope, lies a hammer with a head the size of a loaf tin. There is a small gold plaque. THE FOUNDATION HAMMER.
+EVARISTE: That. Once a year I tap a stone with it, and everybody claps. It’s frightfully heavy. Two men hold the other end.
+CAZ: That’s a banker’s mallet! That’s a proper banker’s mallet, look at the flat on it! Why’s it got a RIBBON on it?
+@cam -
+@wait .8
+Voice=dag: Good question.
+@wait 1.2
+@emo eva !
+EVARISTE: Who said that?
+OTTOLINE: Dag? Dagmara! You’re wearing a bow!
+Voice=dag: Not my idea.
+@wait .8
+FENNIMORE: Dag, have you been awake all this time? Didn’t you say anything?
+@wait .6
+DAGMARA: Nobody asked me anything.
+@wait 1.2
+SEVERINE: Then it is a Graver, and under the Treaty—
+DAGMARA: You. Good shoulders. Bad stance.
+SEVERINE: ...I beg your pardon?
+@wait .6
+CAZ: You want carrying? I’ve got a hand free. Zenobia’s not big enough, and Briska’ll sell you.
+BRISKA: I’d get a good price.
+@wait .8
+DAGMARA: No. Him.
+@wait 1.2
+> Everyone turns round to see who is behind the prince. There is nobody behind the prince.
+EVARISTE: Me? Madam, I don’t lift. It’s well known. I once pulled something opening a letter.
+DAGMARA: You counted the stones.
+@wait .8
+EVARISTE: I’m sorry?
+DAGMARA: Every year. Before you tap.
+@wait 1.4
+@dir eva 4
+EVARISTE: ...One likes to know that they’re all still there.
+@wait 1
+> He goes over to the cushion. He looks to see whether anyone’s laughing. He takes hold of the handle as if it belonged to somebody else.
+DAGMARA: Bend your knees, Highness.
+@pose eva kneel
+@wait .8
+@sfx clank
+@shake 3
+@wait .6
+@pose eva -
+EVARISTE/open: I’m lifting it. I’m lifting it! Somebody paint this!
+@wait .6
+@sfx door
+@shake 6
+> He puts it down again. So, two floors below, does the ceiling.
+@wait .8
+DAGMARA: We’ll work on it.
+@join eva
+@set joineva
+@set grandsafe3
+@bond eva 10
+@st 32
+@goto evabags
+== evabags
+@fadeout
+@room solanterre :gate 0
+@put eva :c1 0
+@put sev :c2 0
+@put zen :c3 0
+@put bri :c4 0
+@fadein
+SEVERINE: What are those?
+EVARISTE: My bags.
+SEVERINE: There are eleven.
+EVARISTE: I’m travelling light. We’re going to the Standing Wave, aren’t we? You want the old harbour log. It went down with the records ship, the night the lamp was kindled. Everybody knows that.
+ZENOBIA: Nobody knows that. I’ve been asking your librarians for nine years.
+EVARISTE: You should have asked at a card table.
+@wait .8
+ZENOBIA: “The night the lamp was kindled.” That’s how you sing it here?
+EVARISTE: “Seven went down when the lamp was kindled.” Isn’t that how it goes?
+@song solanterre
+@wait .8
+CAZ: It’s “when the sky was falling”.
+@wait .6
+> An old man mending a net on the steps touches the wooden rail, twice, without looking up.
+@wait .8
+ZENOBIA: Somebody changed that. You don’t go from “falling” to “kindled” by accident. You go there with a committee.
+@wait .8
+DAGMARA: Bags. One. Pick.
+EVARISTE: One? But which—
+DAGMARA: Not the hats.
+> There are five of you now, and four can fight at once. Choose who under Party in the menu.
+@goal A ferryman at the end of the quay goes out as far as the Standing Wave. Ask him.
+@next ferry
+@autosave
+
+// ================= 3.3 the ferryman
+== ferry
+@if st<32 -> ferry_no
+@if st=33 -> ferry_again
+@walk me :ferryside
+@cam :ferryman 1
+@wait .6
+CAZ: Hello! Do you go out to the Wave?
+@dir ferryman 0
+@wait 1.8
+> The ferryman looks at him for slightly too long. He has a coil of rope in his hands, and he has stopped coiling it.
+BASTIEN: ...Who’s asking?
+CAZ: Caz. There’s five of us. Ten, sort of. How much?
+@wait 1.4
+BASTIEN: Nothing.
+CAZ: No, how much is it, though?
+BASTIEN: I said nothing. Get in. Mind the thwart, it’s—
+CAZ: Loose, yeah. Third rivet’s gone. I could do that for you.
+@wait 1.4
+BASTIEN: I expect you could.
+@wait 1
+SEVERINE: We are able to pay. I have a purse for it.
+BASTIEN: Then put it away.
+@wait .8
+> He rows standing up, facing them, the way they do at Sennet Strand. No one else in the harbour rows like that. The whole way out he looks over Caz’s head.
+@fadeout
+@goto ferry_out
+== ferry_again
+BASTIEN: Get in.
+@fadeout
+@room wavefoot :landing 4
+@fadein
+== ferry_no
+BASTIEN: Not going out today.
+
+== ferry_out
+@room wavefoot :landing 4
+@put ferryman :boat 4 bas
+@put sev :c1 4
+@put zen :c2 4
+@put bri :c3 4
+@put eva :c4 4
+@music amber
+@fadein
+@cam :top 3 3
+@wait 1
+> It goes up, and up, and at the top it curls over. There are gulls stopped along the edge, like a row of torn paper. There’s a whole ship in it, at about the height of a church roof.
+@wait 1
+CAZ/open: How much does it—
+GALLIARD: Don’t.
+CAZ: —weigh, though?
+FENNIMORE: Four hundred thousand tons. I asked, at the time.
+@cam -
+@wait 1
+> No one says anything. Fennimore seems to wish he hadn’t either.
+BASTIEN: I’ll wait here.
+CAZ: It might be hours.
+BASTIEN: I’m good at it.
+@wait .8
+@dir ferryman 0
+BASTIEN: ...You warm enough, in that coat?
+CAZ: I’m always warm.
+BASTIEN: Yes. You were— You look it.
+@st 33
+@goal Climb up through the Standing Wave to the records ship. Some of it is air, and some of it is water that has forgotten to fall.
+@next wave
+@autosave
+
+// ================= 3.4 the Standing Wave
+== wave_first if st=33 !wave1
+@set wave1
+@cam :fish 1.4
+@wait .6
+> You’re walking up the inside of the sea. A shoal of silver fish hangs in the wall on your left. One of them has an expression.
+EVARISTE: I came here for a school trip. I was sick on a duke.
+BRISKA: How d’you get an “inside” to a wave?
+DAGMARA: Badly built. No footings.
+@cam -
+== wave_turn if eva_turn=0
+> A ship’s boat hangs keel upwards across the gap. If it were the other way up you could walk along it.
+EVARISTE: What a pity that no one here can turn a boat over.
+DAGMARA: Knees.
+EVARISTE: ...What a pity.
+@sfx clank
+@shake 4
+@set eva_turn
+> It rolls over in the air, slow as a cow, and settles. He looks at his own hands for a while afterwards.
+@bond eva 6
+== wave_bubble
+> A bubble as big as a bedroom, with a table in it, laid for two. The candle is lit.
+@heal
+FENNIMORE: They were having their anniversary. They invited me to stay for pudding, but I had to go back for my...
+@wait .6
+ZENOBIA: For your what?
+FENNIMORE: Nothing. Is that a crab?
+== wave_sailor
+> A sailor in very old-fashioned trousers is halfway down a rope. He’s shouting up at somebody. You can see his back teeth.
+CAZ: They’re all looking the same way. All of them. Up and behind.
+SEVERINE: At what?
+> You turn round and look where they are looking. From here you can see straight through the water to the harbour. There’s nothing there but the Lantern.
+@set sawup
+
+== brine_in if st=33 !brinedone
+@cam :pool 1.4
+@music tense
+@wait .8
+> The records ship lies on its side in the wall of the Wave. Between you and it there is a pool, dark as tea. Something the length of a street has just gone round it.
+EVARISTE: That’s Mother Brine. She’s not held. She just likes it here. Nobody chases her.
+BRISKA: What does she eat?
+EVARISTE: School trips.
+@battle brine bg=beach music=boss
+@set brinedone
+@music amber
+@wait .8
+> She goes over you in one last long leap, so slowly that you can count the barnacles. She looks at each of you with one eye, like a landlady. Then she swims off down the inside of the Wave to be left alone.
+OTTOLINE: What a magnificent woman.
+@bond eva 8
+@goal The way to the records ship is clear.
+
+== logship if brinedone !logdone
+@put zen :z1 2
+@put sev :z2 2
+@put bri :z3 2
+@put eva :z4 2
+@set logdone
+@cam :log 1.2
+@music sad
+@wait .8
+> A cabin on its side. Everything’s dry. On the desk, which is on the wall, there’s an open book. The ink on the last line is still wet, and has been for three hundred and twelve years.
+@walk zen :log
+ZENOBIA: Harbour log. Fair hand. Read it out, Fen, you’ve better eyes than me.
+@wait 1.2
+FENNIMORE: “Third bell. Wind north. Two grain ships in, one out.”
+FENNIMORE: “Fourth bell. A light seen over the water, coming slowly. A barge of the Lamp Cities, showing no flag. Harbour master says that it is only the daylight boat. We used to have them in winter, before the war. The children have gone down to wave.”
+@wait 1.4
+FENNIMORE: “Fifth bell. It is very low in the water for a...”
+@wait 1.4
+ZENOBIA: Go on.
+@wait 1.4
+FENNIMORE: It stops there. The ink’s run.
+@wait 1
+> The ink hasn’t run. Zenobia can see it perfectly well from where she’s standing. There are four more lines, and then a long stroke where somebody dropped the pen.
+@wait 1
+ZENOBIA: So it has.
+@wait 1.2
+CAZ: Fen? What IS a Rest?
+@wait 1.4
+FENNIMORE: It’s not a thing that happened. Everybody says it like it happened, like weather. It’s more... You know when you’ve got a really full bucket, and you’ve got to stand there until somebody comes?
+@wait 1
+CAZ: Yeah.
+FENNIMORE: It’s somebody doing that.
+@wait 1.4
+CAZ: Who?
+@wait 1.8
+OTTOLINE: Fen, darling. That’ll do.
+@wait 1
+DAGMARA: Not here.
+@wait 1
+PELL: He’s right to ask—
+MELL: —but not here, Pell.
+@wait 1.2
+GALLIARD: What are you all being so quiet about? You never tell me anything. It’s like being the new boy.
+@wait 1.6
+> Nobody answers him. It’s the first time since the cellar that all of the Gravers have been quiet at once.
+@wait .8
+SEVERINE: We will take the book.
+@give log
+@fadeout
+@goto ferry_back
+== ferry_back
+@room solanterre :quayend 0
+@put ferryman :ferryman 4 bas
+@put sev :fc1 0
+@put zen :fc2 0
+@put bri :fc3 0
+@put eva :fc4 0
+@music sad
+@fadein
+> It’s dark by the time you’re back, or it would be anywhere else. In Solanterre the light on the water is always nine in the morning.
+CAZ: You waited.
+BASTIEN: Said I would.
+@wait 1
+CAZ: Let me give you something. Go on. I got a bun.
+@wait 1.8
+> The ferryman takes the bun. He looks at it as if it were a good deal more than a bun.
+BASTIEN: ...Thanks, son.
+@wait .8
+> People say “son” all the time. He goes back to his boat rather fast.
+@wait 1
+BRISKA: He knows you.
+CAZ: Everybody knows me. There’s a poster.
+@wait 1
+BRISKA: That’s what I said.
+@st 34
+@goto letters
+
+// ================= 3.5 four letters
+== letters
+@fadeout
+@room guest :chair 0
+@pose me sit
+@put lull :lulldesk 6
+@music lull
+@fadein
+@wait .8
+> A guest room in the palace, at night. The Lantern fills the window. Warden Lull lays four letters on the table, and squares the edges.
+LULL: I wrote to the queen in spring. I thought she might have questions, so I drew a map. That’s a good map.
+@wait .6
+LULL: The second time, I left out the map and put in the names of the children in the harbour school. I thought, perhaps she’s not a map person.
+CAZ: What did she say?
+@wait .6
+LULL: She thanked me for my interest in the festival.
+@wait .8
+> He touches the third letter, and doesn’t pick it up.
+LULL: I wasn’t at my best in that one.
+@wait 1
+CAZ: What are you trying to tell her?
+@wait 2
+> He looks at the light in the window, and then at the boy. You can see him decide not to.
+@wait 1
+LULL: That sooner or later, Cazimir, things land.
+@wait 1.4
+CAZ/open: How d’you know it’s Cazimir? Nobody knows it’s Cazimir.
+LULL: It’s on the form your mother filled in, for your first licence. You were four. She put “occupation: menace”.
+@wait 1.4
+@pose lull -
+> He puts the letters away.
+LULL: Mirabel used to ask me how long until her birthday. Every day. I’d say, “Sooner than yesterday.” Drove her wild.
+@wait 1
+LULL: Go to bed, lad. You’ve a festival tomorrow. They’ve asked if you’d say a few words.
+@bond caz 6
+@inn
+@fadeout
+@goto festday
+== festday
+@room solanterre :gate 0
+@put sev :c1 0
+@put zen :c2 0
+@put bri :c3 0
+@put eva :c4 0
+@set fest
+@st 35
+@music supper
+@fadein
+> The Festival of the Lantern. Every window has a paper sun in it. Every child has a lamp on a stick, and at least one small burn.
+EVARISTE: We’ve got until sundown. Well. Until they ring a bell and call it sundown.
+SEVERINE: I have made a list.
+EVARISTE: It’s a holiday!
+SEVERINE: I am aware. It is a short list.
+@goal Day’s Leave. The duty list is on the door of The Long Morning. When you’re ready for the speech, go up to the palace balcony.
+@next balcony
+@autosave
+
+// ================= 3.6 the balcony
+== balcony_door if st=35
+@choice Go up. They’re waiting for the speech->balcony|Not yet->end
+== balcony
+@fadeout
+@room balcony :rail 0
+@put lull :lullb 0
+@put queen :queenb 0
+@put eva :c1 0
+@put sev :c2 0
+@put zen :c3 0
+@put bri :c4 0
+@music supper
+@fadein
+@cam :crowd 2
+@wait 1
+> Sixty thousand people. They go all the way down the terraces to the water, and then there are boats, and they’re on those as well.
+@cam -
+@wait .8
+CAZ: I’ve never talked to more than a crane.
+OTTOLINE: Imagine them all in custody, darling.
+SEVERINE: That is what I do.
+@wait 1
+@walk me :front
+@sfx chant
+@shake 2
+@wait 1
+CAZ: Er. Hello.
+@wait 1.2
+CAZ: I’m Caz. I’m from Sennet Strand. We take things to bits.
+@wait .6
+> Somebody laughs, in a nice way. It goes down the hill like a dropped ball.
+@wait .6
+CAZ: Everyone thinks it’s me that opens the Rests. It isn’t. I just hold the handle. It’s him.
+@pose me reach
+CAZ: This is Galliard. He was stuck on a beach for three hundred years with nobody to talk to, and he wasn’t even cross. He’s scared of heights, and he’s up here anyway because I asked him.
+@wait .8
+CAZ: He’s in the song. He’s got to be. He’s the bit nobody knows the words to. And I think it’s because he did something so good that they couldn’t fit it in!
+@wait .8
+CAZ/smile: He’s a hero! He’s my best friend, and he’s a HERO!
+@sfx chant
+@shake 6
+@wait 1.4
+> The sound comes up the hill and hits you in the chest. GALL-I-ARD. GALL-I-ARD.
+@wait .8
+> Paper lamps go up by the thousand. The whole sky’s full of small, slow, climbing lights, with one big one hanging still in the middle of them.
+@wait 1.4
+CAZ: Hear that? That’s you!
+@wait 1.6
+GALLIARD: Yes.
+@wait 1
+GALLIARD: It’s... yes. Do you know, I’ve heard this before. A crowd. From above. All of them waving.
+@wait 1.4
+> Behind him, Ottoline makes a very small noise, and turns it into a cough. She hasn’t got a throat.
+@wait 1
+CAZ: Let’s go up there!
+SEVERINE: Up where?
+CAZ: The Wick! The top! It’s his party, he should see it close! Evariste, you’ve got a key, haven’t you?
+@wait .8
+EVARISTE: I’ve got ALL the keys. It’s the only thing they’ve ever let me carry.
+@wait .6
+FENNIMORE: Caz, don’t. Please. Can we not?
+@wait 1
+CAZ: It’s all right, Fen. I’ll hold on to you both.
+@wait 1
+> Warden Lull is watching them go. He starts to put out a hand, and then he uses it to take off his hat.
+@st 36
+@goal Climb the Wick, the tower under the Lantern. Evariste has the key.
+@next wick
+@fadeout
+@room wickfoot :door 4
+@put eva :c1 4
+@put sev :c2 4
+@put zen :c3 4
+@put bri :c4 4
+@music wick0
+@fadein
+@autosave
+
+== wick_mid if st=36 !wickmid
+@set wickmid
+@wait .4
+GALLIARD: Caz, what floor is this?
+CAZ: Fourth.
+GALLIARD: You said fourth on the last one.
+CAZ: I didn’t want you to count.
+@wait .8
+GALLIARD: You can put me down here, if you like. I’ll wait. I’m good at waiting.
+CAZ/smile: Nearly there!
+== wick_plaque
+> A stone in the wall, much older than the rest. IN THE FIRST YEAR OF THE LIGHT WE BUILT THIS, SO AS TO BE NEAR IT. Under that, in a different hand, much smaller: SO AS TO CATCH IT.
+DAGMARA: That’s a prop.
+EVARISTE: It’s a holy tower.
+DAGMARA: It’s a prop. Look at it.
+
+// ================= 3.7 the window
+== wicktop_in if st=36
+@st 37
+@room wicktop :stairs 4
+@put eva :c1 4
+@put sev :c2 4
+@put zen :c3 4
+@put bri :c4 4
+@music -
+@fadein
+@cam :barge 3 3
+@wait 1.6
+> Wind. The festival is a scatter of gold, far below.
+@wait 1.2
+> Up close it isn’t a flame. It’s a boat. It has tarred planks, a patched sail, and a lamp house of thick old glass, with daylight moving about inside like milk in tea.
+@wait 1.6
+@cam -
+EVARISTE: Nobody is allowed up here. I’ve always assumed that was because of the stairs.
+@wait 1
+BRISKA: It’s got a patch on it. Why has God got a patch on it?
+@wait 1.2
+@walk me :glass
+> Caz wipes the glass with his sleeve. A cabin. A wheel. A young man is gripping it, eyes wide, face lit from below. He has a very ordinary face.
+@wait 1.4
+CAZ/open: There’s somebody in there.
+@wait .6
+CAZ: Galliard, there’s a man in there! We can get him out! Come on, one good swing—
+@wait .8
+GALLIARD: Caz.
+CAZ: —what?
+@wait 1.4
+GALLIARD: Don’t look at his hands.
+@wait 2.4
+> Nobody moves.
+@wait 1.4
+GALLIARD: He’s got a scar on the left thumb. He did it gutting fish. He told everyone at the academy it was a duel.
+@wait 2
+> Caz looks. There is a scar on the left thumb.
+@wait 2
+@set galface
+GALLIARD: They said it would take a steady man. I was so proud, Caz. I wrote home about it.
+@wait 2.4
+@goto confess
+
+// ================= 3.8 what a Rest is for
+== confess
+@music sad
+CAZ: I don’t... what is it? What’s it doing here?
+@wait 1.6
+DAGMARA: It’s a bomb, lad.
+@wait 2
+OTTOLINE: It didn’t use to be. They were lovely things. In the winter they’d come over the northern towns with a hold full of summer daylight, and let it out a bit at a time, and everybody would come outside in their nightshirts.
+@wait 1
+OTTOLINE: Then somebody in an office thought: what if you put in a whole year? And what if you let it out all at once?
+@wait 1.6
+FENNIMORE: Three hundred and sixty-five mornings. In one second. On the harbour.
+@wait 1.4
+FENNIMORE: We saw it from the field. We were too far away to stop it. So we stopped... everything.
+@wait 1.4
+PELL: We held hands—
+MELL: —and we held on to the second. The last one. The one before.
+@wait 1.4
+DAGMARA: Still holding.
+@wait 2
+CAZ: That’s what a Rest is.
+@wait 1
+FENNIMORE: It’s all one. It’s the same second, everywhere. The Wave was somebody trying to throw the sea in the way. It’s just where everything had got to.
+@wait 1
+FENNIMORE: When one of us gets too lonely to hold on, their share falls on the rest. It slips, and it comes down on somebody new.
+@wait 1.6
+CAZ: So the Slip...
+@wait 1
+FENNIMORE: Someone let go. All at once. We don’t know who. It hurt.
+@wait 1.6
+> Severine puts her hand flat against the wall.
+@wait 1.4
+CAZ: And my mum.
+@wait 2
+OTTOLINE: She’s in the big one, darling. She’s right on the edge of it, but it’s all one piece. If you’d ever managed to open it...
+@wait 1.4
+DAGMARA: This comes down.
+@wait 2.4
+> Below, sixty thousand people are singing. You can hear every word from up here.
+@wait 1.8
+CAZ: You knew.
+@wait 1
+CAZ: All of you. In the cellar. In the pub. Every single time I said it, “I’m going to get her out”, and you just...
+OTTOLINE: We didn’t know how to—
+CAZ/angry: YOU SAID “THAT’S THE SPIRIT, DARLING”!
+@wait 2
+OTTOLINE: ...Yes. I did.
+@wait 1.8
+@dir me 0
+CAZ: And you.
+@wait 1.4
+GALLIARD: I didn’t know. I swear to you, I’d lost it. I had the hat, and the crowd waving. I thought they were waving because...
+@wait 1.4
+GALLIARD: They were children, Caz. They’d come down to see the daylight boat.
+@wait 2
+CAZ: I told them you were a hero.
+GALLIARD: I know.
+CAZ/angry: I told EVERYONE! I stood on that balcony, right underneath you, and I told all of them, and you were sat up here the whole time, on your way to KILL them!
+@wait 2.4
+GALLIARD: Yes.
+@wait 2.4
+EVARISTE: She knew. Mother. Four letters. That’s what was in the letters.
+@wait 1.6
+> He’s looking down at the harbour, and his lips are moving. He is counting roofs.
+@wait 1.4
+ZENOBIA: Caz. Come away from the edge, love. Nobody’s to decide anything on top of a tower.
+@wait 1
+CAZ: Don’t.
+@walk me :stairs
+@fadeout
+@st 38
+@goto handover
+
+// ================= 3.9 the worst thing he does
+== handover
+@room guest :door 4
+@put lull :lulldesk 6
+@music -
+@fadein
+@wait 1
+> The Warden’s lamp is still lit. He gets up as soon as he sees who it is. He doesn’t ask. He pulls out a chair.
+@wait 1.6
+CAZ: You knew as well.
+@wait 1
+LULL: Yes.
+@wait 1
+CAZ: Why didn’t you say?
+@wait 1.4
+LULL: Because you were happy, and I’m a coward. I wrote it down for a queen four times, and I couldn’t say it once to a boy eating a pie.
+@wait 2
+> It’s the truth. That’s the worst of it. It’s always the truth.
+@wait 1.4
+CAZ: Can you stop it? Can anyone?
+LULL: I don’t think so. I think that it can be put off, or it can be over. I’ve spent ten years on “put off”.
+@wait 1.6
+@walk me :table
+> Caz takes the axe off his back. He’s done it ten thousand times. His hands don’t need telling.
+@wait 1.4
+GALLIARD: Caz?
+@wait 1.4
+CAZ: You wanted him. For your sums.
+@wait 1
+LULL: Not like this.
+CAZ: Take him.
+@wait 1.4
+GALLIARD: Caz, I’ll be quiet. I’ll be ever so quiet. You needn’t talk to me. You could just... I could be on the wall. You wouldn’t have to look.
+@wait 2.4
+@sfx clank
+> He lays the axe on the table, on top of the letters. It makes a small sound.
+@wait 2
+GALLIARD: What about in the morning?
+@wait 3
+> Caz goes to the door.
+@walk me :door
+@wait 1.4
+GALLIARD: Good... it’s nearly morning. I could say it now. I could get it in early. Caz? Good m—
+@sfx door
+@fadeout
+@wait 2
+@set nogal
+@goto orders
+== orders
+@room palace :side 2
+@hide me
+@put queen :throne 6
+@put king :kings 6
+@put drey :c5 2
+@put lull :lullp 0
+@put sev :c1 0
+@put eva :evastand 6
+@music tense
+@fadein
+> By noon the whole city has heard something, and all of it’s wrong. By evening the king of Karstholm has come over the border in a closed coach.
+DREY/angry: They’ve had a weapon hanging over that harbour for three hundred years, and called it a GOD!
+QUEEN: I will not have the word “weapon” used in front of a window.
+KING: Can they do it again? These... people in the swords. Could they let go?
+@wait 1
+LULL: If they were frightened, or lonely, or cross. Yes.
+@wait 1.2
+QUEEN: Then they mustn’t be frightened. Put them somewhere quiet. All of them. Somewhere soft.
+@wait 1.2
+KING: ...For once, Orianthe, we agree.
+@wait 1.4
+SEVERINE: Sir. They are not things. They have been holding it UP.
+@wait 1.4
+LULL: I know, Sev.
+@wait 1.2
+SEVERINE: Then say so!
+@wait 2
+> She has never raised her voice to him before. It goes round the hall and comes back. He looks very old.
+@wait 1.4
+LULL: Hand me the spear, please, Officer Valcroft.
+@wait 2.4
+OTTOLINE: Do it, darling. Chin up. I’ve been in worse. I’ve been in opera.
+@wait 1.8
+> She does it. She does it correctly. She salutes, and turns about, and walks out of the room, and in the corridor she sits down on the floor.
+@fadeout
+@goto partings
+== partings
+@music sad
+@wait .6
+> They took the staff from Zenobia in her bed. She’d been coughing for two days by then, and couldn’t get up to hit them with it. Fennimore told the guards that she liked the window open.
+@wait .8
+> They took Pell and Mell at the city gate. Briska had got as far as the wall. She’d gone back for them.
+@wait .8
+> They took the hammer out of the prince’s hands. It needed three men. He told them to bend their knees.
+@wait 1.4
+@room solanterre :quayend 0
+@put ferryman :ferryman 4 bas
+@set fest 0
+@music -
+@fadein
+@wait 1
+> The paper suns are still up. It has rained on them.
+@wait 1
+BASTIEN: Where to?
+@wait 1.4
+CAZ: West. As far as you go.
+@wait 1.4
+BASTIEN: Get in, then.
+@wait 1.4
+> Neither of them says anything for eleven miles. About halfway, the ferryman takes off his coat and puts it round the boy’s shoulders, and Caz doesn’t notice until the other side.
+@wait 1.4
+@fadeout
+@goto ch3end
+== ch3end
+@card Chapter Three|The Lantern
+@set ch 4
+@st 40
+@set r_home
+@goal Go home.
+@next strand
+
+// ================= townspeople
+== t_sfish
+Net mender=old: “When the sky was falling.” That’s how my gran had it. Touch wood. You’ll not hear it up the hill.
+@song sol_fishers
+== t_sfish:35
+Net mender=old: I don’t hold with the festival. I go, mind. There’s pastries.
+== t_sfish:38
+Net mender=old: Fifty years I’ve touched wood. And it WAS wood.
+== t_sbun
+Pastry cook=wom: Sun buns! Hot from the light! Well, from the oven. But the oven’s in the light.
+== t_sbun:35
+Pastry cook=wom: One each, two for heroes. Is he a two-bun hero, your axe? Does he... no. No, I see.
+GALLIARD: What’s it like? Describe it!
+CAZ: Orange. Sticky. It’s like eating a sofa.
+== t_sguard
+Harbour guard=sol: The Lantern isn’t LOWER. It’s the tide.
+CAZ: Is it a high tide?
+Harbour guard=sol: ...It’s been a high tide for some weeks.
+== t_sguard:35
+Harbour guard=sol: No climbing on the suns. No swimming in the holy light. Happy Festival.
+== t_steach
+@if job_judge -> judge_done
+Teacher=sch: That’s the harbour school. We never have to light the lamps. The children draw it, every one of them, first thing they ever draw. A house, a mum, and the light.
+== t_steach:35
+@if job_judge -> judge_done
+Teacher=sch: They’ve done you a card. That’s you. That’s your axe. They gave him a face. I hope that’s all right.
+@wait .6
+GALLIARD: Tell them it’s an excellent likeness.
+== t_skid
+Girl=gir: “Seven went down and one stayed high. Gilly, Gilly, up in the sky.” You’re OUT!
+CAZ: Who’s Gilly?
+Girl=gir: He’s the one that’s OUT.
+@song skipping
+== t_skid:35
+Girl=gir: If you wave at it, it’s good luck. It’s never waved back yet.
+@wait .6
+GALLIARD: ...Hasn’t it?
+== t_smerch
+Trader=mer: Sails, silks, and southern steel. You’re from over the hill? Don’t worry, you can hardly tell.
+== t_snob
+Lady=wom: We don’t say “Rest”. We say “an unfortunate afternoon”.
+== t_sinn
+@if job_bag -> bag_done
+Innkeeper=wom: The Long Morning. There’s shutters, but they don’t help. You get used to it. We sleep in hats.
+== t_sinn:35
+@if job_bag -> bag_done
+Innkeeper=wom: Full up! Except for you. Your officer’s ironed my duty list.
+== t_shouse
+> A thin white house, squeezed in between two more. There’s a height chart on the door frame. The light has been drawn at the top, and somebody has added new, lower lights in pencil, with dates.
+== t_torq if st=35
+> A tall man in one red glove is buying a bread roll. He turns it over, taps the bottom, and listens to it.
+TORQUIL: ...Eleven minutes too long. But she would say that it was kind.
+@wait .6
+CAZ/open: It’s you!
+TORQUIL: I am not working today. Good afternoon.
+@wait .8
+> He bends his head to the bow on his shoulder.
+TORQUIL: That was a baker, Sister. The buns are... round.
+@wait 1.2
+> Nothing. He nods, as if that were fair enough, and goes off through the crowd. He’s left you a bun.
+@give cake
+@set torq2
+== ferry_idle
+@if job_hand -> hand_done
+BASTIEN: She’s dry, she’s tight, and she’s going nowhere till it’s over. ...Go and have your party.
+
+// ================= Asides, chapter 3
+== aside_3roof if st>=31 st<35
+GALLIARD: I like the inn. I like the inn’s ceiling.
+CAZ: You can’t still be scared. We’re on the ground.
+@pose me point
+GALLIARD: I’m not scared of being up, Caz. I’m scared of how it looks from here.
+== aside_3fen if st>=31 st<36
+ZENOBIA: You used to do me a cloud every morning.
+FENNIMORE: I don’t feel like clouds.
+ZENOBIA: All right.
+@wait .6
+FENNIMORE: Zenobia, if you know something horrible, and it isn’t happening yet, is it kinder to say?
+ZENOBIA: Depends. Is it horrible for them, or for you?
+FENNIMORE: ...Both.
+ZENOBIA: Then say it to me first. I’m old. I’ll go in and warm it up.
+FENNIMORE: Not today.
+== aside_3bags if joineva st<38
+EVARISTE: I’ve been down to one bag for a full day.
+SEVERINE: It is a very large bag.
+EVARISTE: It has the other ten in it.
+== aside_3mile if joineva st<38
+EVARISTE: I have walked nearly a mile. Tell my mother I was brave.
+DAGMARA: Four hundred yards.
+EVARISTE: Tell her I was brave for four hundred yards.
+== aside_3wall if joineva st<38
+DAGMARA: Bad wall.
+EVARISTE: That is the Admiralty.
+DAGMARA: Bad Admiralty.
+@pose me nod
+CAZ: She’s right. You could push that over with a cough.
+== aside_3count if joineva st<36
+BRISKA: You were counting again. In the square.
+EVARISTE: I was admiring myself in a window.
+BRISKA: You got to three hundred and twelve, and then you did the doors.
+EVARISTE: ...You’re really very unpleasant. It’s three hundred and fourteen. They’ve added a shed.
+== aside_3king if joineva st<38
+OTTOLINE: So you’ll be king, dear?
+EVARISTE: Not if I’m sufficiently useless.
+OTTOLINE: That’s never stopped anybody.
+== aside_3title if joineva st<38
+CAZ: What do I call you? Is it Your Highness?
+EVARISTE: Highness. Or Evariste. My nurse called me Pudding.
+CAZ: ...
+@pose me laugh
+EVARISTE: I’ve made a terrible mistake.
+== aside_3lift if joineva st<38
+EVARISTE: Why did you pick me? Really? The officer’s twice as strong.
+DAGMARA: She’d never put me down.
+EVARISTE: I put you down constantly!
+DAGMARA: Exactly. Built things need putting down.
+== aside_3ferry if logdone st<36
+MELL: He gave you his good oar. The ferryman. He used the cracked one.
+CAZ: Did he?
+PELL: And he knew your coat was new.
+@pose me think
+CAZ: It’s not new. Mum got it big so I’d grow.
+@wait .6
+MELL: Pell. Leave it.
+== aside_3bucket if logdone st<36
+CAZ: Galliard, what did Fen mean? About the bucket?
+GALLIARD: I haven’t the faintest. I asked Ottoline. She told me a story about a goose.
+CAZ: Was it good?
+GALLIARD: It was very good. That’s what worries me.
+== aside_3wave if st=33
+GALLIARD: I know this is higher than a church. I’ve decided to think of it as a very deep floor.
+@pose me hips
+CAZ: Is it working?
+GALLIARD: Don’t ask it questions.
+== aside_3fishface if st=33 wave1
+PELL: That fish looks like Severine.
+MELL: That fish looks like Severine when we’re late.
+SEVERINE: I can hear you.
+PELL: Now it REALLY does.
+== aside_3poster if fest st<37
+GALLIARD: They’ve given me a verse! That boy’s selling it! “Galliard bold, with his axe-head gleaming!”
+ZENOBIA: Does it scan?
+GALLIARD: It scans BEAUTIFULLY.
+@wait .6
+ZENOBIA: Then somebody wrote it this morning.
+== aside_3tilly if fest st<37
+OTTOLINE: Let him enjoy it. It’s one day.
+SEVERINE: Enjoy what? Dame Ottoline, what is the matter?
+OTTOLINE: Nothing, darling. I’ve got something in my eye.
+SEVERINE: You do not have an eye.
+OTTOLINE: Then it’s somewhere very awkward.
+== aside_3horse if fest st<37
+SEVERINE: The second joke has been moved forward.
+@pose me jump
+CAZ/open: Now?
+SEVERINE: A horse walks into a Rest.
+@wait 2
+CAZ: ...And?
+SEVERINE: It was a cart horse. The cart was behind it. The cart is still going.
+@wait 1.4
+CAZ: That’s just sad!
+SEVERINE: Yes. I am trying to extend my range.
+
+// ================= good mornings, chapter 3
+== gm3_caz_1
+CAZ: Good morning, me. You’re in a palace. Don’t touch the curtains. ...You touched the curtains.
+== gm3_g_caz_1
+CAZ: Good morning, Galliard.
+GALLIARD: Is it? It’s been nine o’clock all night.
+== gm3_g_caz_2
+CAZ: Good morning, Galliard.
+GALLIARD: I had a dream. I didn’t think I could. I was holding something round, and I mustn’t let go.
+CAZ: A pie?
+GALLIARD: ...I expect that was it.
+== gm3_g_caz_3
+CAZ: Good morning, Galliard!
+GALLIARD: Say it again?
+CAZ: Good morning, Galliard.
+GALLIARD: I only like to have a spare.
+== gm3_sev_1
+CAZ: Good morning, Severine.
+SEVERINE: Good morning, Caz. I have ironed the map.
+== gm3_sev_2
+CAZ: Good morning, Severine.
+SEVERINE: The Warden did not eat his breakfast. He always eats his breakfast.
+== gm3_g_sev_1
+CAZ: Good morning, Dame Ottoline.
+OTTOLINE: Good morning, sweet boy. Come here and be ordinary at me for a minute.
+== gm3_zen_1
+CAZ: Good morning, Zenobia.
+ZENOBIA: It’s chalk. Before you ask. Good morning.
+== gm3_zen_2
+CAZ: Good morning, Zenobia. I got you tea.
+ZENOBIA: You’re a good lad. You make terrible tea. Sit down while I drink it.
+== gm3_g_zen_1
+CAZ: Good morning, Fen.
+FENNIMORE: Good morning, Caz. ...Are you having a nice time here?
+CAZ: The best!
+FENNIMORE: Good. That’s good. You should.
+== gm3_bri_1
+CAZ: Good morning, Briska.
+BRISKA: Four guards, two dogs, one loose window. What? I’m on holiday. I’m only looking.
+== gm3_g_bri_1
+CAZ: Good morning, you two.
+PELL: We’re not talking.
+CAZ: To me?
+MELL: To each other. Tell Pell I said good morning.
+== gm3_eva_1
+CAZ: Good morning, Evariste!
+EVARISTE: There’s a SEVEN o’clock? In the MORNING? Who else knows about this?
+== gm3_eva_2
+CAZ: Good morning, Evariste.
+EVARISTE: I’ve made the soup. It’s the black one.
+CAZ: They’re both black.
+EVARISTE: The other one’s the pan.
+== gm3_g_eva_1
+CAZ: Good morning, Dagmara.
+DAGMARA: Morning. Floor’s not level.
+== gm3_g_eva_2
+CAZ: Good morning, Dagmara. How did he sleep?
+DAGMARA: Badly. Good sign.
+
+// ================= duty list: Solanterre
+== duty_sol
+@if fest -> duty_sol_l
+> “THE LONG MORNING. Beds, breakfast, breakfast, breakfast.”
+== duty_sol_l
+@list sol
+== err_bag_sev
+SEVERINE: “One bag, to be carried by its owner from the palace to the inn.” You wrote this one yourself?
+EVARISTE: Dagmara dictated it. I was held at hammer-point.
+@goal Duty: carry the bag down to the innkeeper at The Long Morning.
+== err_bag_bri
+EVARISTE: “One bag, to be carried by its owner.” I’ve been told you know about bags.
+BRISKA: Mostly other people’s.
+@goal Duty: carry the bag down to the innkeeper at The Long Morning.
+== bag_done
+@if pair_bag_bri -> bag_bri
+> He stops for a rest on every terrace. On the fifth he stops saying what hurts. On the ninth he picks up an old woman’s basket as well, without appearing to notice that he’s done it.
+SEVERINE: Two hundred and six steps.
+EVARISTE: Two hundred and eight. The bottom two are under the sand. ...What? I’ve lived here all my life.
+@wait .8
+SEVERINE: You would make a good officer.
+EVARISTE: Take that back.
+@goto bag_end
+== bag_bri
+BRISKA: What’s in it?
+EVARISTE: Oh, you know. Things.
+@wait .6
+BRISKA: It’s maps. It’s street maps. I had a look on the second terrace. You’ve drawn every alley in this city.
+@wait 1.2
+EVARISTE: It’s a hobby.
+BRISKA: You’ve marked who can’t do stairs.
+@wait 1.4
+EVARISTE: I used to have a nightmare that it fell. When I was small. I’d lie there working out who to wake first.
+@wait 1.2
+BRISKA: ...I’ll put them back how I found them.
+@goto bag_end
+== bag_end
+@set job_bag 0
+@set err_bag
+@sfx good
+@toast Duty done: the bag
+@bond eva 8
+@if pair_bag_bri -> bag_eb
+@bond sev 8
+@end
+== bag_eb
+@bond bri 8
+== err_hand_bri
+CAZ: “One ferry, short of a hand for the festival.” That’s our ferryman!
+BRISKA: Yeah. I’ll come. I want a look at him.
+@goal Duty: help the ferryman at the end of the quay.
+== err_hand_zen
+CAZ: “One ferry, short of a hand for the festival.”
+ZENOBIA: I’ll sit in the back and be cargo.
+@goal Duty: help the ferryman at the end of the quay.
+== hand_done
+> All afternoon it’s families, and prams, and one goat. The ferryman rows and Caz ties up. After a while they don’t need to tell each other when.
+@if pair_hand_zen -> hand_zen
+BRISKA: Where’d you learn that knot?
+CAZ: Mum. It’s a yard hitch. Nobody does it but us.
+@wait 1
+BRISKA: He does it.
+@wait 1.4
+> Caz looks at the ferryman’s rope. He looks at his own.
+CAZ: He must’ve worked with someone from the yard.
+@wait 1.2
+BRISKA: Must’ve.
+@wait .8
+> She catches the ferryman’s eye over the boy’s head. He shakes his head at her, very slightly. She’s seen people ask that before, and knows exactly how much it costs. She says nothing at all.
+@goto hand_end
+== hand_zen
+ZENOBIA: You’re from the west coast.
+BASTIEN: A long time ago.
+ZENOBIA: You said “thwart” like it had two syllables. There’s only one beach that does that.
+@wait 1.4
+BASTIEN: Does he know?
+@wait 1
+ZENOBIA: He thinks everyone’s this nice to him.
+@wait 1.4
+BASTIEN: I couldn’t look at her. A year I went down there, every day. He was seven, and he’d just sit and chat to her. As if... I couldn’t stand it. That he could, and I couldn’t.
+@wait 1.8
+ZENOBIA: Well, I’m not going to tell you it’s all right.
+BASTIEN: No.
+ZENOBIA: But he’s got forty minutes left on this shift, and you’ve a kettle.
+@goto hand_end
+== hand_end
+@set job_hand 0
+@set err_hand
+@sfx good
+@toast Duty done: the ferry
+@bond caz 8
+@if pair_hand_zen -> hand_cz
+@bond bri 8
+@end
+== hand_cz
+@bond zen 8
+== err_judge_eva
+ZENOBIA: “One judge, for the children’s singing.” Finally. Power.
+EVARISTE: I’ve judged it for six years. You give them all first prize. There’d be a riot.
+@goal Duty: judge the children’s singing. The teacher by the harbour school has the list.
+== err_judge_caz
+ZENOBIA: “One judge, for the children’s singing.” You’ll do. You’ve got ears. I’ve seen them.
+@goal Duty: judge the children’s singing. The teacher by the harbour school has the list.
+== judge_done
+> Eleven children sing “Seven Went Down”. Nine of them sing it at the same time, by accident. The last is a very small boy who has forgotten all the words, and just hums.
+@if pair_judge_caz -> judge_caz
+@wait .8
+ZENOBIA: Him.
+EVARISTE: He didn’t sing anything!
+ZENOBIA: He sang the seventh verse. He’s the only one who got to it.
+@wait 1
+> The prince looks at the boy, who’s looking at his own shoes. He takes off a gold button, and then, after a struggle, all of them.
+EVARISTE: First prize. And first prize. And first prize...
+ZENOBIA: You’re a soft article, Highness.
+EVARISTE: I’m a cold one, now. It’s all come undone at the front.
+@goto judge_end
+== judge_caz
+CAZ: He’s good. He sounds like the yard.
+ZENOBIA: You’re crying.
+CAZ: I’m not. It’s the light.
+@wait 1
+ZENOBIA: When I started, I thought somebody had lost those words. I thought I’d find them in a drawer. Now I think that somebody left them out. On purpose, because it hurt.
+@wait 1.2
+CAZ: Then why hum it?
+@wait 1
+ZENOBIA: Because it hurt more to stop.
+@goto judge_end
+== judge_end
+@set job_judge 0
+@set err_judge
+@sfx good
+@toast Duty done: the singing
+@bond zen 8
+@if pair_judge_caz -> judge_zc
+@bond eva 8
+@end
+== judge_zc
+@bond caz 8

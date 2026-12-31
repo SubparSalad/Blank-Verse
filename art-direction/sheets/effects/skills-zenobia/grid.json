@@ -1,0 +1,148 @@
+{
+ "name": "Zenobia: skills",
+ "cell": [
+  306,
+  198
+ ],
+ "anchor": [
+  103,
+  190
+ ],
+ "anchor_is": "the floor point named in each note; faces right",
+ "unit": "times in 1/60 second",
+ "faces": "right",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Let Me See That Knee",
+   "times": "5 5 5 6 6 6 8 8",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "A clean bandage winds up, then warmth. Verve 20. Anchor on the floor under the friend",
+   "frames": [
+    "01_let_me_see_that_knee_1.png",
+    "01_let_me_see_that_knee_2.png",
+    "01_let_me_see_that_knee_3.png",
+    "01_let_me_see_that_knee_4.png",
+    "01_let_me_see_that_knee_5.png",
+    "01_let_me_see_that_knee_6.png",
+    "01_let_me_see_that_knee_7.png",
+    "01_let_me_see_that_knee_8.png"
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Hush Now",
+   "times": "4 4 4 5 6 8",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "The shaking lines go flat and quiet. Then use the stopped time sheet. Verve 25. Anchor on the floor under the foe",
+   "frames": [
+    "02_hush_now_1.png",
+    "02_hush_now_2.png",
+    "02_hush_now_3.png",
+    "02_hush_now_4.png",
+    "02_hush_now_5.png",
+    "02_hush_now_6.png"
+   ]
+  },
+  {
+   "row": 2,
+   "name": "The Kettle Sang",
+   "times": "6 4 4 6 4 6 5 8",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "A kettle sings, tips, and pours fire. Verve 22. Anchor on the floor under the foe",
+   "frames": [
+    "03_the_kettle_sang_1.png",
+    "03_the_kettle_sang_2.png",
+    "03_the_kettle_sang_3.png",
+    "03_the_kettle_sang_4.png",
+    "03_the_kettle_sang_5.png",
+    "03_the_kettle_sang_6.png",
+    "03_the_kettle_sang_7.png",
+    "03_the_kettle_sang_8.png"
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Small Hands",
+   "times": "6 6 6 6 6 8 5 6",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Little frost handprints run across the front, and ice comes up under each. Verve 25. Anchor at Zenobia’s feet",
+   "frames": [
+    "04_small_hands_1.png",
+    "04_small_hands_2.png",
+    "04_small_hands_3.png",
+    "04_small_hands_4.png",
+    "04_small_hands_5.png",
+    "04_small_hands_6.png",
+    "04_small_hands_7.png",
+    "04_small_hands_8.png"
+   ]
+  },
+  {
+   "row": 4,
+   "name": "I Counted One",
+   "times": "10 8 8 4 5 6 8",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "One stroke of a tally for each foe, and then it lands. Verve 30. Anchor at Zenobia’s feet",
+   "frames": [
+    "05_i_counted_one_1.png",
+    "05_i_counted_one_2.png",
+    "05_i_counted_one_3.png",
+    "05_i_counted_one_4.png",
+    "05_i_counted_one_5.png",
+    "05_i_counted_one_6.png",
+    "05_i_counted_one_7.png"
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Everybody Sit",
+   "times": "6 6 8 8 8 8 8 10",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Hot soup all round. Play when the chant ends. Verve 40. Anchor on the floor in the middle of the party",
+   "frames": [
+    "06_everybody_sit_1.png",
+    "06_everybody_sit_2.png",
+    "06_everybody_sit_3.png",
+    "06_everybody_sit_4.png",
+    "06_everybody_sit_5.png",
+    "06_everybody_sit_6.png",
+    "06_everybody_sit_7.png",
+    "06_everybody_sit_8.png"
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Sixty-Four Versions",
+   "times": "8 8 8 8 8 12 16 5 5 10",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Sixty four sparks gather, eight by eight, and all come down. Verve 100. Anchor at Zenobia’s feet",
+   "frames": [
+    "07_sixty_four_versions_1.png",
+    "07_sixty_four_versions_2.png",
+    "07_sixty_four_versions_3.png",
+    "07_sixty_four_versions_4.png",
+    "07_sixty_four_versions_5.png",
+    "07_sixty_four_versions_6.png",
+    "07_sixty_four_versions_7.png",
+    "07_sixty_four_versions_8.png",
+    "07_sixty_four_versions_9.png",
+    "07_sixty_four_versions_10.png"
+   ]
+  }
+ ]
+}

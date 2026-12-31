@@ -1,0 +1,75 @@
+"""Parasol Heron: a marsh heron that opens its wings into a round parasol, shades the water, and stabs at whatever comes in out of the sun."""
+from wild import *
+INDG='180c14 32162a 542844 7c4260 a86e84 d2a8b0'; BODY=fur(INDG,.08,gloss=.1); LAV=fur('2a1418 4c2628 70403a 98684e c49a70 e6cca0',.07); CRM=fur('6a5a54 a08e80 d2c2a8 f2e8cc fffdf0',.08,bias=.04); BEAK=Mat('2e2a1c 545038 868058 b8b080 e4dcb0',gloss=.3,bias=.04); BTIP=Mat('140e14 2c222a 54444a 8a767a'); LEG=Mat('2a2a16 52502a 847c3c b4a858 dcd08a',bias=.02); COR=Mat('4a2c0c 7e5014 b8801c e0ac34 f8d878',bias=.04); PLU=Mat('1a1624 38304a 645a78 a69ab0 e4dce4',bias=.02)
+def ppar(l,q,n):
+    r=np.hypot(q[:,0],q[:,2]); a=np.arctan2(q[:,2],q[:,0]); rib=np.abs(((a/(2*math.pi)*16)%1)-.5)>.43; L=l-.14*rib
+    return L,[((r>PR[0]*.86),COR),((r>PR[0]*.70)&(r<=PR[0]*.86),CRMP),((r>PR[0]*.30)&(r<PR[0]*.38),CRMP)]
+WF_=Mat(INDG,bias=-.02); WN_=Mat(INDG,bias=.13,pat=lambda l,q,n:(l-.10*(np.abs(q[:,2])<0),[])); PR=[30.]; CRMP=Mat('5c4c50 98848080'[:13]+' cabaa4 eee2c8 fffaea',bias=.02); PAR=Mat(INDG,pat=ppar,bias=-.16); UND=Mat('3a2410 6a4418 9c6c20 cc9838 ecc46c',bias=.0)
+P0=dict(x=0,y=50,pitch=14,roll=0,nk=[(9,2),(18,8),(13,20),(9,30),(14,37)],hp=-6,jaw=0,eye='open',fN=(1,0),fF=(-1,16),wN=0,wF=0,wa=0,par=None,crest=0,tail=0,hy=0,legz=2.6,sit=False)
+def foot(n,p,m,bend=0,fold=0):
+    F=n.at(p,rz(-bend)); L=7.5*(1-.45*fold)
+    for a in(-24,2,28): d=A(math.cos(math.radians(a)),-.12-fold*.9,math.sin(math.radians(a))); F.cone((0,.6,0),d*L+A(0,.4,0),1.0,.55,m,.2)
+    F.cone((0,.6,0),(-4.4,.2-fold*2,0),.9,.5,m)
+def pfe(l,q,n): return l,[]
+def wingfold(B,z,op,a,m):
+    """a shut or half-raised wing: layered long plates from the shoulder"""
+    s=A(6,3.4,5.6*z); up=op
+    for k in range(8 if up>.3 else 6):
+        t=k/(7 if up>.3 else 5); an=186-t*16-up*(66+t*52)+a; L=(21+t*7)*(1+.45*up); d=pol(an,1); d=nrm(d+A(0,0,z*(.10+up*.6))); c=s+A(-t*2.4,1.8-t*3.6,z*(.8-t*.5)); U=nrm(np.cross(d,A(0,0,1))); U=U if U[1]>0 else -U; N_=nrm(np.cross(d,U)); N_=N_ if N_[2]*z>0 else -N_
+        c=c+N_*(k%2)*.5; W_=1+.35*up
+        B.plate(c,basis(d,N_),[(-2,-2.6*W_),(L*.5,-3.0*W_),(L*.9,-1.6*W_),(L,0),(L*.9,1.6*W_),(L*.5,3.0*W_),(-2,2.6*W_)],.35,.4,(WN_ if z>0 else WF_) if up>.3 else (BODY,LAV,BODY,BODY,LAV,BODY)[k])
+    g=B.grp()
+    for k in range(4): B.ell(s+A(-3-k*3.6,1.6-k*.5+up*5,z*(1.0+up*4)),(5.0,3.6,2.0),LAV,1.5,g)
+def parasol(n,c,R,droop,tilt,spin=0,dep=1.):
+    """dome of feathers: c crown, R radius, droop how far the rim hangs"""
+    PR[0]=R; F=n.at(c,rz(tilt)@ry(spin)); na=16; rings=[.02,.34,.68,.90,1.0]; G=[]
+    for i,t in enumerate(rings):
+        row=[]
+        for j in range(na*2+1):
+            a=2*math.pi*j/(na*2); rr=R*t*(1 if j%2==0 or t<.95 else .93); y=-droop*t**2.0-(0 if j%2 else (1.2 if t>.95 else 0)); row.append((rr*math.cos(a),y,rr*math.sin(a)*dep))
+        G.append(row)
+    F.sheet(G,.45,PAR,.3); G2=[[(x*.985,y-1.15,z*.985) for x,y,z in r] for r in G[:4]]; F.sheet([r[::2] for r in G2],.3,UND,.3); F.ell((0,.6,0),(2.6,1.8,2.6),COR)
+def heron(p):
+    q=dict(P0); q.update(p); n=N(); B=n.at((q['x'],q['y'],0),rz(q['pitch'])@rx(q['roll'])); g=n.grp(); B.ell((2,0,0),(11.5,8.0,6.6),BODY,2,g); B.ell((-7,-.8,0),(10,5.6,5.0),BODY,3,g); B.ell((5,-2.6,0),(8.4,6.6,5.8),CRM,1.2)
+    for k in(-1,0,1): t=math.radians(q['tail']); B.chain([(-14,-1.2,k*1.2),(-20,-2.6+t*6,k*2),(-26,-4.6+t*13,k*2.8)],[2.4,2.0,.9],BODY if k else LAV,.4)
+    locks(B,[((11-i*2.4,-6.2-(i%2),(i%3-1)*2.6),(-.1,-1,.0),7.4,1.7) for i in range(6)],CRM,4)
+    # neck, streaked in front
+    N0=[A(a,b,0) for a,b in q['nk']]; pts=spline(N0,16); rs=np.interp(np.linspace(0,1,17),[0,.2,.5,1],[5.6,3.9,2.9,2.8]); g=B.grp(); B.chain(pts,list(rs),BODY,.8,g)
+    for i in range(1,15):
+        T=nrm(pts[i+1]-pts[i-1]); U=A(T[1],-T[0],0); 
+        B.cone(pts[i]+U*rs[i]*.62,pts[i+1]+U*rs[i+1]*.62,rs[i]*.62,rs[i+1]*.62,CRM if i%3 else COR,.2)
+    h=N(n.S,B.P(N0[-1]),ry(-q['hy'])@rz(q['hp'])); g=h.grp(); h.ell((1,.4,0),(5.2,4.0,3.7),BODY,1,g); h.cone((3,.2,0),(8,-.4,0),3.2,2.0,BODY,1.2,g); h.ell((-.4,2.2,0),(5.2,2.6,3.2),BODY,.8)
+    u=h.at((6.8,.1,0),rz(q['jaw']*.3)); d=h.at((6.6,-1.1,0),rz(-q['jaw']*.7)); u.cone((0,0,0),(15,-.7,0),2.0,.95,BEAK,.3); u.cone((15,-.7,0),(20.5,-1.1,0),.95,.3,BTIP,.3); d.cone((0,0,0),(14,.4,0),1.5,.7,BEAK,.3); d.cone((14,.4,0),(18.5,.5,0),.7,.3,BTIP)
+    for z in(1,-1): h.stamp((4.4,1.4,3.0*z),(.55,.2,.8*z),{'open':['kkk','yky'],'shut':['...','kkk'],'angry':['kk.','.kk','.yk'],'wide':['yyy','yky','yyy'],'glow':['ooo','oyo']}[q['eye']],{'k':'120e18','y':'ffd04a','o':'ff7a3a'},tol=3)
+    for z in(1,-1): h.cone((3.6,2.6,2.6*z),(-5.4,2.0,2.5*z),.8,1.1,CRM,.4)
+    if q['par'] is None:
+        for k,(l,z) in enumerate(((25,3.4),(21,-3.2),(18,1.2))): t=math.radians(q['tail']); F_=B.P((-5,4.6,z)); F_=n.inv(F_); n.curve([F_,F_+A(-9,1.5+t*4,z*.3),F_+A(-l*.72,-5+t*8,z*.5),F_+A(-l,-13+t*12,z*.6)],1.3,.45,(LAV,PLU,LAV)[k],8,.3)
+    # legs: the high joint bends back
+    for z,f in((1,q['fN']),(-1,q['fF'])):
+        hip=B.P((-3,-4.6,q['legz']*z)); ft=A(q['x']*.0+f[0],f[1]+1.2,(2.6+(q['legz']-2.6))*z); fo=1 if f[1]>6 else 0; n.cone(hip+A(0,2,0),hip+(ft-hip)*.16,3.6,2.0,BODY,.8); j,e=ik(hip,ft,23,24.5,(-1,.12,0)) if not q['sit'] else (n.inv(n.P(A(q['x']-13+z*1.5,2.2,ft[2]*1.5))),ft*A(1,1,1.5)); g=n.grp(); n.cone(hip,j,1.7,1.25,LEG,.3,g); n.ell(j,1.8,LEG,.3,g); n.cone(j,e,1.25,1.0,LEG,.3,g); foot(n,e,LEG,f[2] if len(f)>2 else 0,fo)
+    if q['par'] is None: wingfold(B,-1,q['wF'],q['wa'],BODY); wingfold(B,1,q['wN'],q['wa'],BODY)
+    else:
+        X,Y,R,dr,ti=q['par'][:5]; c=n.inv(B.P((X,Y,0))); 
+        for z in(1,-1): B.cone((4,3,4.6*z),(X*.7+1,Y*.72,8*z),2.8,2.0,BODY,.5)
+        parasol(n,c,R,dr,ti,q['par'][5] if len(q['par'])>5 else 0)
+    return n
+C=dict(yaw=30,pitch=12,size=(200,152),foot=(82,18),zoom=1.0)
+D=lambda yaw=30,**k:render(heron(k),**{**C,'yaw':yaw})
+def rows():
+    S=[(9,2),(18,8),(13,20),(9,30),(14,37)]; k=lambda *d:[(a+dx,b+dy) for (a,b),(dx,dy) in zip(S,((0,0),)*(5-len(d))+tuple(d))]
+    H=lambda dy=0,**k:D(**{**dict(y=47.5+dy,pitch=20,fN=(5,0),fF=(-7,0),nk=[(9,2),(17,7),(13,14),(5,17+dy*.6),(9,23+dy*1.6)],hp=-12),**k})
+    idle=[H(),H(-.5),H(-1.1,hp=-15,tail=-6),H(-.5,hy=24,hp=-14)]
+    wk=[D(y=48,fN=(15,0,0),fF=(-13,1,30),nk=k((2,-2),(5,-3),(6,-4)),hp=-10),D(y=50,fN=(6,0),fF=(-6,14,40),nk=k((1,0),(2,0),(2,0))),D(y=51,fN=(-3,0),fF=(9,19,10),nk=k((0,0),(-1,1),(-1,1))),D(y=48,fN=(-13,1,30),fF=(15,0,0),nk=k((2,-2),(5,-3),(6,-4)),hp=-10),D(y=50,fN=(-6,14,40),fF=(6,0),nk=k((1,0),(2,0),(2,0))),D(y=51,fN=(9,19,10),fF=(-3,0),nk=k((0,0),(-1,1),(-1,1)))]
+    w1=[D(y=48,fN=(6,0),fF=(-9,0),pitch=10,nk=[(9,2),(17,9),(9,18),(3,25),(9,30)],hp=-4,eye='angry',crest=.6),D(y=45,x=-3,fN=(8,0),fF=(-9,0),pitch=4,nk=[(9,2),(17,8),(7,14),(-3,20),(4,26)],hp=-3,eye='angry',crest=1),D(y=44,x=-5,fN=(8,0),fF=(-9,0),pitch=2,nk=[(9,2),(16,8),(5,13),(-6,18),(1,24)],hp=-2,eye='angry',crest=1.1,wN=.15,wF=.15)]
+    a1=[D(y=45,x=8,pitch=-14,nk=[(9,2),(18,5),(27,6),(35,6),(43,4)],hp=8,fN=(15,0,0),fF=(-12,2,40),eye='angry',crest=.2,wN=.55,wF=.55,wa=8),D(y=43,x=11,pitch=-18,nk=[(9,2),(19,4),(29,5),(38,5),(47,3)],hp=10,fN=(17,0),fF=(-13,3,44),eye='angry',crest=0,wN=.7,wF=.7,wa=14),D(y=43.6,x=9,pitch=-16,nk=[(9,2),(19,5),(28,6),(36,5),(44,2)],hp=0,hy=16,fN=(17,0),fF=(-12,2,40),eye='angry',crest=.2,wN=.4,wF=.4),D(y=47,x=3,pitch=2,nk=[(9,2),(19,7),(18,17),(17,25),(23,30)],hp=-8,fN=(10,0),fF=(-8,0,10))]
+    U=dict(nk=[(9,1),(16,0),(20,-3),(23,-5),(27,-6)],eye='glow',fF=(7,0),fN=(-6,0),pitch=4,crest=-.4)
+    w2=[D(y=49,fN=(2,0),fF=(-4,0),pitch=16,wN=.8,wF=.8,wa=4,crest=.8,eye='angry',nk=k((0,-1),(0,-3),(0,-4))),D(y=46,fF=(6,0),fN=(-5,0),pitch=8,par=(4,34,27,10,2),nk=[(9,2),(17,8),(16,16),(15,22),(21,25)],hp=-12,eye='angry',crest=-.2),D(**{**U,'y':43,'hp':-8,'par':(6,30,40,30,9)})]
+    gd=[D(**{**U,'y':43,'hp':-8,'par':(6,30,40,30,9)}),D(**{**U,'y':42.4,'hp':-10,'par':(6,30.4,40.6,29.4,8,4)})]
+    a2=[D(y=42,x=4,pitch=0,par=(2,30,39,27,15),nk=[(9,1),(18,-3),(28,-7),(37,-9),(45,-11)],hp=4,eye='glow',fF=(-9,0,10),fN=(12,0),crest=-.4),D(y=42.6,x=2,pitch=2,par=(4,30,40,29,10),nk=[(9,1),(16,0),(20,-3),(24,-5),(28,-6)],hp=-6,eye='glow',fF=(-7,0),fN=(9,0),crest=-.4),D(y=43,x=7,pitch=0,par=(0,29,37,24,20),nk=[(9,2),(19,3),(29,6),(38,10),(46,14)],hp=22,eye='glow',fF=(-11,1,30),fN=(14,0),crest=-.2),D(y=47,x=1,pitch=8,wN=.6,wF=.6,nk=k((2,-3),(4,-6),(5,-7)),fF=(-5,0),fN=(7,0),crest=.4)]
+    hit=[D(y=47,x=-9,pitch=26,wN=.55,wF=1.15,wa=-6,nk=[(9,2),(14,13),(8,23),(1,30),(1,39)],hp=22,jaw=34,eye='shut',crest=1.2,fN=(8,12,-20),fF=(-4,0),tail=-20,roll=5)]
+    st=[D(y=40,pitch=6,wN=.42,wF=.42,wa=60,nk=[(9,2),(19,4),(24,-2),(24,-12),(28,-18)],hp=-40,jaw=16,eye='shut',crest=.2,fN=(9,0),fF=(-8,0),legz=5),D(y=38.6,pitch=4,wN=.36,wF=.46,wa=64,nk=[(9,2),(19,3),(23,-4),(22,-14),(26,-20)],hp=-34,hy=20,jaw=22,eye='shut',crest=0,fN=(9,0),fF=(-8,0),legz=5,roll=-5)]
+    de=[D(y=30,pitch=10,wN=.5,wF=.5,wa=30,nk=k((0,-3),(2,-8),(4,-10)),hp=-20,eye='shut',fN=(10,0,0),fF=(6,0)),D(y=12,x=-2,sit=True,pitch=10,wN=.2,wF=.2,nk=[(9,2),(17,6),(13,15),(9,21),(15,25)],hp=-24,eye='shut',fN=(9,0),fF=(6,0)),D(y=10.6,x=-2,sit=True,pitch=8,par=(5,33,27,15,6),nk=[(9,2),(16,5),(13,12),(10,17),(16,20)],hp=-26,hy=-14,eye='open',fN=(9,0),fF=(6,0),crest=-.3)]
+    return [('Idle','hunched, almost still',idle,'20 12 16 20'),('Walk','high, slow steps',wk,'9 9 9 9 9 9'),('Warning 1','draws its neck back',w1,'8 8 14'),('Attack 1','long stab',a1,'3 14 8 8'),('Warning 2','opens the parasol',w2,'8 6 12'),('Shade','guards; waits in its own dark',gd,'20 20'),('Attack 2','two jabs from the shade',a2,'8 6 14 8'),('Hit','',hit,'28'),('Held in time','',[held(a2[2])],'hold'),('Staggered','',st,'14 14'),('Defeated','sits down under its own parasol',de,'8 10 hold')]
+if __name__=='__main__':
+    if 'x' in sys.argv: R=rows(); show([f for r in R for f in r[2]],z=2,cols=6)
+    else: sheet.go('parasol-heron','Parasol Heron','Swamp foe. Stands still, strikes far, and fights from its own shade. # drawings.',rows(),C,rough='',move=-.9,fx=470,bg=('bgstrand',(.78,.92,.80),.7))

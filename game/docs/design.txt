@@ -1,0 +1,547 @@
+
+# Blank Verse: complete game design
+ · 
+## 1. High concept
+*Every morning, Caz Hallowmast says good morning to his mother. She has been frozen in time, halfway through shouting his name, for ten years. One morning the old axe at her feet answers him.*
+Blank Verse is a one-disc action JRPG built to original PlayStation limits. It is about people who have been stopped, the friends who keep talking to them, and a war that never actually ended.
+### The story in one minute
+The world of Halcyra is dotted with Rests: places where time has stopped. Soldiers stand in mid-charge, a wave hangs over the sea, and birds sit still in the air. Anyone who steps into a Rest stops too.
+Caz is a breaker, 17 years old, loud and warm-hearted. On a beach full of ancient war machines, he chops up giants for scrap. When he pulls a talking axe called Galliard out of the Rest that holds his mother, he finds that anyone carrying a living weapon can walk inside. So he sets out to do what no one has managed: open the Rests and bring everyone home.
+He is good at it. Then he learns what the Rests are for. The great war of 312 years ago was never won. It was paused, one second before a little wooden barge set the last blow of the war down on a harbour. The barge is still there, stopped just above the water. The people of that city think its light is a holy lantern, and they hold a festival for it every year.
+To free his mother, Caz has to let that second finish.
+### Why it is called Blank Verse
+Everyone in Halcyra knows an old song about the heroes of the war, Seven Went Down. It has six verses with words. The seventh has only a tune, and crowds hum it without knowing why. The title pays off three times:
+- An empty verse. Galliard is sure he was a hero of that war. He is not in the song. The empty verse is his, and finding out why it was left empty drives the plot.
+- Unrhymed verse. “Blank verse” is the real name for poetry that does not rhyme. When Caz finally puts words to the tune, they do not rhyme.
+- A verse left for you. The tune is the come-in, the three-note shout that families on Caz’s beach use to call their breakers home before the tide. A call has no words because it is waiting for somebody to answer.
+The music does this too. The title theme has eight bars where the melody drops out and only the bass and drums play on. The player hears that gap for twenty-odd hours. In the ending, it is filled.
+### At a glance
+Item | Design | ~
+Platform | Original PlayStation limits: one CD, one memory card block per save | ~
+Genre | Story-led JRPG with real-time side-on battles | ~
+Look | Hand-drawn 2D characters over painted backgrounds, with a simple 3D overworld | ~
+Length | 22 to 26 hours, five chapters and an epilogue, one ending | ~
+Party | Six heroes, four in battle, one under direct control | ~
+Living weapons | Seven Gravers: an axe, a spear, a staff, a hammer, a pair of daggers, a bow and a broken sword | ~
+World | One overworld, six towns, eight dungeons, nine story bosses | ~
+Tone | Earnest, funny and warm, with stakes that hurt | ~
+### Design pillars
+- Everything you stop has to finish. This is the plot and also the battle system. You can freeze an enemy in mid-swing, but when you let go, the swing still lands.
+- A bond is showing up every day. Gravers fade when nobody talks to them. The strongest thing anyone does in this game is say good morning to a friend who cannot answer.
+- The hero causes the plot. Caz chooses to leave home, chooses to open Rests, and makes the worst mistake in the story himself.
+- The villain is kind, and nearly right. He wants exactly what Caz wants. He has simply stopped counting the cost.
+- Use what the machine is good at. A frozen crowd costs a PlayStation almost nothing to draw. Our biggest sights are ones that do not move.
+- Never waste the player’s evening. No long waits before a fight, no fights for padding, no scene lost for ever without a warning. This is where the classics of the time were weakest, so it is where we can beat them.
+### Promises for the first twenty minutes
+- Within 40 seconds, the player is hanging off a dead war machine, swinging an axe.
+- Within two minutes, they are in a fight.
+- Within five, they have seen Caz’s mother and understood everything without being told.
+- Within seven, the old axe has spoken, and it turns out to know Caz very well.
+- Within thirteen, they have beaten the first boss, a runaway crane that Caz has hated for years.
+- Within twenty, a whole beach has hummed the empty verse while Galliard waits for his name.
+## 2. Art direction
+Blank Verse looks like a hand-painted cartoon from the late 1990s, seen on a small television: lively drawn people walking through painted places. Its one unmistakable image is amber light with somebody standing still inside it.
+The opening scene. All four pictures in this document are mock-ups at 320×240, made to show the direction: drawn figures over painted places, cream paper for speech, amber for stopped time. Finished art would be drawn by hand.
+### Three kinds of picture
+Place | Colour | Movement | ~
+The living world | Soft greens, stone greys, washed-out blue sky | Grass, washing lines and smoke always drift | ~
+A Rest | Everything tinted amber, with long evening shadows | Nothing moves at all, not even dust | ~
+Old machines | Brass and white enamel from the Lamp Cities, green bronze from the Bell Cities | Heavy, stepped, clockwork | ~
+The player learns this on the first beach. Amber means time has stopped. Later, a single amber lamp in a kitchen window is enough to make them nervous.
+### Sights to put on the back of the box
+- Sennet Strand: a beach of dead war machines at dawn. On the last one, a woman stands with a hand cupped to her mouth, in a shower of sparks that never lands.
+- Underfoot: a market town built in the shade of a giant war machine’s raised foot. People hang their washing from its toes.
+- The Held Wedding: two hundred guests frozen in a toast, on an island nobody can leave.
+- The Standing Wave: a tidal wave stopped at its peak. The dungeon is inside it, among the ships and fish.
+- Solanterre: white terraces around a harbour, and one golden light resting just above the masts that never goes out.
+- Chapter 5: the whole world held still, the sea like glass, and six people walking through it.
+### Characters
+Each party member owns one strong colour and one clear outline, so they read at 44 pixels tall. People are about three heads tall, with big hands, big boots and faces that show what they feel.
+Character | Colour | Outline | ~
+Caz | Rust red | Sleeveless work coat, goggles pushed into wild hair, big axe over the shoulder | ~
+Severine | Deep blue | Straight back, long spear, tight braid | ~
+Zenobia | Mustard | Huge coat full of papers, staff, round glasses | ~
+Briska | Bottle green | Coiled rope at the hip, two daggers | ~
+Evariste | White and gold | Half-cape, far too many buttons, a hammer he can barely lift | ~
+Torquil | Charcoal, one red glove | Tall and still, longbow | ~
+The villain, Warden Ambrosius Lull, wears a brown travelling coat with ink on the cuffs. He looks like everybody’s favourite uncle.
+### How the look is made
+The console was built to throw thousands of small flat pictures at the screen, so drawn people over painted places suit it well. Copetti’s PlayStation study explains the hardware behind this.
+Part | How it is made | ~
+People in towns and dungeons | Hand-drawn figures about 28×44 pixels, facing eight ways: five drawn, three mirrored | ~
+People in battle | Side view, 56 to 64 pixels tall, with room for big swings on a 96×96 drawing | ~
+Places | One painting per room, from 320×240 up to 640×480 in 256 colours. Each is blocked out in simple 3D first so the space is right, then painted over by hand | ~
+Depth | A front layer (awnings, branches, beams) passes over people’s heads, and one far layer slides more slowly. People shrink as they walk away | ~
+Overworld | Real 3D ground in simple shapes and flat colour bands, with drawn people walking on it. This is the only place the console’s texture bending shows | ~
+Light and effects | Drawn, see-through pictures: sparks, steam, amber haze | ~
+House rules:
+- Every figure has 16 colours, plus 16 for the weapon and its effects.
+- Outlines are a dark version of the colour beside them, never plain black.
+- One thing moves in every painted room, and only one: a flag, a kettle, a cat. In a Rest, nothing does.
+- Everything is drawn for this game by our own team. The style is broad late-90s cartoon adventure. Nobody is asked to copy a particular artist or game, and nothing is traced.
+### Low frame rates become part of the story
+Creatures caught at the edge of a Rest come out damaged. They move in jerks, missing pieces of their own motion. People call them Skips. A Skip is animated at 5 poses a second beside a hero animated at 15. That halves its memory cost, and it looks wrong in exactly the right way.
+The mascot has the same problem. Pottle is a three-legged brass walker the size of a dog, built to carry a cooking pot. Caz pulled it out of a Rest, and now and then it is suddenly a foot to the left.
+### Drawing budgets
+Asset | Size in pixels | Drawings each | Notes | ~
+Hero, in the field | 28×44 | about 90 | Six-step walk, idle with one fidget, run, and 8 to 10 small acting poses | ~
+Hero, in battle | 56 to 64 tall | about 130 | Idle 4, each attack 5 to 7, each Flourish 12 to 20, Signature 20 to 30 | ~
+Townsperson | 28×44 | 14 | Eighteen bodies, recoloured | ~
+Held person | 28×44 | 1 | They never move. Forty fit on one screen | ~
+Common enemy | 48 to 80 tall | about 22 | 16 bodies become 44 enemies | ~
+Boss | 128 or more | about 30 | Built from parts that move separately | ~
+Portrait | 64×80 | 6 for heroes and Gravers, 1 or 2 for others | Bust, cut out, no frame | ~
+*Cost warning.* That comes to about 2,400 drawings, which makes sprite art the largest single cost in the project. If money or time runs short, share poses between similar Flourishes, cut the field acting poses and drop to 12 enemy bodies. That brings it under 2,000 without changing the game.
+### Views
+- Towns and dungeons: one painted view for each room, composed like a film shot. In large rooms the view slides to follow Caz.
+- Overworld: the player can turn the view in eight steps.
+- Battle: side-on. The view slides with the fight and eases in or out a little (never more than 1.3 times) to keep everybody on screen.
+- Story scenes: played with the game’s own drawn figures and portraits. Drawn animation is saved for the opening, the window in the Lantern, and the ending: about four minutes in all.
+### The light that drops
+The Lantern shows low over the sea in every outdoor scene near the coast, and on the overworld map. From far away it is only a warm star that sits too low. From the harbour you can make out a shape around the light. From the top of the Wick you can see what it is: a small wooden sailing barge with patched sails, no bigger than a ferry, stopped a little above the masts.
+In each chapter it is drawn four pixels lower. Nobody mentions it until chapter 4. Players who go back and look will find it was always coming down.
+## 3. Story outline
+This section gives away everything, including the ending. The full scene list and fifteen finished scenes are in the Story and scenes tab.
+### The secret under the story
+312 years ago the Lamp Cities of Ignara, who could bottle daylight, fought the Bell Cities of Campanelle, who could make a note last for ever. In better times Ignara’s lamp barges had carried that daylight to towns in the dark of winter. They were small wooden boats that rode low in the air on the warmth of their cargo, and children ran out to meet them. By the last week of the war Ignara had no weapons left. So the generals took one barge, loaded a whole year of mornings into it, and ordered its steersman to set it down on the enemy’s harbour. Let out all at once, that much light would burn a city to nothing.
+Seven friends from both sides went down to a battlefield called the Amberwold. With a stolen Bell machine, they stopped that last second from finishing. The battle froze, and so did the barge.
+A stopped second needs somebody awake to hold it, and people fall asleep. So the seven put their waking minds into the weapons they carried. That is what a Graver is: a person who has not been allowed to rest since. Everyone believes the Gravers are the souls of dead heroes. They are not dead. Their bodies are still standing in the Amberwold, holding hands in a ring.
+Galliard was the eighth. He was not one of the heroes. He was the man steering the barge.
+### What Galliard did
+He was born Gilly, a fisherman’s boy from Caz’s own beach, in Bell country. He ran away to the Lamp Cities because he wanted to be somebody, and he picked a grander name. They made him a steersman on the winter lamp round, and he loved it. When the generals chose him for one last delivery, he knew what was in the hold. He was proud to be chosen, and he went.
+As the barge came down, his sister Sennet called to him through the old Bell wells, using the come-in, the shout that brings people home. He heard her. He wanted to turn the wheel, and there was no time left. The second stopped. The part of him that had heard her came to her voice, and woke up in the axe she was holding.
+Sennet wrote the song. She could not bring herself to say what her brother had done, and she would not lie, so she left his verse empty and put the come-in there instead. Then she spent her life on that beach, breaking up war machines with him so that nobody could use them again.
+She talked to the axe every day until she died. After that nobody did, for 240 years. Alone in the dark, Gilly told himself a kinder story, in which he was the great Galliard Vane, hero of the Amberwold. By the time Caz finds him, he believes it.
+### The villain’s case
+Warden Ambrosius Lull keeps the maps of every Rest. He puts up the ropes, visits the families, and knows the names of all 41,306 people held inside. Everyone in the kingdom of Karstholm loves him, and the player will too. He gives Caz his first real chance.
+His daughter Mirabel is six. She was jumping over a puddle when the Rest took her. She has been in the air for ten years.
+- He knows the truth, and he thinks nobody had the right to stop the war without telling anyone.
+- He asked first. He wrote four letters begging Solanterre to move its people out from under the Lantern. The queen believed him and hid the letters.
+- He is guilty. Ten years ago he broke a Graver, the sword Isaveth, hoping to free some of the held. Instead time slipped and swallowed eleven towns, including his own daughter and half of Caz’s beach. He has told no one.
+- He gives notice. When he finally acts, he gives the city nine days to empty. “It is nine more than my daughter had.”
+### Chapter 1: Good Morning
+Caz gets Galliard out of the Rest, and the Rest grows. It shakes the yard’s old crane into walking about on its own, and the two of them have to stop it. Caz leaves with a promise to his mother and a small brass walker called Pottle. In the town of Underfoot, an ancient war machine starts to finish a step it began 312 years ago, directly above the market. Caz stops it. Its captain steps out, still fighting the war, and asks who won. Warden Lull sees what Caz and Galliard can do, and offers them a job.
+### Chapter 2: Good Company
+Caz, the strict young officer Severine and the song collector Zenobia gather the lost Gravers for the Warden, following clues in the different versions of the song. In the first cellar they search, a thief called Briska has got there before them. Severine can hardly arrest her, having broken in by the same door, and Briska comes along for her own reasons. They free their first held people. Caz becomes famous, and rather likes it. Torquil, a silent archer, hunts them. Each kingdom blames the other for him, and armies begin to move.
+### Chapter 3: The Lantern
+In the rich port of Solanterre, the party earns the hammer and its owner, Prince Evariste. At the festival they climb the Wick, the tower the city built to be near its holy light. Close up, the light is a wooden boat with a lamp in it, and the boat has a window. There is a man inside at a wheel, frozen. He has Galliard’s voice, and Galliard remembers.
+Caz has told the whole country that his axe is a hero. Humiliated and furious, he gives Galliard to the Warden. The frightened kingdoms agree to lock up every Graver.
+### Chapter 4: Quiet
+Caz goes home with empty hands. Then he learns that the old wells carry voices, and that the yard has heard every word he ever told one. They also heard Galliard. Every night while Caz slept, the axe had been telling the wells how proud he was of him.
+Caz goes back for his friend. The party breaks into the Quiet House, learns what the Warden did, and wins over Torquil. The Warden announces his nine days. Evariste stands in the square and tells his city the truth. For the first time in 312 years, ordinary people are asked what they want to do about it. Karstholm opens its doors to its old enemy.
+On the ninth day the party faces the Warden in the Amberwold. He loses the fight, but he pulls one hand free from the ring.
+### Chapter 5: One Second
+The Gravers cannot hold for ever without the ring. They can give their friends one second. The entire world stops, except for six people and their weapons, and the last chapter takes place inside that second.
+They walk through the silent city and climb the Wick. On each of the first four floors, a Graver says goodbye and lets go. On the fifth, Fennimore lets go of the door but keeps the harbour still for what comes next. At the top is the Steersman: Galliard’s own body, who has not changed his mind yet. He is the final boss.
+When he falls, Caz has to do the thing he has fought against all game. He swings the axe, cuts the hold and lets his best friend go. Gilly wakes in his own body with one second left, and this time he turns the wheel. The barge slips past the harbour wall while Fennimore holds everyone below it still. Then he lets go too, last of all, and the barge opens its hold over the empty sea. There was never anything in it but mornings. So for one minute it is morning everywhere, and the last lamp round of the war is finally delivered.
+Every Rest opens. On the hulk at the end of the beach, Caz’s mother finishes calling his name.
+### Epilogue: Say It Twice
+The other Gravers wake in their own bodies in the Amberwold. Isaveth does not. Galliard is gone, and the axe is only an axe.
+A year later, the yard sings Seven Went Down. When the crowd begins to hum the last verse, Caz stands up and sings words to it. They tell the truth about his friend.
+The next morning, the game’s Good Morning menu opens as it has every day, with one name on it. The player chooses it, and nothing happens. The verse Caz just sang ends with the line “And if he doesn’t answer, say it twice.” So the player presses the button again.
+The axe says: “You’re late. We’ve missed the tide.”
+### Why this ending works
+- It is planted. In chapter 4 Torquil’s bow, silent for years, wakes because he keeps talking to it. We have seen that this can happen.
+- Only Caz could do it. He spent ten years saying good morning to someone who could not reply.
+- The bonds win. Nobody forgets anybody, and the friendships last.
+- It still costs something. Isaveth is dead, ten years are lost, and Gilly did what he did.
+### Themes
+- Destiny and free will: the falling barge is destiny made visible, something set in motion long ago by other people. The question is whether anyone may still turn the wheel.
+- Holding on and letting go: every main character is keeping something stopped. Caz takes things apart for a living, and there is one thing he will not touch.
+- Honest songs: a friend deserves a true verse more than a flattering one.
+## 4. Characters
+Six heroes and their Gravers are written as pairs. Each pair is funny on its own, and each person has something the other needs.
+### Party at a glance
+Hero | Age | Graver | Job in battle | Joins | ~
+Cazimir “Caz” Hallowmast | 17 | Galliard Vane, axe | Close fighter. The only one who can Let Go | Start | ~
+Severine Valcroft | 19 | Dame Ottoline, spear | Long reach, counters, keeps foes in line | Chapter 1 | ~
+Professor Zenobia Quaverley | 61 | Fennimore, staff | Healing and Verses | Chapter 2 | ~
+Briska | 22 | Pell and Mell, daggers | Fast hits, stealing, escapes | Chapter 2 | ~
+Prince Evariste | 18 | Dagmara, hammer | Slow, heavy, protects others | Chapter 3 | ~
+Torquil Ravenel | 38 | Sister Celandine, bow | Long range, precise Holds | Chapter 4 | ~
+### Caz Hallowmast and Galliard Vane
+*Caz* is the youngest licensed breaker on Sennet Strand, and has lost the licence three times. He is loud because the yard is loud, and because for ten years he has had to do both halves of the conversation with his mother. He is brave, kind, quick to anger and always sure that turning up will help. Only his mother ever used his full name.
+- Wants: his mother back.
+- Has to learn: that loving someone does not mean keeping them.
+- Funny because: he sizes up every building for scrap, haggles over things he is being given, and has a feud with one particular crane.
+- Fights like: a boy who takes giants apart before breakfast.
+*Galliard* is boastful, theatrical and very good company. He introduces himself as “Galliard Vane, hero of the Amberwold” to people who did not ask. He tells terrible jokes, is terrified of heights, and has listened to Caz grow up.
+- Wants: his verse in the song.
+- Has to learn: that he can be loved with the truth told.
+- Funny because: he is an axe with stage presence, and he is used to open tins.
+- Together: two people who both believe they are the main character, and who slowly start boasting about each other instead.
+### Severine Valcroft and Dame Ottoline
+*Severine* is the Warden’s best officer. He raised her after the Rest took her parents. She loves rules, because rules were what held her together. She is sharp with Caz, furious when he is right, and secretly practises jokes alone. She once called the Warden “Papa” by accident and has never recovered.
+- Has to learn: that she can disobey someone and still love them.
+*Dame Ottoline* is a loud old cavalry lady who broke every rule in two armies. She gossips, matchmakes and calls everyone “darling”. She thinks Severine needs a biscuit and a scandal.
+- Together: the child is the strict one, and the grandmother keeps climbing out of the window.
+### Zenobia Quaverley and Fennimore
+*Zenobia* walks the world writing down every version of Seven Went Down. She has 63. She is rude to kings, polite to dogs, and carries tea in a coat pocket. She is also ill, and has told nobody.
+- Has to learn: to let people look after her.
+*Fennimore,* called Fen, was eleven when he borrowed a staff and followed the grown-ups to the Amberwold. He has been eleven for 312 years. He knows an enormous amount, still wants to win at cards, and is afraid of being left on his own again.
+- Together: an old woman running out of time and a boy who never gets any. In the epilogue he turns twelve.
+### Briska, Pell and Mell
+*Briska* robs Rests. She goes in on a rope, takes rings off the fingers of people who will not notice, and is hauled out again before she is lost. Everyone despises her for it. Her brother Renzo went in with her two years ago. The rope broke, and he is still there with a candlestick under his arm. She steals to pay a man who says he can free him.
+- Has to learn: to ask for help before the rope breaks.
+- Running joke: she gives a different grand surname every time. At the end she admits the real one is Mudd.
+*Pell and Mell* are twins, one in each dagger. The song gave them a single verse between them, and they have been arguing about it for 312 years. Pell is reckless. Mell worries. They finish each other’s sentences, usually wrongly.
+- Together: the twins remind Briska of exactly what she lost. They know it, and for once they are gentle about it.
+### Prince Evariste and Dagmara
+*Prince Evariste of Solanterre* has never carried anything heavier than a glass. He is vain, quick and much cleverer than he lets on, because being useful would mean having to be king. He travels with eleven bags.
+- Has to learn: to say the hard thing in front of everybody.
+- His moment: he tells the city he loves that its holy light was sent to burn it, and then helps carry the first bag out.
+*Dagmara* was a mason. She is blunt, patient and unimpressed. She will not be lifted badly. “Bend your knees, Highness.”
+- Together: she rebuilt towns between battles, and she teaches a prince to build something.
+### Torquil Ravenel and Sister Celandine
+*Torquil* hunts Gravers for the Warden in secret. He is polite, exact and hard to dislike. His wife Elodie is frozen behind the counter of her bakery, handing somebody their change. His bow has been silent since the day he got it, and he believes that is his fault.
+- Has to learn: to talk. It is much harder for him than shooting.
+*Sister Celandine* was an army chaplain who prayed for both sides. She stopped speaking after decades alone in a vault. Caz teaches Torquil to say good morning to her. He is dreadful at it. He reads her the weather, then the price of flour, then letters to his wife. One night she corrects his spelling.
+- Together: this is the story’s proof that a silent Graver can come back.
+### Friends and enemies
+Character | Who they are | ~
+Rosalva Hallowmast | Caz’s mother, boss of the breaking yard. We see her still for the whole game and hear her speak in the last ten minutes. She must be worth it. | ~
+Gran Grizzel | Runs the yard in Rosalva’s place, hears what she wants to, cheats at cards | ~
+Pottle | A knee-high brass walker who carries the cooking pot, and occasionally skips a foot to the left | ~
+Warden Ambrosius Lull | The villain. Gentle, funny, tired, and right about nearly everything | ~
+Mirabel Lull | His daughter, six years old, in mid-air | ~
+Isaveth | The broken sword on the Warden’s belt. He holds conversations with her in public. The other Gravers say she was always quiet with strangers | ~
+Captain Volkard Brask | An Ignaran officer who wakes up 312 years late. First major boss, later a market trader in Underfoot, and finally the man who stops the old war | ~
+Queen Orianthe | Evariste’s mother. Knows about the Lantern, and thinks silence is mercy | ~
+King Haldemar | The weary king of Karstholm. Trusts the Warden with everything | ~
+General Drey | Wants farmland back for a hungry country and will rebuild terrible machines to get it | ~
+Bastien Hallowmast | Caz’s father. He left after a year because he could not bear to look. He works a ferry in Solanterre | ~
+Sennet | Galliard’s sister, long dead. She wrote the song and founded Sennet Strand | ~
+## 5. Combat
+Battles are real-time, side-on and short. The player controls one hero on the Battle Line while up to three friends fight beside them. The special idea is that you can stop an enemy in time, load it up with hits, and then let everything happen at once.
+### The heart of it: stop, load, move, let go
+- *Stop.* A Holding Flourish freezes one enemy for about three seconds. It turns amber in the middle of whatever it was doing.
+- *Load.* Hits on a held enemy do no damage yet. They are Kept, shown as small numbers pinned to its body. Each Kept hit makes the whole pile 6% stronger, up to 12 hits.
+- *Move.* The enemy’s own attack is stopped too, not cancelled. A thin white outline shows where it will land. Get out of the way, or arrange for somebody else to be there.
+- *Let go.* Caz’s axe ends the Hold. Every Kept hit lands in one burst, and the enemy’s attack finishes as well.
+So a frozen ogre in mid-swing is a danger and an opportunity. Turn him round before you let go, and he flattens his own side. If nobody lets go in time, the Hold wears off, the Kept hits land at half strength, and the swing still comes.
+This is the plot of the game as a battle rule. By the time players learn what the Rests are, they have been doing it for fifteen hours.
+A held Lamp sentry with 11 Kept hits. The white outline is where its club will land, and Caz is standing in it. Along the bottom, each note is 25 Verve.
+### Controls
+Button | Action | ~
+Left / Right | Move along the Battle Line. Double-tap to run | ~
+Up | Jump | ~
+Square | Attack. Three-hit string, changed by holding a direction | ~
+Cross | Flourish. Four slots: neutral, side, up and down | ~
+Circle | Guard. A guard timed to the hit gives back Verve | ~
+Triangle | Pause and open the battle menu: items, orders, Flourish slots | ~
+L1 with Up / Down | Line Break: step off the Line toward or away from the camera for two-thirds of a second | ~
+R1 | Let Go (Caz). Other heroes use their own special touch on a held foe | ~
+R2 | Change target | ~
+L2 with Square, Cross or Circle | Call: ask one friend for their chosen Flourish right now | ~
+*Assisted mode* is offered at the first fight and can be switched at any time. The hero walks up to the target and guards by themselves, and the player chooses when to attack, use a Flourish or Let Go. Nothing in the game is locked behind the manual mode.
+### The Battle Line
+- The field is two and a half screens wide. Foes usually start on the right, and ambushes put them on both sides.
+- Fighters block each other’s path, so the front pair protects the back pair.
+- Line Break dodges straight attacks, falling hits and finishing swings. It costs 5 Verve and cannot be used twice in a row.
+### Verve
+Verve is energy from fighting well, not a tank to refill at an inn. Every hero has their own bar from 0 to 100.
+- It starts each battle at 30.
+- Landing a hit gives 2, a well-timed guard gives 5, and being called gives 5.
+- Flourishes cost 10 to 40. A Holding Flourish costs 25.
+- Nothing carries over, so players are never punished for using their best moves in a small fight.
+### What each Graver does to a held enemy
+This is why party choice matters. Each weapon changes a frozen foe in a different way.
+Hero | Holding Flourish | Special touch on a held foe | Signature Flourish | ~
+Caz | Dead Stop | Let Go: ends the Hold and lands everything | Bring Them Home | ~
+Severine | Stand Fast | Shift: slides it along the Line | The Charge Nobody Ordered | ~
+Zenobia | Hush Now | Weave: adds an element to the Kept hits | Sixty-Four Versions | ~
+Briska | Hands Off | Pocket: steals for certain, and counts as two hits | Out Before the Bell | ~
+Evariste | Down Tools | Turn: spins it to face the other way | Bend Your Knees | ~
+Torquil | One Breath | Pin: holds arrows, rocks and spells in the air | Letters to Elodie | ~
+Only one Hold can be active at first. A second becomes possible in chapter 4, when the party has learned to trust each other.
+### Elements
+There is no chart of strengths to memorise. An element changes what happens when you let go.
+Element | On an ordinary foe | On a held foe | ~
+Fire | Burns for a few seconds | The Kept total grows by 20% | ~
+Frost | Slows | The Hold lasts one and a half seconds longer | ~
+Storm | Interrupts | On release, a third of the damage jumps to each neighbour | ~
+Stone | Breaks guard | On release, the foe is knocked flat, and its own attack fails | ~
+### Verses
+Four of the Gravers can cast Verses. Each one is spoken aloud before it lands and can be interrupted. Every Verse is a line of real blank verse, and each says something about its speaker.
+Verse | Speaker | Effect | ~
+“Come in, sit down, and let me see that knee.” | Fennimore | Heals one friend | ~
+“Small hands can hold the door against the snow.” | Fennimore | Frost across the front | ~
+“The kettle sang before the house burned down.” | Fennimore | Fire on one foe | ~
+“I counted one. I never got to two.” | Fennimore | Storm from above | ~
+“Whoever built this meant for it to stay.” | Dagmara | Stone wall that guards the party | ~
+“Forgive the arrow. It was only told.” | Celandine | One heavy, unmissable shot | ~
+“Get up, my dear. We are not finished yet.” | Ottoline | Revives a fallen friend | ~
+### Caz’s Flourishes
+Flourish | Learned | What it does | ~
+Hullsplitter | Start | Heavy overhead chop | ~
+Dead Stop | Grandstride | Holds one foe | ~
+Crane Swing | Level 6 | Spinning sweep that drags foes into one heap | ~
+Cast Off | Level 10, bond 2 | Throws the axe and catches it. Galliard screams the whole way | ~
+Cutting Torch | Level 16 | Rising fire strike | ~
+Keelpost | Level 22, bond 3 | Plants the axe. Foes cannot pass it for four seconds | ~
+All Hands | Level 30, bond 4 | A yard whistle. Every friend attacks Caz’s target at once | ~
+Bring Them Home | Bond 5 | Holds every foe, then lets them all go | ~
+### Orders for friends
+Friends follow one order each, changeable at any time. Every order is a short list of rules checked four times a second, which the console can afford.
+- Attack: fight the nearest foe.
+- Defend: guard, and stay between foes and the back row.
+- Support: heal first, then cast.
+- Follow me: attack Caz’s target.
+- Hold for me: save Verve, and freeze whatever Caz is about to be hit by.
+- Load up: rush to any held foe and add Kept hits.
+Partners who dawdle, waste energy or walk into danger were the great weakness of battles like this in the 1990s. These rules hold under every order:
+- Nobody stands idle for more than a second.
+- Anyone standing in a white outline steps out of it without being told.
+- A healer treats any friend below 35% health before doing anything else.
+- Friends turn to Caz’s target as soon as he changes it, unless their order says otherwise.
+- Every Flourish has its own on and off switch, so nobody spends Verve on a move the player dislikes.
+### Trouble
+Condition | Effect | Cure | ~
+Burning | Slow damage | Time, or a Line Break | ~
+Slowed | Long wind-ups | Time | ~
+Shaken | Cannot guard | A friend’s Verse | ~
+Skipping | The hero jumps a step forward now and then | A meal, or a rest | ~
+Quiet | The Graver stops speaking, so no Flourishes | Any Call to that hero. Somebody has to talk to them | ~
+### Enemies
+- Skips: animals and people damaged by a Rest. They teleport a short step, so watch their feet.
+- Lamp machines: walkers, sentries and moths of brass. Slow, armoured, best turned against each other.
+- Bell machines: bronze things that ring. A ring undoes your Hold, so interrupt it.
+- Soldiers of both kingdoms, who fight in ranks. They are beaten, never killed.
+- The Late: old soldiers who have just been freed and think the war is still on. They surrender at a quarter health, and some turn up in towns later.
+- Beasts of the hills, coast and sea.
+### Story bosses
+Each boss teaches or tests one idea, and each says something about being stopped.
+Boss | Level | Health | What you have to learn | ~
+The Crane | 2 | 600 | Caz’s old enemy from the yard, shaken loose by the Rest. It swings in jerks, then stops dead. Hit it while it is stopped | ~
+Captain Brask | 5 | 2,400 | He keeps reaching for the lever that drops the giant foot. Hold his arm | ~
+The Grand Toastmaster | 10 | 4,300 | A clockwork host who seats your friends at the table and freezes them. Let Go works on friends too | ~
+Torquil Ravenel | 16 | 7,600 | He leaves arrows hanging in the air, then releases them all. Remember where they are | ~
+Mother Brine | 22 | 11,500 | A huge fish leaping through a wall of water. Stop her in mid-leap and turn her | ~
+Matron Hush | 30 | 18,500 | A padded machine that makes Gravers Quiet. Keep Calling | ~
+General Drey and Halfstride | 34 | 23,000 | A walking war machine and the man on its shoulder. Make one hit the other | ~
+Warden Lull | 42 | 34,000 | His broken sword leaks Kept hits onto everyone. He never attacks Severine | ~
+The Steersman | 46 | 41,000 | He has all of Caz’s moves, and he can hold you. See the Story tab | ~
+Two optional bosses wait off the main path.
+### Numbers behind it
+These curves are a starting point. I ran them through a simple simulation of four fighters, which ignores healing and mistakes, to check that battles stay short.
+Level | Hero attack | Foe defence | Foe health | Battle with three foes | ~
+1 | 23 | 8 | 122 | about 17 s | ~
+10 | 64 | 25 | 425 | about 20 s | ~
+20 | 110 | 44 | 895 | about 24 s | ~
+30 | 156 | 63 | 1,505 | about 28 s | ~
+40 | 202 | 82 | 2,255 | about 32 s | ~
+- Damage = (attack − half of defence) × move strength, give or take 5%.
+- Using Holds made ordinary battles about 10% shorter and boss fights about 15% shorter in that test. The real gain comes from turning attacks around, which the test leaves out.
+- Bosses took between one and three minutes there. With dodging and healing, expect three to six.
+### How it should feel
+- Something moves within two frames of any button press.
+- From touching a foe on the road to the first swing takes a second and a half at most, and so does getting back.
+- An ordinary hit stops both fighters for a tenth of a second. A release stops them for about a quarter of a second, then drops all the numbers in a rattle, with a low drum note per hit.
+- Flourishes and Verses never stop the fight. The picture may dim for up to half a second while everyone keeps moving.
+- When a Hold starts, the music loses its melody until the Hold ends. The player hears time stop.
+- An ordinary battle lasts 20 to 45 seconds, and a boss three to six minutes.
+- Victory takes three seconds: two heroes, one joke, back to the road. Any button skips it.
+## 6. Exploration
+Halcyra is one overworld, about 25 minutes across on foot, with a clear road through the story and a few warm detours.
+The map has to be readable at a glance. Each region has its own ground colour. Roads are pale lines a player can follow. Anything that cannot be crossed looks like it: a cliff, a hedge, deep water. A small map in the corner shows Caz, the road and the next place in the story. Somebody who comes back after a month should know where to go within ten seconds.
+### The lie of the land
+- West: the breaking beach of Sennet Strand, and the market road to Underfoot.
+- Centre: the kingdom of Karstholm, stony and proud, with its capital Tor Kessel. It has lost a third of its farmland to Rests.
+- North: Lake Vesperine, with the island of the Held Wedding. Above it are the mountains and Emberspan.
+- East: the coast, the rich kingdom of Solanterre, and the Standing Wave out at sea.
+- South-east: the Amberwold, forty miles of frozen battle, visible on the map as a sheet of gold.
+- Low over the sea: the Lantern, a gold star seen from almost everywhere.
+### Rests on the map
+Rests are amber patches that block the road until the story lets Caz open them. Each one he opens gives back a place: a mill, a school, an orchard. The people who come out move into the nearest town and have something to say.
+There is a hidden price. Every opened Rest uses up a little of the stopped second, and the Lantern drops. Players find this out in chapter 4, and it is their own good work that did it.
+### Encounters
+- Overworld: random, but rare and fair. Expect one fight for every 25 to 40 seconds of walking. Pottle’s lid rattles a few steps before it comes, so the player can stop and dodge or press on.
+- The lid is also a dial. From the first day, Caz can leave it loose (more fights), sitting normally, or tied down (almost none). The game is balanced for normal.
+- Dungeons: foes are visible and patrol the room. Touch one from behind for a head start. Puzzle rooms have none.
+- Inside a Rest: nothing moves except you and what should not be there.
+- Weak foes run away once the party is five levels above them, and no longer interrupt a walk.
+### Towns
+Every townsperson has at least three lines that change with the story, and every town has one thing to do that is found nowhere else.
+Town | What it is | Only here | ~
+Sennet Strand | Caz’s home, a village of huts built from war machines on a breaking beach | Speed-breaking contests, timed by Gran | ~
+Underfoot | A market in the shade of a giant raised foot | Haggling with stallholders. From chapter 3, Captain Brask runs a stall and is terrible at it | ~
+Tor Kessel | Karstholm’s stone capital, and the Warden’s map house | Reading the wall of 41,306 names | ~
+Vesperine | A lake town that rows supper out to the wedding island every year | Boat races | ~
+Solanterre | White terraces, festivals and money | The Lantern festival, and later the evacuation | ~
+Tarriance | A border village of people who wait beside the Amberwold for their families | Setting the long table. By the end, every chair is needed | ~
+### Day’s Leave: the party splits up
+After the first meal in a town, Severine pins a duty list to the inn door. It has three errands, and each needs two people. One name is already written beside each. The player writes in the second, choosing between two volunteers, and then plays the errand as that pair.
+- Errands are small and real: mend the pump, catch the goat, return a library book that is thirty years late. Each takes three to five minutes, and the scene between the two of them happens on the way.
+- Everyone who is not on an errand is somewhere in town that suits them. Evariste is losing at cards. Severine is in an alley, practising a joke.
+- Everybody stays in the menu, so buying and equipping never needs a reunion.
+- A finished errand raises both friends’ bonds, and the menu shows it. There are no secret scores.
+- The town remembers. The pump works from then on, and the people who were helped turn up on the ninth day to help empty Solanterre.
+- There are 24 errands over the whole game, with two possible pairs each. That makes 48 scenes, and one playthrough shows half. An errand left undone waits on the list. The only thing the choices change at the end is who sits beside whom at the long supper.
+### The wells
+Every town and dungeon has an old Bell well. Leaning over it and telling it about your day is how the game is saved.
+In chapter 4 the player finds out that the wells carry voices, and that all of Halcyra has been hearing these reports for months. It is a joke first, because everyone knows what Caz thinks of Severine’s hair. Then it matters a great deal. When Caz asks strangers to believe what the Lantern was sent to do, they do, because they have listened to him tell the truth every night.
+### Asides
+Asides are short optional chats between party members and their Gravers, and they happen right where everyone is standing. A Graver starts each one. The weapon hums, and a ripple shows over whoever carries it. Stand still for a moment and they talk, on small slips of paper above their heads, while the little figures turn, shrug and stamp. Walk on and they stop. Stand still again and they pick up where they left off. There is no button to press and no separate screen.
+- 140 in total, 10 to 40 seconds each, about 45 of them purely silly. One that was missed waits for the next camp.
+- They answer what just happened. Fail a jump three times and Galliard has a view on it.
+- About once a chapter, one breaks the fourth wall gently. Galliard asks why his friends keep hearing drums.
+### Dungeons
+Each dungeon has one idea, one puzzle rule, one joke and one room worth a screenshot. Each lasts 30 to 50 minutes.
+The party’s battle touches work on the scenery too, so each friend opens something the others cannot. Caz lets go of stopped machinery. Severine slides it along. Zenobia lights or freezes it. Briska lifts small things out of a Rest. Evariste turns heavy things round. Torquil pins things in the air. Whoever joins, joins with a use.
+Dungeon | Chapter | The idea | ~
+Grandstride | 1 | Climb inside the leg of a giant walking machine. Stop its pistons, then let them go to make lifts and bridges | ~
+The Held Wedding | 2 | A ballroom of frozen guests. Learn who they were, and work out from their faces what they were looking at | ~
+The Low Road | 2 | Deep Bell shafts where sounds travel. Sing into one pipe to open a door somewhere else | ~
+The Standing Wave | 3 | Climb up through a frozen tidal wave. Some rooms are air, some are water, and ships serve as bridges | ~
+The Quiet House | 4 | Break in without your Gravers. Padded corridors, no music, almost no fighting | ~
+Emberspan | 4 | The mountain quay where the lamp barges were loaded at sunrise. Half museum, half working boatyard | ~
+The Amberwold | 4 | Walk between two armies in mid-charge. Move single arrows and cannonballs to clear a safe path | ~
+The Wick | 5 | The tower to the Lantern. Six floors, six goodbyes | ~
+### Optional things worth doing
+- Song hunting: find 12 local versions of Seven Went Down for Zenobia. Together they solve the mystery one chapter early for players who pay attention.
+- Letters for the held: carry messages from families and leave them at people’s feet. They are answered in the epilogue.
+- The First Bell: one hard optional dungeon near the end, with Sennet’s last message at the bottom.
+### Nothing important is lost by accident
+- The Songbook lists every open errand, letter and song version, each with a one-line hint.
+- Before the story closes a place, the nearest well says so in plain words: “If you have business in Vesperine, do it tonight.”
+- Song versions and letters that were missed turn up later with a travelling pedlar.
+- No treasure, friend or ending depends on something the game did not mention.
+## 7. Progression
+Heroes grow by levels, and Gravers grow by company. A player who fights but never talks will be strong and will lack the best moves.
+### Levels
+- The highest level is 60. The story ends at around 46.
+- Level-ups raise health, Strength, Guard, Spirit and Pace. Each hero has fixed growth, so nobody can be built wrong.
+- Friends who sit out a battle still earn three-quarters of the experience.
+- Reaching the next level takes five fights at first and about fourteen near the end. That is about 430 ordinary fights in the whole game, or roughly three hours of battle.
+### What is taught, and when
+The player gets about one new thing every half hour, always by doing it. By the third hour or so, four friends are in the fight.
+Playing time | New | ~
+First 10 minutes | Attack, guard, jump, then Flourishes and Verve | ~
+25 minutes | Wells and Good Morning | ~
+45 minutes | Asides and the first errand | ~
+1 hour | Stopping a foe, Kept hits and Letting Go | ~
+1½ hours | Captain Brask, who tests all of it | ~
+2 hours | The pot, keepsakes and orders | ~
+3 hours | Four in battle, Verses and elements | ~
+3½ hours | Calling a friend, and each hero’s special touch | ~
+4½ hours | Song hunting and the full duty list | ~
+### Good Morning
+Each time the party wakes at an inn or a camp, a small menu opens with one question: who do you say good morning to?
+- The player picks one hero or one Graver and gets a short exchange, usually funny, sometimes not.
+- It raises that friend’s bond, and it takes about ten seconds.
+- There are 220 exchanges, and they follow the story.
+- When Galliard is given away in chapter 3, his name stays on the list, greyed out.
+- The last thing the player does in the game is choose from this menu.
+### Bond
+Every hero has a bond with their own Graver, shown as five plain words.
+Rank | Name | What it unlocks | ~
+1 | Strangers | The first Flourishes | ~
+2 | Acquainted | Second Flourish set. The Graver comments in battle | ~
+3 | Company | Holds last half a second longer. The Graver’s first secret | ~
+4 | Friends | Up to 18 Kept hits | ~
+5 | Old Friends | Up to 24 Kept hits, and the Signature Flourish | ~
+Bond grows from fighting together, saying good morning, cooking, Day’s Leave errands and story choices in conversation. Rank 5 cannot be reached by fighting alone.
+### Learning Flourishes
+Most Flourishes need a level, and the best also need a bond rank. At ranks 3 and 5 the hero and their Graver sit down together and talk over their favourite moves. The player then chooses one of two small changes for each, such as longer reach or lower cost. Nobody has to repeat a move fifty times to improve it.
+### Equipment
+- Weapon: the Graver stays for the whole game. At smiths and bell-founders it can be fitted with a new edge or grip, which changes its numbers and its colours. Galliard has opinions about all of them.
+- Armour: one piece, about 40 in the game.
+- Two keepsakes: small objects with one clear effect, often given by people Caz has freed. After about 20 battles the wearer picks the effect up as a Habit and keeps it without the object.
+- Habits: each hero can use as many at once as their bond rank, from one to five.
+Weapons are never thrown away for better ones. They are people.
+### The pot
+Pottle carries a cooking pot. At any camp the party can cook one of 24 dishes, and the bonus lasts until the next rest. A dish never fails by bad luck.
+- Galliard cannot taste, so he asks what it is like. Choosing a good description raises his bond.
+- Evariste begins by burning water. By chapter 4 his soup is the best in the game.
+- Briska steals from the pot. If you let her, she gives you something later.
+### Difficulty
+Three settings, changeable at any time. Story lengthens Holds and slows foes. Normal is the intended game. Hard adds foes that can hold the party.
+### After the ending
+A finished save begins again with bonds, dishes and song versions kept. Galliard’s early lines change slightly, as if part of him remembers.
+## 8. Music, menus and saving
+### The melody with a hole in it
+One tune runs through everything: Seven Went Down. Its last verse is eight bars where the melody is missing.
+Where | What the player hears | ~
+Title screen | The full song, until bar 49. Then eight bars of only bass and brushed drums | ~
+Sennet Strand | The same eight bars as the come-in, on one distant horn over hammering | ~
+Overworld | A brisk walking version that skips the empty verse, as if embarrassed by it | ~
+Battle | “Hold the Line, Darling”: fast, brassy and hopeful. New battle themes take over in chapters 3 and 4, so nobody hears one tune for 25 hours | ~
+Any Hold | The melody drops out until the Hold ends | ~
+The Warden | A lullaby on solo clarinet. It is the only theme that always ends politely | ~
+Chapter 5 | No melody anywhere. Six instruments, one for each hero, and one leaves on every floor of the Wick | ~
+The swing | For the first time, the missing melody plays in full, with the whole band | ~
+Epilogue | Caz sings it | ~
+The game has 46 tracks. Almost all are played by the sound chip from small samples, so the melody can be switched off as one channel. The opening song and Caz’s verse are streamed from the disc, and they are the only sung pieces.
+### Voices
+Battle shouts only: about 25 short clips for each hero and 15 for each Graver. Story scenes use text with a soft typing sound pitched for each speaker. Shouts have their own volume slider and can be switched off, and text can be set to appear at once.
+### Title screen
+A beach of giant wrecks before dawn. The words BLANK VERSE stand over it in tall, plain letters, as if Caz had cut them out of old hull plate with a torch. The B is only an outline. The Lantern hangs small and bright on the horizon. A boy sits on a hulk with his back to us, legs dangling. If the player waits, the sun comes up, the whole song plays, and he raises a hand to somebody on the next wreck along.
+After the game is finished, the title picture shows two people on the hulk, and the B is filled in.
+The title screen, with the B still empty.
+### Battle screen
+- One long ribbon of music paper runs along the bottom. The four fighters’ heads look over its top edge, and they wince, grin and droop with the fight.
+- Health is an ink line under each head. It shortens and turns red.
+- Verve is four notes on the stave beside it, worth 25 each. One full note is one Hold, so the player can count Holds without reading a number.
+- A held foe shows a ring that shrinks as the Hold runs out, with the count of Kept hits inside.
+- The foe’s stopped attack is drawn as a white outline on the ground.
+- Graver remarks appear on a small slip above the head and never cover the Line.
+### Dialogue windows
+Speech is written on a slip torn from a songbook: cream paper, faint music lines, dark ink, up to three lines at a time. The speaker’s name sits on a small tab in their own colour. Their portrait is cut out and stands in front of the paper with no frame round it. Gravers speak on amber paper, and their portraits show who they were. Galliard’s portrait is only a silhouette until the end of chapter 3. The menu cursor is Pottle’s lid.
+### Main menu
+Party, Good Morning, Flourishes, Equipment, Pot, Orders, Songbook, Map and Options. The menu opens in under a second because it always stays in memory.
+### Saving: the Songbook
+- Saves are made at wells. One memory card block holds one save, so a card can hold up to 15.
+- Each slot is shown as a line of song: “Day 41. Solanterre. Five of them now, and a kettle.”
+- A quick save at camps can be loaded once.
+- The Songbook shows the seven verses of Seven Went Down, and each fills in with a picture as its Graver joins. The last page stays blank.
+## 9. Vertical slice
+The slice is the first two hours of the finished game: the opening, the first town, the first dungeon and the first major boss. If this part is not wonderful, nothing after it should be built.
+### Opening: Sennet Strand (25 minutes)
+Minute | What happens | What the player learns | ~
+0:00 | Black screen. A boy’s voice as text: “Good morning, Mum.” The beach fades in at dawn, seen from behind him | Nothing yet. They look | ~
+0:40 | Caz hangs from the ribs of a dead war machine and cuts a plate loose. He rides it down the sand like a sledge | Moving, jumping and swinging | ~
+1:50 | Two Skip-crabs are living under the plate. First battle, with an ordinary work axe | Attack and guard | ~
+3:00 | The last hulk. His mother stands on its bow in amber light, a hand cupped to her mouth, sparks hanging around her. He sits opposite and tells her his news | What a Rest is | ~
+5:00 | The Rest jumps forward a yard. Pottle, the little brass walker at his heels, freezes. Caz reaches in after it and grabs the nearest thing, an axe stuck in a beam | He is the sort of person who reaches in | ~
+5:30 | “Finally,” says the axe. “Pull, boy.” | Galliard | ~
+7:00 | Galliard knows about the crane. He knows about all of it. He has been listening for ten years | Why the axe woke | ~
+8:00 | More Skips come out of the light | Verve and Hullsplitter | ~
+10:00 | The crane, shaken loose by the Rest, comes stamping down the beach. First boss | Watch how it moves, and hit it when it stops | ~
+14:00 | The low-tide supper. The whole yard sings. Galliard waits for his verse | The song, and the empty place in it | ~
+18:00 | Night. Galliard cannot sleep, because axes do not. Caz decides to leave | The goal | ~
+21:00 | Gran Grizzel packs him a bag and pretends not to cry. First well, first save | Saving and equipment | ~
+24:00 | Good morning again, and goodbye | Why he will come back | ~
+### First town: Underfoot (25 minutes)
+Underfoot is a round market built beneath the raised foot of Grandstride, a walking war machine that stopped in mid-step 312 years ago. The foot is as wide as the square. Lanterns, laundry and a swing hang from it. People here are proud, and they have a saying: “It hasn’t come down yet.”
+Underfoot, with an Aside in progress. Galliard speaks on amber paper and Caz on cream, right where they stand.
+- Shops: smith, provisions and an inn called The Big Toe.
+- Severine: she arrests Caz for carrying an unregistered Graver, then has to share a table with him.
+- The first errand: Severine has a prisoner and no time to watch him. She pins a list to the inn door that says “Hallowmast: fetch one pie.” Caz goes with Galliard. He has broken up machines all his life and has never seen one standing. He is in love.
+- Warden Lull: he is measuring the edge of a Rest and entertaining children. He knows Caz’s mother’s name. He asks what she was shouting.
+- The turn: at noon, the washing on the lines begins to sway. There is no wind. The foot has dropped by a hand’s width.
+### First dungeon: Grandstride (40 minutes)
+Caz and Severine climb inside the leg while the Warden empties the square. The rooms are painted from low down, looking up shafts of brass and enamel. Caz knows how these machines come apart, so for once he is the expert.
+- The Ankle. Pistons have started to move. Severine teaches the player to Hold a foe. Galliard discovers that he can Let Go.
+- The Shin. Puzzle rule: stop a piston, step on it, let it go, and ride it up.
+- The Mess Room. Eleven crewmen at breakfast, frozen, one laughing. Caz and Severine whisper without knowing why. No fighting here.
+- The Gear Loft. A room that shifts each time the leg jolts. Side path with a chest and a first keepsake.
+- The Knee. A window. The whole market is below, very small. The captain’s chair is empty.
+### First major boss: Captain Brask (6 to 8 minutes)
+Brask has been awake for an hour and in his mind it is still the war. He wears a brass harness wired to the machine, and carries a steam lance. He is frightened and doing his duty.
+Phase | What he does | The answer | ~
+1 | Three-thrust lance combo, then a steam burst | Guard, then Line Break away from the steam | ~
+2 | He reaches for the lever. Each time he pulls it, a cutaway shows the foot drop toward the market | Hold his arm, and Let Go once he has been knocked back | ~
+3 | The harness overheats. He fights without the lance and shouts orders to a crew that cannot hear | Severine’s Shift moves him from the controls. Finish with Kept hits | ~
+If the lever is pulled five times, the screen goes white and the battle restarts from phase 2.
+When he is beaten he sees the market through the window: awnings, a dog, a child on a swing tied to his machine’s toe. He asks, “Who won?” Nobody knows how to answer him. Caz sits down beside him instead.
+### The slice on PS1 hardware
+- Grandstride is never shown whole. The market is one painting with the sole of the foot as its ceiling. The toes are a front layer that passes over people’s heads, and the shin fades into haze.
+- The Rest on the beach is one painted hulk in amber colours and a single still drawing of Caz’s mother, with no animation at all. The sparks are 24 tiny fixed pictures.
+- The Brask fight needs about 360 KB of packed drawings for two heroes and the captain. The budget allows 880 KB, so there is room to spare for steam.
+- The foot dropping is one large picture moved down in five steps.
+### The slice is finished when
+- Ten people who have never seen it can finish it without help.
+- At least seven of them, unprompted, want to know why the last verse is empty.
+- At least five turn Brask’s own attack against his machine.
+- Every battle runs at 60 frames a second and starts within a second and a half, and no door takes more than three seconds.
+- Somebody asks whether his mum is all right.

@@ -1,0 +1,196 @@
+{
+ "name": "Sound, light and shock",
+ "cell": [
+  324,
+  204
+ ],
+ "anchor": [
+  162,
+  102
+ ],
+ "anchor_is": "the middle of whatever makes it",
+ "unit": "times in 1/60 second",
+ "faces": "right",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Handbell rings",
+   "times": "3 4 4 4 4 4",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Handbell. The line itself trembles",
+   "frames": [
+    "01_handbell_rings_1.png",
+    "01_handbell_rings_2.png",
+    "01_handbell_rings_3.png",
+    "01_handbell_rings_4.png",
+    "01_handbell_rings_5.png",
+    "01_handbell_rings_6.png"
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Sound thrown forward",
+   "times": "3 4 4 4 4 4",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Handbell attack 2, any shout",
+   "frames": [
+    "02_sound_thrown_forward_1.png",
+    "02_sound_thrown_forward_2.png",
+    "02_sound_thrown_forward_3.png",
+    "02_sound_thrown_forward_4.png",
+    "02_sound_thrown_forward_5.png",
+    "02_sound_thrown_forward_6.png"
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Great bell tolls",
+   "times": "4 5 5 5 5 5 5",
+   "loop": false,
+   "layer": "behind",
+   "blend": "normal",
+   "use": "Low Bell. Use Cracked floor from the ground sheet under it",
+   "frames": [
+    "03_great_bell_tolls_1.png",
+    "03_great_bell_tolls_2.png",
+    "03_great_bell_tolls_3.png",
+    "03_great_bell_tolls_4.png",
+    "03_great_bell_tolls_5.png",
+    "03_great_bell_tolls_6.png",
+    "03_great_bell_tolls_7.png"
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Whistle blast",
+   "times": "3 4 4 4 4",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Yard whistle and steam pipes",
+   "frames": [
+    "04_whistle_blast_1.png",
+    "04_whistle_blast_2.png",
+    "04_whistle_blast_3.png",
+    "04_whistle_blast_4.png",
+    "04_whistle_blast_5.png"
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Shock lines",
+   "times": "3 3 3 3",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Rope Eel, laid along its back. Sea green, never purple",
+   "frames": [
+    "05_shock_lines_1.png",
+    "05_shock_lines_2.png",
+    "05_shock_lines_3.png",
+    "05_shock_lines_4.png"
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Shock lands",
+   "times": "2 3 4 4 4 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "",
+   "frames": [
+    "06_shock_lands_1.png",
+    "06_shock_lands_2.png",
+    "06_shock_lands_3.png",
+    "06_shock_lands_4.png",
+    "06_shock_lands_5.png",
+    "06_shock_lands_6.png"
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Spark dust",
+   "times": "6 6 6 6",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Lamp Moth. Falls and winks",
+   "frames": [
+    "07_spark_dust_1.png",
+    "07_spark_dust_2.png",
+    "07_spark_dust_3.png",
+    "07_spark_dust_4.png"
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Lamp strikes the ground",
+   "times": "2 3 4 5 5 5",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Lamp Sentry and Old Sentry. Bars of light stand up from the floor",
+   "frames": [
+    "08_lamp_strikes_the_ground_1.png",
+    "08_lamp_strikes_the_ground_2.png",
+    "08_lamp_strikes_the_ground_3.png",
+    "08_lamp_strikes_the_ground_4.png",
+    "08_lamp_strikes_the_ground_5.png",
+    "08_lamp_strikes_the_ground_6.png"
+   ]
+  },
+  {
+   "row": 8,
+   "name": "Glint",
+   "times": "3 3 4 3 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Before a big blow: on the blade, or running round the peacock’s wheel",
+   "frames": [
+    "09_glint_1.png",
+    "09_glint_2.png",
+    "09_glint_3.png",
+    "09_glint_4.png",
+    "09_glint_5.png"
+   ]
+  },
+  {
+   "row": 9,
+   "name": "Wind of a spin",
+   "times": "3 3 3 3",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Sour Vintage and any whirling foe. Split it: half in front, half behind",
+   "frames": [
+    "10_wind_of_a_spin_1.png",
+    "10_wind_of_a_spin_2.png",
+    "10_wind_of_a_spin_3.png",
+    "10_wind_of_a_spin_4.png"
+   ]
+  },
+  {
+   "row": 10,
+   "name": "Stomp ring",
+   "times": "3 3 4 4 5 5",
+   "loop": false,
+   "layer": "ground",
+   "blend": "normal",
+   "use": "Upper Half’s fists, Stray Arch, Low Bell. Jump it",
+   "frames": [
+    "11_stomp_ring_1.png",
+    "11_stomp_ring_2.png",
+    "11_stomp_ring_3.png",
+    "11_stomp_ring_4.png",
+    "11_stomp_ring_5.png",
+    "11_stomp_ring_6.png"
+   ]
+  }
+ ]
+}

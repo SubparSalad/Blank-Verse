@@ -1,0 +1,121 @@
+{
+ "name": "Calf",
+ "cell": [
+  112,
+  96
+ ],
+ "foot": [
+  52,
+  80
+ ],
+ "coats": [
+  "red",
+  "pied",
+  "dun",
+  "black"
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Stand down",
+   "frames": 3,
+   "times": "40 40 6"
+  },
+  {
+   "row": 1,
+   "name": "Stand side",
+   "frames": 3,
+   "times": "40 40 6"
+  },
+  {
+   "row": 2,
+   "name": "Stand up",
+   "frames": 2,
+   "times": "40 40"
+  },
+  {
+   "row": 3,
+   "name": "Walk down",
+   "frames": 4,
+   "times": "7 7 7 7"
+  },
+  {
+   "row": 4,
+   "name": "Walk side",
+   "frames": 4,
+   "times": "7 7 7 7"
+  },
+  {
+   "row": 5,
+   "name": "Walk up",
+   "frames": 4,
+   "times": "7 7 7 7"
+  },
+  {
+   "row": 6,
+   "name": "Run",
+   "frames": 5,
+   "times": "5 5 5 5 5"
+  },
+  {
+   "row": 7,
+   "name": "Kicks up its heels",
+   "frames": 3,
+   "times": "6 8 8"
+  },
+  {
+   "row": 8,
+   "name": "Bawls",
+   "frames": 2,
+   "times": "7 18"
+  },
+  {
+   "row": 9,
+   "name": "Drinks, tail going",
+   "frames": 3,
+   "times": "5 5 5"
+  },
+  {
+   "row": 10,
+   "name": "Nibbles grass",
+   "frames": 2,
+   "times": "10 10"
+  },
+  {
+   "row": 11,
+   "name": "Licks its nose",
+   "frames": 2,
+   "times": "8 12"
+  },
+  {
+   "row": 12,
+   "name": "Looks up at you",
+   "frames": 3,
+   "times": "40 40 6"
+  },
+  {
+   "row": 13,
+   "name": "Scratches its ear",
+   "frames": 2,
+   "times": "5 5"
+  },
+  {
+   "row": 14,
+   "name": "Lies down",
+   "frames": 2,
+   "times": "50 40"
+  },
+  {
+   "row": 15,
+   "name": "Asleep",
+   "frames": 2,
+   "times": "56 56"
+  },
+  {
+   "row": 16,
+   "name": "Held in time",
+   "frames": 1,
+   "times": "hold"
+  }
+ ]
+}

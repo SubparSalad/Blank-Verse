@@ -1,0 +1,138 @@
+{
+ "name": "Arcs for foes",
+ "cell": [
+  174,
+  129
+ ],
+ "anchor": [
+  70,
+  109
+ ],
+ "anchor_is": "ground point of the foe, facing right",
+ "unit": "times in 1/60 second",
+ "faces": "right",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Claw down",
+   "times": "3 4 3 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Three nails: any beast with paws",
+   "frames": [
+    "01_claw_down_1.png",
+    "01_claw_down_2.png",
+    "01_claw_down_3.png",
+    "01_claw_down_4.png"
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Claw up",
+   "times": "3 4 3 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "The second blow of a pair",
+   "frames": [
+    "02_claw_up_1.png",
+    "02_claw_up_2.png",
+    "02_claw_up_3.png",
+    "02_claw_up_4.png"
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Bite",
+   "times": "3 3 5 3 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Wolves, eels, big fish. Closes on the third drawing",
+   "frames": [
+    "03_bite_1.png",
+    "03_bite_2.png",
+    "03_bite_3.png",
+    "03_bite_4.png",
+    "03_bite_5.png"
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Big bite",
+   "times": "4 4 6 4 4",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Giants and machines with jaws",
+   "frames": [
+    "04_big_bite_1.png",
+    "04_big_bite_2.png",
+    "04_big_bite_3.png",
+    "04_big_bite_4.png",
+    "04_big_bite_5.png"
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Club or fist overhead",
+   "times": "4 4 3 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Brutes, machines, a mast swung like a bat",
+   "frames": [
+    "05_club_or_fist_overhead_1.png",
+    "05_club_or_fist_overhead_2.png",
+    "05_club_or_fist_overhead_3.png",
+    "05_club_or_fist_overhead_4.png"
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Tail or arm swept low",
+   "times": "3 4 3 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Along the floor. Jump it",
+   "frames": [
+    "06_tail_or_arm_swept_low_1.png",
+    "06_tail_or_arm_swept_low_2.png",
+    "06_tail_or_arm_swept_low_3.png",
+    "06_tail_or_arm_swept_low_4.png"
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Short blade",
+   "times": "3 3 3 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Bandits, sailors, small guards",
+   "frames": [
+    "07_short_blade_1.png",
+    "07_short_blade_2.png",
+    "07_short_blade_3.png",
+    "07_short_blade_4.png"
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Pole or tusk thrust",
+   "times": "4 3 3 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Tusks, horns, boathooks, a charge",
+   "frames": [
+    "08_pole_or_tusk_thrust_1.png",
+    "08_pole_or_tusk_thrust_2.png",
+    "08_pole_or_tusk_thrust_3.png",
+    "08_pole_or_tusk_thrust_4.png"
+   ]
+  }
+ ]
+}

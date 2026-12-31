@@ -1,0 +1,129 @@
+{
+ "name": "Handbell",
+ "cell": [
+  140,
+  124
+ ],
+ "ground_point": [
+  74,
+  18
+ ],
+ "faces": "left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Idle",
+   "detail": "rocks on its clapper",
+   "frames": [
+    "01_idle_1.png",
+    "01_idle_2.png",
+    "01_idle_3.png",
+    "01_idle_4.png"
+   ],
+   "times": "14 12 14 12"
+  },
+  {
+   "row": 1,
+   "name": "Hop",
+   "detail": "rings each time it lands",
+   "frames": [
+    "02_hop_1.png",
+    "02_hop_2.png",
+    "02_hop_3.png",
+    "02_hop_4.png",
+    "02_hop_5.png"
+   ],
+   "times": "5 5 6 5 7"
+  },
+  {
+   "row": 2,
+   "name": "Warning 1",
+   "detail": "swings back",
+   "frames": [
+    "03_warning_1_1.png",
+    "03_warning_1_2.png",
+    "03_warning_1_3.png"
+   ],
+   "times": "8 12 14"
+  },
+  {
+   "row": 3,
+   "name": "Attack 1",
+   "detail": "ring",
+   "frames": [
+    "04_attack_1_1.png",
+    "04_attack_1_2.png",
+    "04_attack_1_3.png",
+    "04_attack_1_4.png",
+    "04_attack_1_5.png"
+   ],
+   "times": "4 8 8 8 8"
+  },
+  {
+   "row": 4,
+   "name": "Warning 2",
+   "detail": "squats, then jumps",
+   "frames": [
+    "05_warning_2_1.png",
+    "05_warning_2_2.png",
+    "05_warning_2_3.png"
+   ],
+   "times": "10 10 8"
+  },
+  {
+   "row": 5,
+   "name": "Attack 2",
+   "detail": "toll, a landing that shakes the floor",
+   "frames": [
+    "06_attack_2_1.png",
+    "06_attack_2_2.png",
+    "06_attack_2_3.png",
+    "06_attack_2_4.png"
+   ],
+   "times": "4 16 8 8"
+  },
+  {
+   "row": 6,
+   "name": "Hit",
+   "detail": "",
+   "frames": [
+    "07_hit_1.png"
+   ],
+   "times": "28"
+  },
+  {
+   "row": 7,
+   "name": "Held in time",
+   "detail": "",
+   "frames": [
+    "08_held_in_time_1.png"
+   ],
+   "times": "hold"
+  },
+  {
+   "row": 8,
+   "name": "Staggered",
+   "detail": "",
+   "frames": [
+    "09_staggered_1.png",
+    "09_staggered_2.png"
+   ],
+   "times": "14 14"
+  },
+  {
+   "row": 9,
+   "name": "Defeated",
+   "detail": "tips over, lights go out",
+   "frames": [
+    "10_defeated_1.png",
+    "10_defeated_2.png",
+    "10_defeated_3.png"
+   ],
+   "times": "8 8 hold"
+  }
+ ],
+ "title": "Handbell",
+ "sub": "Chapter 2 foe. First pass, free method. # drawings.",
+ "spoiler": null
+}

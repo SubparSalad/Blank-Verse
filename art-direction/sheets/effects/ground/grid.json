@@ -1,0 +1,259 @@
+{
+ "name": "Ground",
+ "cell": [
+  203,
+  72
+ ],
+ "anchor": [
+  102,
+  55
+ ],
+ "anchor_is": "the ground point",
+ "unit": "times in 1/60 second",
+ "faces": "right",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Running step",
+   "times": "4 5 5",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Every second step, behind the heel",
+   "frames": [
+    "01_running_step_1.png",
+    "01_running_step_2.png",
+    "01_running_step_3.png"
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Dash",
+   "times": "3 4 4 5 5",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Starts at the back foot, thrown the other way",
+   "frames": [
+    "02_dash_1.png",
+    "02_dash_2.png",
+    "02_dash_3.png",
+    "02_dash_4.png",
+    "02_dash_5.png"
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Landing",
+   "times": "3 4 5 5 5",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "After a jump",
+   "frames": [
+    "03_landing_1.png",
+    "03_landing_2.png",
+    "03_landing_3.png",
+    "03_landing_4.png",
+    "03_landing_5.png"
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Heavy landing",
+   "times": "3 4 5 6 6 6",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Giants, a stomp, a machine dropping its foot",
+   "frames": [
+    "04_heavy_landing_1.png",
+    "04_heavy_landing_2.png",
+    "04_heavy_landing_3.png",
+    "04_heavy_landing_4.png",
+    "04_heavy_landing_5.png",
+    "04_heavy_landing_6.png"
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Skid",
+   "times": "3 4 5 5 5",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Stopping hard, or being pushed back on guard",
+   "frames": [
+    "05_skid_1.png",
+    "05_skid_2.png",
+    "05_skid_3.png",
+    "05_skid_4.png",
+    "05_skid_5.png"
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Knocked flat",
+   "times": "3 5 5 6 6",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Under the whole length of a falling body",
+   "frames": [
+    "06_knocked_flat_1.png",
+    "06_knocked_flat_2.png",
+    "06_knocked_flat_3.png",
+    "06_knocked_flat_4.png",
+    "06_knocked_flat_5.png"
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Stone chips, a tap",
+   "times": "3 4 5 5 5",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "The hammer set down hard. Replaces the plain lumps on Evariste’s sheet",
+   "frames": [
+    "07_stone_chips_a_tap_1.png",
+    "07_stone_chips_a_tap_2.png",
+    "07_stone_chips_a_tap_3.png",
+    "07_stone_chips_a_tap_4.png",
+    "07_stone_chips_a_tap_5.png"
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Stone chips, a blow",
+   "times": "3 4 5 5 6 6 6",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "The big hammer blows. Each stone is turned and drawn again",
+   "frames": [
+    "08_stone_chips_a_blow_1.png",
+    "08_stone_chips_a_blow_2.png",
+    "08_stone_chips_a_blow_3.png",
+    "08_stone_chips_a_blow_4.png",
+    "08_stone_chips_a_blow_5.png",
+    "08_stone_chips_a_blow_6.png",
+    "08_stone_chips_a_blow_7.png"
+   ]
+  },
+  {
+   "row": 8,
+   "name": "Cracked floor",
+   "times": "2 4 60 20 20",
+   "loop": false,
+   "layer": "ground",
+   "blend": "normal",
+   "use": "Hold the third drawing as long as you like",
+   "frames": [
+    "09_cracked_floor_1.png",
+    "09_cracked_floor_2.png",
+    "09_cracked_floor_3.png",
+    "09_cracked_floor_4.png",
+    "09_cracked_floor_5.png"
+   ]
+  },
+  {
+   "row": 9,
+   "name": "Floor heaves up",
+   "times": "3 4 16 5 5 5 5",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Stone moves of heroes and giants",
+   "frames": [
+    "10_floor_heaves_up_1.png",
+    "10_floor_heaves_up_2.png",
+    "10_floor_heaves_up_3.png",
+    "10_floor_heaves_up_4.png",
+    "10_floor_heaves_up_5.png",
+    "10_floor_heaves_up_6.png",
+    "10_floor_heaves_up_7.png"
+   ]
+  },
+  {
+   "row": 10,
+   "name": "Running ridge",
+   "times": "4 4 4 4 4 4",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Moves along the Battle Line while it plays",
+   "frames": [
+    "11_running_ridge_1.png",
+    "11_running_ridge_2.png",
+    "11_running_ridge_3.png",
+    "11_running_ridge_4.png",
+    "11_running_ridge_5.png",
+    "11_running_ridge_6.png"
+   ]
+  },
+  {
+   "row": 11,
+   "name": "Step in shallow water",
+   "times": "3 4 4 4",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Wet sand, streams, flooded halls",
+   "frames": [
+    "12_step_in_shallow_water_1.png",
+    "12_step_in_shallow_water_2.png",
+    "12_step_in_shallow_water_3.png",
+    "12_step_in_shallow_water_4.png"
+   ]
+  },
+  {
+   "row": 12,
+   "name": "Splash",
+   "times": "3 4 5 5 5 5",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Landing or falling in water",
+   "frames": [
+    "13_splash_1.png",
+    "13_splash_2.png",
+    "13_splash_3.png",
+    "13_splash_4.png",
+    "13_splash_5.png",
+    "13_splash_6.png"
+   ]
+  },
+  {
+   "row": 13,
+   "name": "Snow kicked up",
+   "times": "4 5 5 6",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "",
+   "frames": [
+    "14_snow_kicked_up_1.png",
+    "14_snow_kicked_up_2.png",
+    "14_snow_kicked_up_3.png",
+    "14_snow_kicked_up_4.png"
+   ]
+  },
+  {
+   "row": 14,
+   "name": "Grass and leaves",
+   "times": "3 5 6 7 8",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Meadows and forest floor",
+   "frames": [
+    "15_grass_and_leaves_1.png",
+    "15_grass_and_leaves_2.png",
+    "15_grass_and_leaves_3.png",
+    "15_grass_and_leaves_4.png",
+    "15_grass_and_leaves_5.png"
+   ]
+  }
+ ]
+}

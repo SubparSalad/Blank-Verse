@@ -1,0 +1,97 @@
+{
+ "name": "Reef diver",
+ "cell": [
+  160,
+  152
+ ],
+ "foot": [
+  70,
+  136
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Stand down",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 1,
+   "name": "Stand side",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 2,
+   "name": "Stand up",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 3,
+   "name": "Walk down",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 4,
+   "name": "Walk side",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 5,
+   "name": "Walk up",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 6,
+   "name": "Talk",
+   "frames": 3,
+   "times": "10 8 10"
+  },
+  {
+   "row": 7,
+   "name": "Shows you a shell",
+   "frames": 3,
+   "times": "18 24 36"
+  },
+  {
+   "row": 8,
+   "name": "Shakes water from an ear",
+   "frames": 3,
+   "times": "9 9 34"
+  },
+  {
+   "row": 9,
+   "name": "Holds her breath",
+   "frames": 4,
+   "times": "16 34 34 30"
+  },
+  {
+   "row": 10,
+   "name": "Looks under the water",
+   "frames": 3,
+   "times": "30 36 34"
+  },
+  {
+   "row": 11,
+   "name": "Laugh",
+   "frames": 2,
+   "times": "8 8"
+  },
+  {
+   "row": 12,
+   "name": "Surprise",
+   "frames": 1,
+   "times": "40"
+  },
+  {
+   "row": 13,
+   "name": "Sad",
+   "frames": 1,
+   "times": "60"
+  }
+ ]
+}

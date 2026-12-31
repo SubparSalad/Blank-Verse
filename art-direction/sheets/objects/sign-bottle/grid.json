@@ -1,0 +1,40 @@
+{
+ "name": "Apothecary's sign",
+ "what": "bottles and cures",
+ "cell": [
+  55,
+  124
+ ],
+ "ground_point": [
+  30,
+  118
+ ],
+ "solid": [
+  12,
+  10
+ ],
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Still",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Swinging",
+   "frames": 4,
+   "times": "16 12 16 12",
+   "lights": [
+    [],
+    [],
+    [],
+    []
+   ]
+  }
+ ]
+}

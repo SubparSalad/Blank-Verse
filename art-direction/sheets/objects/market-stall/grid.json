@@ -1,0 +1,117 @@
+{
+ "name": "Market stall",
+ "what": "the awning rolls down when the market opens",
+ "cell": [
+  114,
+  141
+ ],
+ "ground_point": [
+  57,
+  123
+ ],
+ "solid": [
+  96,
+  30
+ ],
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Open",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Open, in the wind",
+   "frames": 4,
+   "times": "10 10 10 10",
+   "lights": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Opening up",
+   "frames": 6,
+   "times": "8 7 6 6 6 held",
+   "lights": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Shut for the night",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Green awning",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Plum awning",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Open, turned left",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Shut for the night, turned left",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 8,
+   "name": "Open, turned right",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 9,
+   "name": "Shut for the night, turned right",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  }
+ ]
+}

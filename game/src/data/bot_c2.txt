@@ -1,0 +1,110 @@
+rate 300
+skip 1
+opt control 2
+new
+set ch 2
+set st 20
+set canhold
+set ch1hold
+set pottle
+party caz,sev 7
+room kessel 18 14.6
+until 90 st=21
+until 60 free
+print wall
+go 18,10
+go 26,8
+until 90 zenwith
+until 60 free
+print zenobia
+use cellar_door
+until 300 st=23
+until 120 r_small
+until 60 free
+print cellar done
+door kessel
+until 20 free
+door map
+until 20 onmap
+mapgo mill
+until 20 free
+go 8,6.4
+until 90 rmill
+until 30 free
+door map
+until 20 onmap
+mapgo school
+until 20 free
+go 10,8.4
+until 90 rschool
+until 30 free
+door map
+until 20 onmap
+mapgo bridge
+until 20 free
+go 8,6.4
+until 200 st=24
+until 60 free
+print eleven rests
+door map
+until 20 onmap
+party caz,sev,zen,bri 10
+mapgo vesp
+until 120 st=25
+until 60 free
+print isle
+door ball
+until 30 free
+use cook
+until 20 free
+use drum
+until 20 free
+use bride
+until 20 free
+use count
+until 60 ballsolved
+until 20 free
+use renzo2
+until 400 st=26
+until 400 st=27
+until 120 r_low
+until 60 free
+print wedding done
+door vesperine
+until 20 free
+use reevet
+until 20 free
+door map
+until 20 onmap
+party caz,sev,zen,bri 15
+mapgo low
+until 90 lowin
+until 30 free
+use pipe_low
+until 20 free
+use pipe_high
+until 60 lowdoor
+until 30 free
+door low2
+until 30 free
+go 11,8
+until 200 latelow
+until 60 free
+door bronze
+until 30 free
+go 10,8
+until 400 torq1
+until 60 onmap
+print low road done
+mapgo kessel
+until 30 free
+go 18,6.8
+until 200 daysleave
+until 60 free
+print council
+use sevj
+until 200 ch>=3
+until 60 free
+print chapter 2 done
+flags
+quit

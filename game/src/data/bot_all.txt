@@ -1,0 +1,396 @@
+rate 300
+skip 1
+opt control 2
+begin
+until 40 free
+use plate
+until 200 free
+print plate done
+go 31,6
+until 400 st=12
+print crane done
+until 200 st=13
+until 60 free
+print packed
+go 6.4,8.4
+wait 1
+until 20 free
+go 31,6
+until 60 left1
+until 30 free
+use well
+until 20 free
+go .5,4
+wait 1
+until 30 onmap
+print on the map
+mapgo under
+until 30 free
+print town
+go 13,9
+until 60 free
+door underfoot
+use pieman
+until 30 free
+print pie
+door toe
+use sevin
+until 90 free
+print lunch
+door underfoot
+go 13,9
+until 60 free
+print dropped
+go 13,8
+until 20 there ankle
+until 40 free
+print ankle
+go 12,9
+until 200 ch1hold
+until 200 free
+print held
+use c2
+until 9 free
+ride p1 2 8,2.5
+use c1
+until 9 free
+door shin
+until 60 free
+go 9.5,14.5
+until 60 free
+print shin
+use c1
+until 60 free
+ride p1 2 5.5,8
+use c2
+until 60 free
+print mid shin
+ride p2 4 13.5,2.5
+door mess
+go 2.5,6
+until 60 free
+print mess
+door loft
+until 60 free
+go 2.5,9
+until 60 free
+print loft
+ride p1 2 4.5,2.5
+use c1
+until 9 free
+use l1
+until 9 free
+ride p1 0 4.5,7.4
+go 15.5,9
+until 90 free
+use well
+until 20 free
+go 16,5
+until 90 free
+use c2
+until 9 free
+print to knee
+door knee
+go 10,6
+until 400 ch1brask
+until 300 free
+print brask done
+door map
+until 20 onmap
+mapgo milk
+until 20 free
+go 7,6
+until 200 ch>=2
+until 60 free
+print chapter 1 done
+door map
+until 20 onmap
+party caz,sev 7
+room kessel 18 14.6
+until 90 st=21
+until 60 free
+print wall
+go 18,10
+go 26,8
+until 90 zenwith
+until 60 free
+print zenobia
+use cellar_door
+until 300 st=23
+until 120 r_small
+until 60 free
+print cellar done
+door kessel
+until 20 free
+door map
+until 20 onmap
+mapgo mill
+until 20 free
+go 8,6.4
+until 90 rmill
+until 30 free
+door map
+until 20 onmap
+mapgo school
+until 20 free
+go 10,8.4
+until 90 rschool
+until 30 free
+door map
+until 20 onmap
+mapgo bridge
+until 20 free
+go 8,6.4
+until 200 st=24
+until 60 free
+print eleven rests
+door map
+until 20 onmap
+party caz,sev,zen,bri 10
+mapgo vesp
+until 120 st=25
+until 60 free
+print isle
+door ball
+until 30 free
+use cook
+until 20 free
+use drum
+until 20 free
+use bride
+until 20 free
+use count
+until 60 ballsolved
+until 20 free
+use renzo2
+until 400 st=26
+until 400 st=27
+until 120 r_low
+until 60 free
+print wedding done
+door vesperine
+until 20 free
+use reevet
+until 20 free
+door map
+until 20 onmap
+party caz,sev,zen,bri 15
+mapgo low
+until 90 lowin
+until 30 free
+use pipe_low
+until 20 free
+use pipe_high
+until 60 lowdoor
+until 30 free
+door low2
+until 30 free
+go 11,8
+until 200 latelow
+until 60 free
+door bronze
+until 30 free
+go 10,8
+until 400 torq1
+until 60 onmap
+print low road done
+mapgo kessel
+until 30 free
+go 18,6.8
+until 200 daysleave
+until 60 free
+print council
+use sevj
+until 200 ch>=3
+until 60 free
+print chapter 2 done
+flags
+flags
+party caz,sev,zen,bri 20
+room solanterre 6 15.6
+until 60 st=31
+until 40 free
+print arrived
+go 11,5.2
+until 200 joineva
+until 90 free
+print prince
+use ferryman
+until 90 st=33
+until 60 free
+print wave foot
+door wave2
+until 20 free
+use wave_turn
+until 20 free
+use wave_bubble
+until 20 free
+door wavepool
+until 20 free
+go 7,8
+until 400 brinedone
+until 60 free
+print brine
+door logcabin
+until 20 free
+go 8,5.6
+until 300 fest
+until 60 free
+print festival
+wait 1
+wait 1
+use torqf
+until 20 free
+go 11,5
+until 300 st=36
+until 60 free
+print the wick
+use wick_plaque
+until 20 free
+go 15,.5
+until 400 ch>=4
+until 60 free
+print chapter 3 done
+party caz,sev,zen,bri,eva 23
+until 60 free
+door gran
+until 90 gomum
+until 60 free
+door strand
+until 20 free
+go 32,7
+until 200 st=41
+until 200 wellknown
+until 60 free
+print well
+room kessel
+until 200 jail_ok
+until 60 free
+print jail
+room solanterre
+until 100 sol4
+until 60 free
+door sinn
+until 200 st=42
+until 60 free
+print zen
+room quiet
+until 100 quietin
+until 60 free
+print quiet
+set quietkey
+go 26,4
+use quiet_door
+until 60 quietopen
+until 20 free
+go 25.6,.6
+until 60 cellsin
+until 350 hushdone
+until 60 free
+print hush
+go 23.6,.5
+until 400 st=45
+until 60 free
+print fifth
+room solanterre
+until 500 st=46
+until 60 free
+print speech
+room emberspan
+until 100 emberin
+until 60 free
+print ember
+go 25.6,7
+until 400 dreydone
+until 400 st=48
+until 60 free
+print drey
+room tarriance
+until 100 lastleave
+until 60 free
+print tarr
+go 35.4,7
+until 60 st=49
+until 60 free
+print amber
+use amber_arrow
+until 20 free
+go 30,11
+until 500 ch>=5
+print chapter 4 done
+party caz,sev,zen,tor,bri,eva 39
+until 100 st=51
+until 60 free
+print second
+go 2,8
+until 30 free
+use road_dog
+until 20 free
+use road_cart
+until 30 free
+use road_girl
+until 30 free
+go 29,7
+until 90 roadlull
+until 60 free
+print lull
+go 44,7
+until 60 st=52
+until 60 free
+print sol
+go 28,13
+until 90 basdone
+until 60 free
+print bastien
+go 35.4,13
+until 60 st=53
+until 60 free
+print floor1
+go 14,4.8
+until 100 door1
+until 60 free
+go 15,.5
+until 60 free
+go 14,4.8
+until 100 door2
+until 60 free
+print floor2
+go 15,.5
+until 60 free
+go 14,4.8
+until 100 door3
+until 60 free
+print floor3
+go 15,.5
+until 60 free
+go 14,4.8
+until 100 door4
+until 60 free
+print floor4
+go 15,.5
+until 60 free
+go 14,4.8
+until 100 door5
+until 60 free
+print floor5
+go 15,.5
+until 60 st=54
+until 60 free
+print top
+use aboard
+tap ok
+until 900 called
+wait 75
+tap r1
+until 200 st=56
+print swung
+until 300 st=56 ch=6
+until 200 free
+print supper
+use sup_mum
+tap ok
+until 300 lastmorn
+until 60 !lastmorn
+print the end
+flags
+quit

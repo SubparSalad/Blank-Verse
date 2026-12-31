@@ -1,0 +1,63 @@
+{
+ "name": "Salvage door",
+ "what": "made of what the sea brought. A bucket of stones lifts it",
+ "cell": [
+  91,
+  109
+ ],
+ "ground_point": [
+  42,
+  100
+ ],
+ "solid": [
+  60,
+  10
+ ],
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Shut",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Tugged",
+   "frames": 3,
+   "times": "4 4 16",
+   "lights": [
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Going up",
+   "frames": 7,
+   "times": "8 6 6 6 6 6 held",
+   "lights": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Open",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  }
+ ]
+}

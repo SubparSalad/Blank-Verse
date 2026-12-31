@@ -1,0 +1,78 @@
+{
+ "cell": [
+  192,
+  168
+ ],
+ "foot": [
+  84,
+  148
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Entrance, salutes",
+   "frames": 4,
+   "times": "10 16 20 8"
+  },
+  {
+   "row": 1,
+   "name": "Ready, arrow out, bow behind",
+   "frames": 4,
+   "times": "14 14 14 14"
+  },
+  {
+   "row": 2,
+   "name": "Waiting, hangs his arms on the bow",
+   "frames": 4,
+   "times": "30 26 26 24"
+  },
+  {
+   "row": 3,
+   "name": "Run",
+   "frames": 6,
+   "times": "5 5 5 5 5 5"
+  },
+  {
+   "row": 4,
+   "name": "Attack 1, the arrow thrust",
+   "frames": 5,
+   "times": "8 4 18 5* 6"
+  },
+  {
+   "row": 5,
+   "name": "Attack 2, turns and strikes with the bow",
+   "frames": 5,
+   "times": "8 5 4 20* 6"
+  },
+  {
+   "row": 6,
+   "name": "Attack 3, boot, then one arrow",
+   "frames": 6,
+   "times": "5 14 5 8 20 6*"
+  },
+  {
+   "row": 7,
+   "name": "Air attack, straight down",
+   "frames": 3,
+   "times": "8 4 18*"
+  },
+  {
+   "row": 8,
+   "name": "Post Haste",
+   "frames": 7,
+   "times": "14 6 8 10 4 24* 16"
+  },
+  {
+   "row": 9,
+   "name": "Guard, and struck",
+   "frames": 2,
+   "times": "held 10"
+  },
+  {
+   "row": 10,
+   "name": "Victory, brushes himself off",
+   "frames": 4,
+   "times": "14 14 26 40"
+  }
+ ]
+}

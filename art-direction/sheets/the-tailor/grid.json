@@ -1,0 +1,330 @@
+{
+ "cell": [
+  192,
+  168
+ ],
+ "foot": [
+  84,
+  148
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Entrance",
+   "frames": 5,
+   "times": "30 14 14 12 8"
+  },
+  {
+   "row": 1,
+   "name": "Ready",
+   "frames": 4,
+   "times": "14 14 14 14"
+  },
+  {
+   "row": 2,
+   "name": "Waiting, spins a blade on one finger",
+   "frames": 6,
+   "times": "5 5 5 5 8 34"
+  },
+  {
+   "row": 3,
+   "name": "Run",
+   "frames": 6,
+   "times": "5 5 5 5 5 5"
+  },
+  {
+   "row": 4,
+   "name": "Dash",
+   "frames": 2,
+   "times": "5 5"
+  },
+  {
+   "row": 5,
+   "name": "Jump and land",
+   "frames": 5,
+   "times": "4 6 6 6 8*"
+  },
+  {
+   "row": 6,
+   "name": "Attack 1, running stitch",
+   "frames": 4,
+   "times": "8 3 18 6*"
+  },
+  {
+   "row": 7,
+   "name": "Attack 2, cut on the bias",
+   "frames": 5,
+   "times": "6 6 3 18 6*"
+  },
+  {
+   "row": 8,
+   "name": "Attack 3, snip",
+   "frames": 5,
+   "times": "8 4 3 20 6*"
+  },
+  {
+   "row": 9,
+   "name": "Air attack, two darts",
+   "frames": 3,
+   "times": "8 3 16*"
+  },
+  {
+   "row": 10,
+   "name": "Flourish, take the measure",
+   "frames": 6,
+   "times": "16 4 14 8 3 22*"
+  },
+  {
+   "row": 11,
+   "name": "Flourish, the last cut",
+   "frames": 9,
+   "times": "22 14 12 8 8 5 4 26 36*"
+  },
+  {
+   "row": 12,
+   "name": "Tape, hold a foe",
+   "frames": 3,
+   "times": "12 5 24*"
+  },
+  {
+   "row": 13,
+   "name": "A row of pins",
+   "frames": 3,
+   "times": "14 3 18"
+  },
+  {
+   "row": 14,
+   "name": "Line Break, one step aside",
+   "frames": 3,
+   "times": "5 8 5*"
+  },
+  {
+   "row": 15,
+   "name": "Guard, and struck",
+   "frames": 2,
+   "times": "held 10"
+  },
+  {
+   "row": 16,
+   "name": "Use an item, from a thimble",
+   "frames": 3,
+   "times": "12 22 20"
+  },
+  {
+   "row": 17,
+   "name": "Hit, high and low",
+   "frames": 2,
+   "times": "28 28"
+  },
+  {
+   "row": 18,
+   "name": "Knocked down",
+   "frames": 3,
+   "times": "10 6 held"
+  },
+  {
+   "row": 19,
+   "name": "Getting up",
+   "frames": 3,
+   "times": "16 12 16"
+  },
+  {
+   "row": 20,
+   "name": "Low health",
+   "frames": 2,
+   "times": "28 28"
+  },
+  {
+   "row": 21,
+   "name": "Dizzy",
+   "frames": 2,
+   "times": "18 18"
+  },
+  {
+   "row": 22,
+   "name": "Fallen",
+   "frames": 2,
+   "times": "30 30"
+  },
+  {
+   "row": 23,
+   "name": "Victory",
+   "frames": 5,
+   "times": "24 12 10 26 60"
+  },
+  {
+   "row": 24,
+   "name": "Stand down",
+   "frames": 3,
+   "times": "40 40 6"
+  },
+  {
+   "row": 25,
+   "name": "Stand, half turned",
+   "frames": 3,
+   "times": "40 40 6"
+  },
+  {
+   "row": 26,
+   "name": "Stand side",
+   "frames": 3,
+   "times": "40 40 6"
+  },
+  {
+   "row": 27,
+   "name": "Stand, half away",
+   "frames": 2,
+   "times": "40 40"
+  },
+  {
+   "row": 28,
+   "name": "Stand up",
+   "frames": 2,
+   "times": "40 40"
+  },
+  {
+   "row": 29,
+   "name": "Walk down",
+   "frames": 6,
+   "times": "8 8 8 8 8 8"
+  },
+  {
+   "row": 30,
+   "name": "Walk, half turned",
+   "frames": 6,
+   "times": "8 8 8 8 8 8"
+  },
+  {
+   "row": 31,
+   "name": "Walk side",
+   "frames": 6,
+   "times": "8 8 8 8 8 8"
+  },
+  {
+   "row": 32,
+   "name": "Walk, half away",
+   "frames": 6,
+   "times": "8 8 8 8 8 8"
+  },
+  {
+   "row": 33,
+   "name": "Walk up",
+   "frames": 6,
+   "times": "8 8 8 8 8 8"
+  },
+  {
+   "row": 34,
+   "name": "Talk",
+   "frames": 4,
+   "times": "12 12 14 20"
+  },
+  {
+   "row": 35,
+   "name": "Surprise",
+   "frames": 2,
+   "times": "10 44"
+  },
+  {
+   "row": 36,
+   "name": "Laugh",
+   "frames": 3,
+   "times": "9 9 24"
+  },
+  {
+   "row": 37,
+   "name": "Sad",
+   "frames": 2,
+   "times": "50 44"
+  },
+  {
+   "row": 38,
+   "name": "Angry",
+   "frames": 3,
+   "times": "30 8 20"
+  },
+  {
+   "row": 39,
+   "name": "Think, twists his moustache",
+   "frames": 2,
+   "times": "60 40"
+  },
+  {
+   "row": 40,
+   "name": "Nod",
+   "frames": 3,
+   "times": "8 14 16"
+  },
+  {
+   "row": 41,
+   "name": "Sit, legs crossed",
+   "frames": 2,
+   "times": "70 8"
+  },
+  {
+   "row": 42,
+   "name": "Sleep, upright and tidy",
+   "frames": 2,
+   "times": "60 60"
+  },
+  {
+   "row": 43,
+   "name": "Takes your measure",
+   "frames": 4,
+   "times": "16 30 30 30"
+  },
+  {
+   "row": 44,
+   "name": "Sews",
+   "frames": 3,
+   "times": "16 20 16"
+  },
+  {
+   "row": 45,
+   "name": "Carries cloth",
+   "frames": 2,
+   "times": "40 26"
+  },
+  {
+   "row": 46,
+   "name": "Bow",
+   "frames": 3,
+   "times": "8 34 12"
+  },
+  {
+   "row": 47,
+   "name": "No shears, stand down",
+   "frames": 3,
+   "times": "40 40 6"
+  },
+  {
+   "row": 48,
+   "name": "No shears, stand side",
+   "frames": 2,
+   "times": "40 40"
+  },
+  {
+   "row": 49,
+   "name": "No shears, stand up",
+   "frames": 2,
+   "times": "40 40"
+  },
+  {
+   "row": 50,
+   "name": "No shears, walk down",
+   "frames": 6,
+   "times": "8 8 8 8 8 8"
+  },
+  {
+   "row": 51,
+   "name": "No shears, walk side",
+   "frames": 6,
+   "times": "8 8 8 8 8 8"
+  },
+  {
+   "row": 52,
+   "name": "No shears, walk up",
+   "frames": 6,
+   "times": "8 8 8 8 8 8"
+  }
+ ]
+}

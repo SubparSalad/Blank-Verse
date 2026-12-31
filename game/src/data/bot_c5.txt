@@ -1,0 +1,82 @@
+rate 300
+skip 1
+opt control 2
+new
+set canhold
+set ch1hold
+set joinzen
+set joinbri
+set joineva
+set jointor
+set celwake
+set galface
+set dreydone
+set err_names
+set pair_names_tor
+set left1
+set ch1axe
+set ch 5
+party caz,sev,zen,tor,bri,eva 38
+set st 50
+room solheld
+until 20 free
+play second
+until 100 st=51
+until 60 free
+print second
+go 2,8
+until 30 free
+use road_dog
+until 20 free
+use road_cart
+until 30 free
+use road_girl
+until 30 free
+go 29,7
+until 90 roadlull
+until 60 free
+print lull
+go 44,7
+until 60 st=52
+until 60 free
+print sol
+go 28,13
+until 90 basdone
+until 60 free
+print bastien
+go 35.4,13
+until 60 st=53
+until 60 free
+print floor1
+go 14,4.8
+until 100 door1
+until 60 free
+go 15,.5
+until 60 free
+go 14,4.8
+until 100 door2
+until 60 free
+print floor2
+go 15,.5
+until 60 free
+go 14,4.8
+until 100 door3
+until 60 free
+print floor3
+go 15,.5
+until 60 free
+go 14,4.8
+until 100 door4
+until 60 free
+print floor4
+go 15,.5
+until 60 free
+go 14,4.8
+until 100 door5
+until 60 free
+print floor5
+go 15,.5
+until 60 st=54
+until 60 free
+print top
+quit

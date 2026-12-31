@@ -1,0 +1,107 @@
+{
+ "name": "Harbour Guard",
+ "cell": [
+  256,
+  168
+ ],
+ "ground_point": [
+  158,
+  20
+ ],
+ "faces": "left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Idle",
+   "detail": "",
+   "frames": [
+    "01_idle_1.png",
+    "01_idle_2.png",
+    "01_idle_3.png",
+    "01_idle_4.png"
+   ],
+   "times": "13 13 13 13"
+  },
+  {
+   "row": 1,
+   "name": "Run",
+   "detail": "",
+   "frames": [
+    "02_run_1.png",
+    "02_run_2.png",
+    "02_run_3.png",
+    "02_run_4.png",
+    "02_run_5.png",
+    "02_run_6.png"
+   ],
+   "times": "6 6 6 6 6 6"
+  },
+  {
+   "row": 2,
+   "name": "Warning 1",
+   "detail": "draws the pole back",
+   "frames": [
+    "03_warning_1_1.png",
+    "03_warning_1_2.png",
+    "03_warning_1_3.png"
+   ],
+   "times": "6 8 12"
+  },
+  {
+   "row": 3,
+   "name": "Attack 1",
+   "detail": "lunge",
+   "frames": [
+    "04_attack_1_1.png",
+    "04_attack_1_2.png",
+    "04_attack_1_3.png",
+    "04_attack_1_4.png"
+   ],
+   "times": "3 14 6 7"
+  },
+  {
+   "row": 4,
+   "name": "Hit",
+   "detail": "high and low",
+   "frames": [
+    "05_hit_1.png",
+    "05_hit_2.png"
+   ],
+   "times": "28 28"
+  },
+  {
+   "row": 5,
+   "name": "Held in time",
+   "detail": "",
+   "frames": [
+    "06_held_in_time_1.png"
+   ],
+   "times": "hold"
+  },
+  {
+   "row": 6,
+   "name": "Staggered",
+   "detail": "props himself on the pole",
+   "frames": [
+    "07_staggered_1.png",
+    "07_staggered_2.png"
+   ],
+   "times": "16 16"
+  },
+  {
+   "row": 7,
+   "name": "Defeated",
+   "detail": "gives up, hands where you can see them",
+   "frames": [
+    "08_defeated_1.png",
+    "08_defeated_2.png",
+    "08_defeated_3.png"
+   ],
+   "times": "10 12 hold"
+  }
+ ],
+ "title": "Harbour Guard",
+ "sub": "Chapter 4 foe. First pass, free method. # drawings.",
+ "spoiler": null
+}

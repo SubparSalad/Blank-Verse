@@ -1,0 +1,60 @@
+set pottle
+set canhold
+title
+wait 2
+shot title
+wait .3
+party caz,sev,zen,bri 9 90
+opt control 2
+fight wolf,crow,bell
+until 20 held
+shot bt1
+wait .2
+until 60 nobattle
+opt control 0
+room underfoot
+wait 2
+shot room
+wait .2
+say GALLIARD angry I have been listening for ten years, lad. Ten. You talk about soup a great deal.
+wait 3
+shot say
+wait .2
+tap ok
+wait .2
+tap ok
+until 5 free
+tap men
+wait .3
+shot menu
+wait .2
+tap down
+wait .1
+tap down
+wait .1
+tap ok
+wait .3
+shot fl
+wait .2
+tap no
+wait .1
+tap down
+wait .1
+tap ok
+wait .3
+shot equip
+wait .2
+tap no
+wait .1
+tap no
+map under
+wait 1
+shot map1
+hold right 2
+shot map2
+wait .2
+tap sel
+wait .3
+shot map3
+wait .2
+quit

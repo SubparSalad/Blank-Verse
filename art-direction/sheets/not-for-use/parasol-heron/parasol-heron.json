@@ -1,0 +1,139 @@
+{
+ "name": "Parasol Heron",
+ "cell": [
+  200,
+  152
+ ],
+ "ground_point": [
+  118,
+  18
+ ],
+ "faces": "left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Idle",
+   "detail": "hunched, almost still",
+   "frames": [
+    "01_idle_1.png",
+    "01_idle_2.png",
+    "01_idle_3.png",
+    "01_idle_4.png"
+   ],
+   "times": "20 12 16 20"
+  },
+  {
+   "row": 1,
+   "name": "Walk",
+   "detail": "high, slow steps",
+   "frames": [
+    "02_walk_1.png",
+    "02_walk_2.png",
+    "02_walk_3.png",
+    "02_walk_4.png",
+    "02_walk_5.png",
+    "02_walk_6.png"
+   ],
+   "times": "9 9 9 9 9 9"
+  },
+  {
+   "row": 2,
+   "name": "Warning 1",
+   "detail": "draws its neck back",
+   "frames": [
+    "03_warning_1_1.png",
+    "03_warning_1_2.png",
+    "03_warning_1_3.png"
+   ],
+   "times": "8 8 14"
+  },
+  {
+   "row": 3,
+   "name": "Attack 1",
+   "detail": "long stab",
+   "frames": [
+    "04_attack_1_1.png",
+    "04_attack_1_2.png",
+    "04_attack_1_3.png",
+    "04_attack_1_4.png"
+   ],
+   "times": "3 14 8 8"
+  },
+  {
+   "row": 4,
+   "name": "Warning 2",
+   "detail": "opens the parasol",
+   "frames": [
+    "05_warning_2_1.png",
+    "05_warning_2_2.png",
+    "05_warning_2_3.png"
+   ],
+   "times": "8 6 12"
+  },
+  {
+   "row": 5,
+   "name": "Shade",
+   "detail": "guards; waits in its own dark",
+   "frames": [
+    "06_shade_1.png",
+    "06_shade_2.png"
+   ],
+   "times": "20 20"
+  },
+  {
+   "row": 6,
+   "name": "Attack 2",
+   "detail": "two jabs from the shade",
+   "frames": [
+    "07_attack_2_1.png",
+    "07_attack_2_2.png",
+    "07_attack_2_3.png",
+    "07_attack_2_4.png"
+   ],
+   "times": "8 6 14 8"
+  },
+  {
+   "row": 7,
+   "name": "Hit",
+   "detail": "",
+   "frames": [
+    "08_hit_1.png"
+   ],
+   "times": "28"
+  },
+  {
+   "row": 8,
+   "name": "Held in time",
+   "detail": "",
+   "frames": [
+    "09_held_in_time_1.png"
+   ],
+   "times": "hold"
+  },
+  {
+   "row": 9,
+   "name": "Staggered",
+   "detail": "",
+   "frames": [
+    "10_staggered_1.png",
+    "10_staggered_2.png"
+   ],
+   "times": "14 14"
+  },
+  {
+   "row": 10,
+   "name": "Defeated",
+   "detail": "sits down under its own parasol",
+   "frames": [
+    "11_defeated_1.png",
+    "11_defeated_2.png",
+    "11_defeated_3.png"
+   ],
+   "times": "8 10 hold"
+  }
+ ],
+ "title": "Parasol Heron",
+ "sub": "Swamp foe. Stands still, strikes far, and fights from its own shade. # drawings.",
+ "spoiler": null
+}

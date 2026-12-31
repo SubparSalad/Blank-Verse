@@ -1,0 +1,187 @@
+// Chapter 4 places. Plans only, as in rooms2.txt.
+@@ jail
+name The City Cells
+theme brass
+music kessel
+box 18 11
+spot a at=4,8
+spot door at=4,8
+spot cell at=13,4
+spot keys at=10,5
+@@ quiet
+name The Quiet House
+theme wood
+music -
+box 30 16 x=s:3-4 n=n:25-26
+key x door map quiet
+key n door cells:s 4
+spot a at=4,13.6
+spot nn at=26,2.8
+obj quiet_key at=27,12
+obj quiet_door at=26,2.4 if !quietopen
+gate qg 2 quietopen at=26,1.5
+put pillar 10 6 0
+put pillar 16 9 0
+put pillar 21 5 0
+guard g1 pad 10,3 10,12 at=10.9,4 if st=42
+guard g2 pad 18,12 18,3 at=18.9,11 if st=42
+enter quiet_in if st=42 !quietin
+@@ cells
+name The Quiet House: The Little Rooms
+theme wood
+music -
+box 28 13 s=s:3-4 n=n:23-24
+key s door quiet:nn 0
+key n trig study_in
+spot a at=4,10.6
+spot s at=4,10.6
+spot c1 at=5.6,10
+spot c2 at=3,9
+spot c3 at=6.6,11
+spot c4 at=8,10.4
+spot oroom at=6,4
+spot proom at=10,4
+spot mroom at=13,4
+spot droom at=16,4
+spot froom at=19,4
+spot groom at=22,5
+spot hushdoor at=12,9
+enter cells_in if !cellsin
+@@ study
+name The Warden’s Study
+theme wood
+music lull
+box 16 11
+spot a at=8,8
+spot desk at=8,6.4
+spot drawer at=10,4
+spot studydoor at=4,8.4
+spot s1 at=6,5
+spot s2 at=5,3.6
+spot s3 at=7.4,3.4
+put shelf 5 1.4 0
+@@ camp
+name A Camp by the Road
+theme field
+music camp
+box 22 13
+spot a at=11,9
+spot fire at=11,8.4
+spot f1 at=8.4,7
+spot f2 at=13.6,7
+spot f3 at=9.4,9.4
+spot f4 at=12.8,9.6
+spot f5 at=11,4.8
+spot fireside at=11,4.8
+spot lie1 at=7,9
+put fire 11 6.4 0
+@@ emberspan
+name Emberspan
+theme brass
+music ember
+bt knee
+box 34 16 x=s:3-6
+key x door map ember
+spot a at=5,13.6
+spot barge2 at=16,3
+spot dreyspot at=28,5
+spot halfspot at=30,3.6
+spot i at=10,8.6
+put barge 16 3.4 0
+put furnace 25 11.6 0
+put well 9 12.6 0
+put sign 12.4 8.4 0
+well at=9,12.6
+door einn:e 4 at=9.4,6,1.2,1
+shop t_ewatch old 0 ember at=20,9
+obj furnace at=25,13
+obj lampglass at=20.4,13
+obj duty_ember at=12.4,8.4
+npc ehand man 0 label=t_ehand at=23,9.4
+npc dreyn dre 0 label=t_drey stay at=29,8 if dreydone
+trig drey_in at=24,3,4,6 if emberin !dreydone
+enter ember_in if st=46 !emberin
+@@ einn
+name The Furnace Loft
+theme wood
+music camp
+camp 1
+box 16 10 e=s:7-8
+key e door emberspan:i 0
+spot a at=8,7.8
+spot e at=8,7.6
+npc einnk wom 0 label=t_einn at=5,3
+@@ tarriance
+name Tarriance
+theme town
+music tarr
+bt field
+box 36 14 x=w:6-8 e=e:6-8
+key x door map tarr
+spot a at=2.6,7.6
+spot i at=8,5.6
+spot longtable at=18,8
+spot c1 at=4,7
+spot c2 at=3.4,9
+spot c3 at=5.2,8.6
+spot c4 at=5.4,6.2
+spot c5 at=6.4,7.6
+put longtable 18 9 0 w=16
+put well 6 11.4 0
+put sign 10.4 5.4 0
+well at=6,11.4
+door tinn:e 4 at=7.4,3,1.2,1.2
+shop t_tsold sol 0 tarr at=30,10.4
+obj duty_tarr at=10.4,5.4
+npc tpeter wom 0 label=t_tpeter at=14,6.4
+npc told old 0 stay label=t_told at=19,6.4
+npc tchild boy 0 label=t_tchild at=24,6.4
+npc tsol wom 4 label=t_tsol at=22,11.4
+key e trig amber_gate again=1
+enter tarr_in if st=48 !tarrin
+@@ tinn
+name The Turned-Up Cup
+theme wood
+music inn
+camp 1
+box 16 10 e=s:7-8
+key e door tarriance:i 0
+spot a at=8,7.8
+spot e at=8,7.6
+npc tinnk wom 0 label=t_tinn at=5,3
+@@ amberwold
+name The Amberwold
+theme field
+music amber
+bt amber
+box 40 18 x=w:7-9
+key x door tarriance:i 0
+spot a at=3,8.6
+spot c1 at=4.6,8
+spot c2 at=3.6,10
+spot c3 at=5.6,9.6
+spot c4 at=6,7.2
+spot c5 at=7,8.8
+spot battlefield at=18,8
+spot ringside at=33,11
+spot ring at=33,6
+spot lullring at=35.6,8.4
+spot grey at=34,7
+spot r1 at=31.6,11.6
+spot r2 at=30,12.4
+spot r3 at=34.6,12
+spot r4 at=36,12.6
+spot r5 at=29.6,10.8
+obj amber_arrow at=12,6
+obj amber_ball at=17,12
+obj amber_drummer at=22,6.4
+npc gri mer 4 held stay label=nothing at=34,5.8
+npc ring1 ott 6 held stay label=nothing at=35,4.8
+npc ring2 dag 6 held stay label=nothing at=34.6,3.6
+npc ring3 pel 0 held stay label=nothing at=33.4,3.2
+npc ring4 mel 0 held stay label=nothing at=32.2,3.4
+npc ring5 cel 2 held stay label=nothing at=31.4,4.4
+npc ring6 fen 2 held stay label=nothing at=32,5.6
+foe af1 elk enc=elk,strawb once at=20,9
+foe af2 strawb enc=strawb,strawb once at=26,8
+trig ring_in at=29,3,3,12 if st=49 !ringdone

@@ -1,0 +1,48 @@
+rate 300
+skip 1
+opt control 2
+new
+set ch 4
+set st 45
+set canhold
+set ch1hold
+set joinzen
+set joinbri
+set joineva
+set jointor
+set canhold
+set jail_ok
+set sol4
+set zen4done
+set r_karst
+set r_east
+set left1
+set ch1axe
+party caz,sev,zen,bri,eva,tor 34
+room solanterre
+until 500 st=46
+until 60 free
+print speech
+room emberspan
+until 100 emberin
+until 60 free
+print ember
+go 25.6,7
+until 400 dreydone
+until 400 st=48
+until 60 free
+print drey
+room tarriance
+until 100 lastleave
+until 60 free
+print tarr
+go 35.4,7
+until 60 st=49
+until 60 free
+print amber
+use amber_arrow
+until 20 free
+go 30,11
+until 500 ch>=5
+print chapter 4 done
+quit

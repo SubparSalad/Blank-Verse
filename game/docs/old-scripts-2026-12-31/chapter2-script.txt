@@ -1,0 +1,1884 @@
+// Chapter 2: Good Company (scenes 2.1 to 2.8). Places are named spots (:gate), set by rooms2.txt.
+
+// ================= 2.1 the wall of names
+== kessel_in if st=20
+@put sev :g1 4
+@st 21
+@music kessel
+@cam :wall 2 3
+@wait 1
+CAZ/open: Two hundred feet. Dressed granite, no mortar. How much of it’s one piece?
+SEVERINE: It is a capital city. It is in several pieces.
+CAZ: What’s all the writing?
+@wait .6
+SEVERINE: Names.
+@cam -
+@wait .3
+> The whole north wall of the square is cut with names. The oldest are worn as smooth as spoons. The newest still have dust in them.
+@walk me :wallfoot
+@dir me 4
+CAZ: All of it?
+SEVERINE: Forty-one thousand, three hundred and six. Everybody who is held in a Rest. The first two hundred are guesses.
+SEVERINE: Relatives come on Sundays. There is a man with a ladder.
+@wait .8
+CAZ: How do you find one?
+SEVERINE: There is an index. It is in eleven volumes. You fill in a form, and a clerk brings you the—
+@put lull :lullwall 2
+@music lull
+LULL: Fourth course up. Just left of the crack that looks like Lake Vesperine. There.
+@wait .5
+@cam :mumname 1.4
+@wait 1
+> ROSALVA HALLOWMAST. Somebody has cut a very small crane beside it.
+@wait 1.4
+@cam -
+CAZ: You didn’t look it up.
+LULL: No. Well. I cut that one. My mason had a cold that month.
+CAZ: You did the crane.
+LULL: It isn’t regulation. I hope she wouldn’t mind.
+@wait 1
+CAZ: She’d say the jib’s too short.
+LULL/smile: Then I’ll come back with a chisel.
+@wait .8
+@dir sev 4
+> Severine is standing further along. She is looking at two names, one above the other. VALCROFT. VALCROFT. She has not said anything.
+@wait 1
+LULL: Straighten your collar, Sev. They’d want to see it straight.
+SEVERINE: It is straight, sir.
+LULL: So it is.
+@wait .8
+@dir lull 6
+LULL: Now. Tansy Orr had soup last night, and an argument with her sister. That’s one name I can have filled in. I’ve never had one filled in before. I stood here this morning feeling quite ridiculous.
+CAZ: I’ll do the rest. Me and Galliard. All of them.
+GALLIARD: Forty-one thousand, three hundred and five! We shall want sandwiches.
+LULL: You’ll want company, too. A little one is as much as you two can lift. But if the holding ones pulled together, and yours let go...
+OTTOLINE: The old gang. Oh, darling. Are any of them still talking?
+@wait .6
+LULL: The Treaty put them in vaults, so that nobody could use them. Two kingdoms, seven locks. I helped to write it. I thought it would keep them safe.
+@wait .5
+LULL: The king has said I may ask for them back. I’ve sent in the form. It may take a month. The king’s librarian has to countersign, and the king’s librarian does not like to be hurried.
+CAZ: Where’s the nearest?
+LULL: I couldn’t possibly tell you it’s under the royal library. There’s an inn on the corner, if you’d like to wait. The Second Helping. Ask for me and they’ll overfeed you.
+@walk lull :lullout
+@rm lull
+@bond caz 8
+@goal Take a room at The Second Helping, in Tor Kessel’s square, or look around the city first.
+@set ch2wall
+@autosave
+
+== wall_look
+> Forty-one thousand names. A woman is reading some of them out quietly, one hand on the stone, as if she were calling in children.
+== wall_look:23
+> Forty-one thousand names. Tansy Orr’s has a line through it, very neat, and the date.
+== wall_look:24
+> A whole patch of the wall has neat lines through it now. Sixty-one. People have left flowers under those, which seems the wrong way round, and also right.
+== wall_look:26
+> Two hundred and four names, all cut on the same day in the same hand. THE WEDDING PARTY OF COUNT ALDOUS VESPER. Nobody has put a line through them.
+== wall_mum
+> ROSALVA HALLOWMAST, and a very small crane.
+CAZ: Good morning, Mum. You’re on a wall.
+== wall_mum:23
+CAZ: Good morning, Mum. I’ve got a job. You can’t take my licence for this one, there isn’t one.
+== wall_mum:24
+CAZ: Good morning, Mum. Sixty-one! You’re next. Well. You’re soon.
+== wall_mum:26
+CAZ: Good morning, Mum.
+> He doesn’t say anything else for a bit.
+== wall_sev
+> VALCROFT, EDMUND. VALCROFT, LIESL. The stone in front of them is very clean.
+
+// ================= 2.2 the cellar
+== zen_out if st=21 ch2wall
+@put sev :sevlib 2
+@st 22
+@music kessel
+@cam :libdoor 1 2
+@wait .5
+@sfx door
+@put zen :libdoor 6
+@hop zen
+ZENOBIA: Philistines! That verse has eleven feet in it! It’s not a verse, it’s a centipede!
+Librarian=sch: Madam, that verse was written by His late Majesty.
+ZENOBIA: Then he had more feet than sense!
+@sfx door
+@wait .4
+@cam -
+@walk me :libsteps
+CAZ: Are you all right?
+@dir zen 6
+ZENOBIA: I am sixty-eight, I have been thrown down nine steps, and I dropped my tea. What’s that on your back?
+CAZ/smile: That’s Galliard.
+GALLIARD: Galliard Vane, madam, hero of the—
+ZENOBIA: Never heard of you. Say something else.
+@wait .5
+GALLIARD: ...I beg your pardon?
+ZENOBIA: “Beg your pardon.” Dropped the r. South coast. Three hundred years old if you’re a day.
+@walk zen :zenclose
+> She has a pencil out. It isn’t clear where it came from.
+ZENOBIA: Quaverley. Professor. I collect one song. I have sixty-three versions of it, and that lot in there have been singing a sixty-fourth that’s a lie.
+SEVERINE: “Seven Went Down” is the national song of Karstholm.
+ZENOBIA: Hum me the last verse, then.
+SEVERINE: There is no last verse. It ends with the king.
+@wait .5
+CAZ: It’s got a hum. Everybody knows it’s got a hum.
+@wait .8
+ZENOBIA: Say that again, slower.
+CAZ: Six verses and a hum. The hum’s just the yard’s come-in call. My mum used to do it off the crane.
+@wait 1
+@song strand
+ZENOBIA: ...Forty years. Forty years I’ve been asking professors.
+@wait .8
+ZENOBIA: Right. You’re wrong about something, everybody is, but we’ll find out what later. Do you know what the kitchen maids sing? Not up here. Down there.
+@music -
+@mel 0
+> She sings it under her breath, very fast, tapping her foot. It’s the same tune with its sleeves rolled up.
+ZENOBIA: “Last came young Fen, and they gave him a corner, / down with the barrels, the third from the wall. / Knock when you’re passing, he’s cold and he’s bored there, / and none of the seven went lonely at all.”
+@mel 1
+@wait 1
+@song kessel_maids
+OTTOLINE: Fen. Oh, my dears. They put Fen in a wine cellar?
+SEVERINE: The vault is sealed under the Treaty. We have a form in.
+ZENOBIA: What does the form say about knocking?
+@wait 1
+SEVERINE: ...Nothing.
+OTTOLINE: That’s my girl.
+SEVERINE: We will inspect the door. From the outside.
+@set zenwith
+@goal The kitchen maids know the way. Go round the back of the royal library and down the cellar steps.
+@next cellar
+@music kessel
+@autosave
+
+== cellar_door
+@if zenwith st=22 -> cellar_in
+> A cellar door with a royal seal on it, and a smell of old wine. A maid goes past humming.
+== cellar_in
+@fadeout
+@room cellar :stairs 4
+@put sev :st1 4
+@put zen :st2 4
+@music lowroad
+@fadein
+CAZ: Third barrel from the wall.
+SEVERINE: This seal has been broken.
+CAZ: That wasn’t me!
+SEVERINE: It was broken neatly. I know it was not you.
+@wait .4
+> From behind the barrels comes a small, dry, scraping sound. It stops. It is the sound of somebody hoping you will go away.
+@walk me :barrels
+@cam :vault 1.2
+@put bri :vault 4
+@wait .8
+Voice=bri: You’ll want to mind the third step. It’s where the bell wire is.
+CAZ: Hello! Are you the cellar man?
+Voice=bri: Yes.
+@wait .8
+SEVERINE: What is the cellar man’s name?
+@dir bri 6
+BRISKA/smile: Briska Ashgrove-Lamontaine. Of the Lamontaines. We’ve always done cellars.
+SEVERINE: You have a royal candlestick up your sleeve.
+BRISKA: It’s dark down here.
+@wait .6
+Voice=pel: Is that people? Is it real people? Mell, there’s five of them!
+Voice=mel: There’s three. You always count the shadows.
+@wait .4
+Voice=fen: Excuse me. Sorry. Would one of you mind saying what year it is? Only the last person said they’d tell me on their way back.
+@wait 1.2
+OTTOLINE: Fen? Fennimore, darling. It’s Tilly.
+@wait 1
+FENNIMORE: Dame Ottoline? You got old!
+OTTOLINE: I did not. I was always like this. You were just short.
+FENNIMORE: I’m still short. I’m a stick.
+@wait 1
+> In an iron rack there are two small daggers and a tall staff. Someone has polished the daggers lately. No one has polished the staff.
+CAZ: How long have you been down here?
+FENNIMORE: Forty years, two months. I kept count. Technically Pell and Mell kept count, and I kept the peace.
+MELL: He knows ninety-one card games.
+PELL: We’ve no cards.
+MELL: He describes them.
+@wait .8
+ZENOBIA: How do you play cards with no cards?
+FENNIMORE: You have to remember everyone’s hand, and not look. It’s mostly honesty.
+@wait .8
+> Zenobia writes that down. It takes her longer than it should.
+ZENOBIA: Can you talk while someone’s carrying you, or do you get sick?
+FENNIMORE: I don’t know. Nobody’s carried me and talked.
+@walk zen :rack
+@sfx hold
+@wait .6
+FENNIMORE/open: Oh! You can see much more from up here!
+@walk bri :bristep &
+SEVERINE: Miss Lamontaine. Stand still.
+BRISKA: I am still. I’m just being still over there.
+@wait .3
+@sfx door
+@shake 4
+> She minds the third step. Unfortunately, the wall beside the third step also has a wire.
+@sfx bell 1.4
+MELL: That’s the bells. Oh, that’s the bells—
+PELL: —finally!
+@battle bell,crow,bell bg=border music=battle1
+@music lowroad
+@put bri :rack2 2
+@wait .6
+> The last bell rolls away across the floor and falls over, still trying to ring.
+CAZ: She stayed and fought! You stayed!
+BRISKA: The door was that side.
+@wait .5
+@dir bri 4
+BRISKA: Why am I holding these?
+@wait .6
+PELL: You picked us up!
+MELL: We jumped.
+PELL: We don’t have legs, Mell.
+MELL: We leaned.
+@wait .6
+BRISKA: Well, I’m putting you back.
+MELL: You had a hand free when that bell went for the old lady. You could have gone up the stairs—
+PELL: —and you threw me at it instead! It was brilliant!
+@wait 1
+BRISKA: I slipped.
+@wait .6
+PELL: We pick her.
+MELL: We do, actually. That’s the first thing we’ve agreed on since the war.
+@wait .8
+SEVERINE/angry: Briska Ashgrove-Lamontaine, you are under arrest for burglary, trespass, and a candlestick. You are also in possession of two unregistered Gravers, which I am not permitted to take off you, because they are talking.
+BRISKA: Is there a box for that?
+SEVERINE: There will be.
+CAZ/smile: I’m under arrest as well! It’s nice. You get a pie.
+@wait .6
+@dir bri 6
+> She looks at the stairs. She looks at the daggers. Something in her face does a sum.
+BRISKA: You’re the ones who opened that field. The milkmaid.
+CAZ: That was us.
+BRISKA: Is it true? She just... walked out?
+CAZ: She finished pouring the milk first.
+@wait 1.2
+BRISKA: Then I suppose I’m arrested.
+@fadeout
+@join zen
+@join bri
+@set joinzen
+@set joinbri
+@st 23
+@set grandsafe2
+@goto second_helping
+
+== second_helping
+@inn
+@room kinn :table 0
+@pose me sit
+@pose sev sit
+@put zen :t3 2
+@put bri :t4 2
+@put lull :lulltable 4
+@music inn
+@fadein
+LULL: Under the library, you say. How extraordinary. And the form not even back.
+SEVERINE: I have written a full confession, sir. It is four pages.
+LULL: I’m sure it’s very good. I’ll read it when I’m seventy.
+@wait .6
+LULL: Hello, Fennimore. My name’s Ambrosius. I’m afraid it was me who wrote the rule about cellars.
+@wait .8
+FENNIMORE: Did you know we were awake?
+@wait 1
+LULL: No. ...No. That’s not good enough, is it? I didn’t ask.
+@wait .8
+FENNIMORE: That’s all right. Technically nobody had, since the war.
+@wait .8
+LULL: Would you like the window?
+FENNIMORE/open: Can I?
+@walk zen :window
+@wait .8
+> Zenobia props the staff against the sill. For quite some time nobody in the room says anything, so as not to get in the way.
+FENNIMORE: There’s a dog.
+@wait 1
+ZENOBIA: Tell me what the third verse was, before they changed it.
+FENNIMORE: Which time?
+> She coughs into her sleeve, and looks to see whether anybody noticed. Severine did.
+@wait .8
+FENNIMORE: Sir? Is Isaveth poorly? I said hello, and she didn’t say it back.
+@wait 1
+LULL: She has bad days.
+@wait .5
+LULL: Now. I’ve a map here with eleven little Rests on it, all within two days’ walk. Not one bigger than a barn. I’ve been round every edge with my tape. Shall we find out what you can do?
+@bond zen 10
+@bond bri 6
+@rm lull
+@pose me -
+@pose sev -
+@set r_small
+@set rests2 0
+@goal Open the eleven small Rests on the Warden’s map. The mill at Pennyfold is the nearest.
+@next mill
+@autosave
+
+// ================= 2.3 eleven small Rests
+== mill_in if st=23 !rmill
+@put sev :c1 2
+@put zen :c2 2
+@put bri :c3 2
+@music hope
+@cam :rest 1.2
+@wait .8
+> A miller hangs in the air between a ladder and the floor. Two sons have their arms out underneath. They are both looking at the wrong bit of floor.
+CAZ: How long?
+SEVERINE: Nine years. If it is opened, he will land.
+CAZ: On his head.
+SEVERINE: On his head.
+@wait .8
+@choice Pile up the flour sacks->mill_sacks|Have Severine catch him->mill_sev
+== mill_sacks
+ZENOBIA: That’s a sensible idea. Write down that he had one.
+@walk me :sacks
+@sfx push
+@wait .8
+@sfx push
+@goto mill_cut
+== mill_sev
+SEVERINE: He weighs sixteen stone.
+OTTOLINE: Bend your knees, darling.
+@walk sev :sacks
+@bond sev 5
+@goto mill_cut
+== mill_cut
+@mel 0
+@sfx hold
+@wait 1
+@hop me
+@flash
+@sfx letgo
+@rest -
+@mel 1
+@sfx door
+@shake 5
+@wait .8
+@set rmill
+@add rests2 1
+@add freed2 3
+Miller=man: —I said hold the LADDER!
+@wait .6
+Miller=man: ...What’s everybody crying for? I’m all right. I landed on something soft.
+GALLIARD: One! Or rather, three! I am counting heads. It’s more flattering.
+@goal Small Rests opened: 1 of 11. Next, the schoolroom at Ambling.
+@next school
+== school_in if st=23 rmill !rschool
+@put sev :c1 2
+@put zen :c2 2
+@put bri :c3 2
+@music hope
+@cam :rest 1.2
+@wait .8
+> Fourteen children and a teacher. The teacher’s chalk is halfway through a word. One boy has a spider in a jar, and the lid is off.
+ZENOBIA: Six years. That one with the plaits has a sister older than she is, by now.
+FENNIMORE: She was the older one, though.
+ZENOBIA: Yes.
+@wait .8
+FENNIMORE: Somebody should tell them slowly. Can I do it? I know what it’s like.
+@wait .8
+@mel 0
+@sfx hold
+@wait 1
+@hop me
+@flash
+@sfx letgo
+@rest -
+@mel 1
+@set rschool
+@add rests2 1
+@add freed2 15
+Teacher=wom: —double R, double S, in “embarrassed”. ...Who are you?
+@wait .6
+Boy=boy: Miss! Miss, it’s got out!
+@wait .5
+@walk zen :front
+FENNIMORE: Good morning, everybody. My name’s Fennimore. I’m eleven too. Something a bit odd has happened, and nobody’s cross.
+@wait 1.2
+> It takes an hour. He answers every question. Nobody asks why the staff is talking until nearly the end.
+@bond zen 10
+@goal Small Rests opened: 2 of 11. Next, the toll bridge at Saddle.
+@next bridge
+== bridge_in if st=23 rschool !rbridge
+@put sev :c1 2
+@put zen :c2 2
+@put bri :c3 2
+@music hope
+@cam :rest 1.2
+@wait .8
+> A mail coach, six passengers and a driver, with one wheel over the edge of the bridge. The horses are in the Rest as well. Their eyes are very wide.
+CAZ: If I open that, it goes in the river.
+SEVERINE: Then we do not open it yet. I shall push the wheel. Zenobia will freeze the axle. You will wait until I say.
+CAZ: And Briska?
+@wait .4
+@dir bri 2
+BRISKA: Somebody has to go in and cut the horses loose first. Get in, get out, don’t touch the edge.
+CAZ/open: You’ve done that before.
+BRISKA: I’ve read about it.
+@wait .5
+@walk bri :rest
+@sfx hum
+@wait .8
+> She walks through amber light as if she were crossing somebody’s bedroom in the dark. She doesn’t bump into anything. She doesn’t look at their faces.
+MELL: You’re holding your breath.
+BRISKA: Habit.
+@wait .6
+@walk bri :clear
+@walk sev :wheel
+@sfx push
+@wait .5
+SEVERINE: Now.
+@mel 0
+@hop me
+@flash
+@sfx letgo
+@rest -
+@mel 1
+@shake 6
+@wait .8
+@set rbridge
+@add rests2 1
+@add freed2 7
+Coachman=old: —WHOA! Whoa there! ...Where’s my horses?
+BRISKA: Behind you. Eating.
+@wait .6
+Lady=wom: Young woman, you have my bracelet.
+@wait .8
+BRISKA: It fell off. I was minding it.
+SEVERINE/angry: Give it back.
+BRISKA: I was in the middle of giving it back.
+@bond bri 10
+@goto montage
+== montage
+@music hope
+@fadeout
+@wait .4
+> After that they go quickly. Two bakers, and the bread they were arguing over. It is still warm.
+> One man, tying a shoelace. He ties it. He thanks them. He has missed nothing important, he says, and then he sees his street.
+> A shepherd called Osk, and his dog. Ottoline says the dog counts. Severine says there is no box for the dog.
+> A barge with nine aboard. A picnic of five, and one wasp. Four smiths round an anvil, and the hammer coming down.
+> Two old men at a chessboard, eleven years into a move. It was a bad move.
+> And the choir at Saint Orrin’s, twelve of them, with their mouths open. They finish the note. It is the only time all week that Zenobia puts her pencil down.
+@song orrin
+@set rests2 11
+@set freed2 61
+@room kessel :gate 0
+@put sev :g1 0
+@put zen :g2 0
+@put bri :g3 0
+@put kid1 :kids 2 gir
+@put kid2 :kids2 6 boy
+@put kid3 :kids3 4 boy
+@music kessel
+@fadein
+@goto kids
+
+== kids
+@cam :kids 1
+@wait .4
+Girl=gir: Stand back! I am Caz! I weigh things!
+Boy=boy: I’m the lady with the spear. You’re all arrested.
+Small boy=boy: Why am I always the axe?
+Girl=gir: Because you’re loud! Say it!
+@wait .4
+Small boy=boy: ...I am GALLIARD! I am very BRAVE! Put me DOWN!
+@wait .8
+@pose me laugh
+GALLIARD: That child is a genius.
+@cam -
+@dir kid1 4
+Girl=gir: It’s HIM! It’s him it’s him it’s him!
+@pose me -
+@wait .4
+> In about four seconds the square is full.
+Woman=wom: Sixty-one! It’s in the paper! They’ve drawn you a bit taller.
+Man=man: Is it true you cut a mountain in half?
+CAZ: It was a barn.
+Man=man: A mountain!
+@wait .5
+CAZ/smile: ...It was a big barn.
+@wait .4
+Woman=wom: Will you do the wedding, Caz? You’ll do the wedding, won’t you? My aunt’s in the wedding.
+@wait .6
+CAZ: What wedding?
+@wait .8
+> It goes quiet in rings, from the middle outwards.
+@walk zen :zcrowd
+ZENOBIA: Lake Vesperine. The count’s island. Two hundred and four guests, stopped in the middle of a toast. They call it the Held Wedding.
+@wait .8
+@emo bri ...
+BRISKA: He’s not doing that one.
+CAZ: Why not?
+BRISKA: Because it’s two hundred and four, and you’ve been doing barns.
+@wait .8
+GALLIARD: Is that a dare?
+CAZ/smile: Did that sound like a dare?
+SEVERINE: It did not sound like a dare. It sounded like arithmetic.
+@wait .5
+@hop me
+CAZ/open: We’ll do the wedding! Friday! Tell everybody!
+@sfx chant
+@shake 2
+@wait 1
+@cam bri 1
+> Everybody cheers but one. When Severine looks round for her prisoner, she’s only looking at the backs of people’s heads. Then Briska is there again, a bit further off than before.
+@cam -
+@bond caz 6
+@st 24
+@goal Go north to Vesperine, the town on the lake. You’ve told everybody Friday.
+@set r_vesp
+@next vesp
+@autosave
+== t_kid1
+Girl=gir: I’m Caz this week. Next week it’s Osk’s turn, but he has to stop being the dog.
+== t_kid2
+Boy=boy: You’re arrested. Sit on the step.
+== t_kid3
+Small boy=boy: I AM VERY BRAVE.
+GALLIARD: Louder on the “very”.
+
+// ================= 2.4 the Held Wedding
+== vesp_in if st=24 !vespin
+@put sev :q1 4
+@put zen :q2 4
+@put bri :quay3 4
+@set vespin
+@music vesp
+@cam :island 2.5 2
+@wait 1
+> Out in the middle of the lake there is an island with a white house on it. Every window is lit, and none of the light moves.
+@cam -
+SEVERINE: Forty-one years. The town rows supper out to them every Midsummer. They leave it on the step.
+CAZ: Do they ever...
+SEVERINE: No. They bring the old plates back.
+@wait .8
+OTTOLINE: It’s the loveliest silly thing I ever heard.
+@wait .4
+@put reeve :reeve 2 old
+Reeve=old: You’re him! You’re shorter! We’ve got every boat in Vesperine out for tomorrow. My sister Lotte’s in there. She was the bridesmaid that caught the flowers. Well. She was about to.
+@wait .8
+Reeve=old: I’m doing her a trout.
+@wait .8
+CAZ: She’ll have it hot.
+@wait .5
+GALLIARD: Caz...
+CAZ: What?
+GALLIARD: Nothing. It’s a large house. That’s all.
+@goal Get some sleep at The Lantern Rower. The boats go out in the morning.
+@inn
+@fadeout
+@goto brigone
+== brigone
+@room vesperine :quay 2
+@put sev :q1 2
+@put zen :q2 2
+@music -
+@fadein
+@wait .6
+@emo sev !
+SEVERINE/angry: Hallowmast. Up. Her bed has a bolster in it, wearing my hat.
+CAZ: Where’s she gone?
+SEVERINE: There is a boat missing. There is also forty feet of rope missing, and my second-best lamp.
+ZENOBIA: She’s left the candlestick. The royal one. It’s on the pillow, polished.
+@wait .8
+SEVERINE: That is not what a thief does.
+@wait .5
+CAZ: She asked me if the milkmaid just walked out.
+@wait 1
+@dir me 0
+CAZ: Get a boat.
+@fadeout
+@st 25
+@goto isle_in
+== isle_in
+@party caz,sev,zen
+@room isle :landing 0
+@put sev :i1 0
+@put zen :i2 0
+@music amber
+@fadein
+> Forty-one suppers are laid out in a neat row on the landing stage, one for every year, down to the clean plates. The rope is tied to the last post. It goes in through the front door.
+SEVERINE: It is tied correctly.
+@wait .4
+FENNIMORE: Zenobia? Can I hold your hand? I mean, can you hold on a bit tighter.
+ZENOBIA: I’ve got you.
+@goal Follow Briska’s rope into the wedding house.
+@autosave
+
+// the rooms of the house: looking at people
+== ball_first
+@set ballfirst
+> Nobody moves. You find that you’re walking on tiptoe, and that everybody else is, too.
+GALLIARD: It’s all one breath in here. Two hundred people, and it’s all one breath.
+SEVERINE: They saw something. Look at their faces, and find out what they were looking at.
+@goal Look at the wedding guests’ faces. What were the cook, the band, the bride and the count looking at?
+== look_cook
+> A cook holds a tray of forty tiny pies above her head. She is looking at the big doors, and she’s smiling at someone.
+@set lk1
+@goto look_check
+== look_band
+> Five musicians. The fiddler has seen that the drummer has seen something. The drummer’s sticks are up.
+ZENOBIA: Second bar of the hum. Look at his fingers. They were playing it with the hum in.
+@song vesper_band
+@set lk2
+@goto look_check
+== look_lotte
+> A bridesmaid of about nineteen has both hands out. Her eyes are on a bunch of white flowers a yard above them, coming down.
+CAZ: That’s Lotte.
+== look_bride
+> The bride isn’t looking at the groom. She’s looking past him, at the door, and she’s just begun to be frightened.
+@set lk3
+@goto look_check
+== look_groom
+> The groom has his glass up. He is only looking at the bride. He hasn’t noticed anything at all.
+== look_uncle
+> Somebody’s uncle is asleep. He is going to be told about this for the rest of his life.
+== look_count
+> Count Aldous has stood up so fast that his chair is still falling over. He’s looking at the door as well.
+SEVERINE: Everyone who is afraid is looking at the door. They saw it come in.
+@set lk4
+@goto look_check
+== look_child
+> A small girl under the table has taken one of everything. She’s looking straight at you. She can’t be.
+FENNIMORE: Hello. ...I just thought somebody should.
+== look_check
+@if lk1 lk2 lk3 lk4 !ballsolved -> all_looked
+== look_renzo
+> A young man by the doors, with a silver candlestick under one arm. He’s laughing. He isn’t dressed for a wedding.
+== bri_sits
+> Briska is here. She’s sitting on the floor with her back to the wall, and doesn’t look round. She shakes her head, very slightly. Not yet.
+@if ballsolved -> bri_found
+== all_looked
+SEVERINE: It came through the front door, and it crossed the room in about one second. The bride saw it. The count saw it. The musicians saw the count.
+CAZ: So who was standing nearest?
+@wait .6
+SEVERINE: Whoever was by the door.
+@set ballsolved
+@goal The edge came in at the big doors. Look beside them.
+
+== bri_found if ballsolved !brifound
+@put sev :sevnear 2
+@put zen :zennear 2
+@set brifound
+@music sad
+@cam :renzo 1.4
+@wait 1
+> Beside the doors stands a young man with a rope round his waist, cut short. He’s got a silver candlestick under one arm, and he’s half turned, laughing at somebody behind him.
+> Briska is sitting on the floor next to him, with her back against the wall. By the look of it she’s been there all night.
+@wait 1.2
+@walk me :beside
+BRISKA: You took your time. I left a rope.
+@wait .8
+CAZ: Who is he?
+@wait 1.2
+BRISKA: He’s nobody. He’s the cellar man.
+@wait 1
+MELL: Bris.
+PELL: Tell them, Bris.
+@wait 1.4
+BRISKA: That’s Renzo. He’s my little brother. He’s twenty. He was twenty two years ago as well.
+@wait .8
+BRISKA: I do Rests. That’s what I do. You go in on a rope, with a deep breath, and they pull you out before you slow down. You get about nine seconds. You take what comes off easy.
+SEVERINE: You take rings off the hands of the held.
+BRISKA: Yes.
+@wait 1
+BRISKA: He wanted to see one. I said it’s easy. I said nine seconds. I had his rope.
+@wait 1.4
+BRISKA: It was a good rope.
+@wait 1.4
+@walk sev :sevsit
+@wait .5
+@pose sev sit
+> Severine sits down on the floor. It’s quite possibly the first floor she has ever sat on.
+@wait .8
+SEVERINE: What was he laughing at?
+@wait 1
+BRISKA: The candlestick. It had a cherub on. He said it looked like me.
+@wait .8
+> It does, slightly.
+@wait .8
+BRISKA: There’s a man in Kessel who says he can get him out. Four thousand marks. I’ve paid him three. I expect you’ll tell me he’s a crook.
+SEVERINE: Does he wear a green hat?
+BRISKA: ...Yes.
+SEVERINE: He is a crook.
+@wait 1.2
+BRISKA: I know. I’ve known since about the second thousand. It was something to do.
+@wait 1.4
+PELL: She’s had us all week. She could’ve gone off any night and walked straight in here—
+MELL: —and she came back for supper. Every time. We noticed.
+@wait 1
+CAZ: You could’ve asked.
+@wait .8
+BRISKA: Asked what? “Hello, I rob the people you’re trying to save, could you do mine first?”
+CAZ: Yes! That!
+@wait 1.2
+@dir bri 4
+BRISKA: ...Could you do mine first?
+@wait .6
+CAZ/smile: Course I can.
+@wait .6
+@music -
+@sfx bell 1.4
+@shake 3
+@wait .8
+@emo sev !
+Voice=: LADIES. AND GENTLEMEN. PRAY BE UPSTANDING.
+@pose sev -
+@cam :dais 1
+@wait .6
+> At the far end of the ballroom something made of brass has turned its head. It was wound up for one evening, forty-one years ago. No one has ever told it that the evening is over.
+Toastmaster=: LATECOMERS WILL BE SEATED.
+FENNIMORE: Technically we weren’t invited.
+@join bri
+@party caz,sev,zen,bri
+@battle toast bg=amber music=boss
+@music amber
+@wait .8
+Toastmaster=: THE BRIDE... AND... GROOM...
+@sfx door
+@wait 1
+> It folds its hands, bows from the waist, and stops. It has done the job very well.
+@wait .8
+@bond bri 15
+@bond sev 8
+@set toastdone
+@st 26
+@goto wedding_cut
+
+// ================= 2.5 the thing they cannot do
+== wedding_cut
+@put sev :w1 0
+@put zen :w2 0
+@put bri :w3 0
+@cam :dais 1
+@walk me :middle
+@dir me 0
+@wait .6
+SEVERINE: The boats are here. I can hear the oars.
+@wait .5
+> Through the windows you can see lamps on the water. Everyone in Vesperine is out there. Someone has started the hum, and it’s going from boat to boat.
+@wait 1
+CAZ: Right. Galliard. Like the choir, but bigger.
+GALLIARD: Like the choir.
+@wait .5
+@pose me hips
+@mel 0
+@sfx hold
+@wait 1.4
+@pose me -
+@hop me
+@flash
+@sfx letgo
+@wait 1.4
+> Nothing moves.
+@wait 1
+CAZ: Again.
+@hop me
+@flash
+@sfx letgo
+@shake 4
+@wait 1.4
+> A petal falls off the bouquet. It drops an inch and stops.
+@wait 1
+CAZ: Again!
+@hop me
+@flash
+@sfx letgo
+@shake 7
+@wait 1
+GALLIARD: Caz. Caz, stop. It’s not a room full of seconds. It’s one, and there are two hundred and five people standing on it. I can’t lift it. I can’t get my fingers under.
+CAZ/angry: You did the choir!
+GALLIARD: The choir was twelve—
+CAZ/angry: You did a barge! You said you were a hero! You say it every single day, you say it to dogs! So BE one!
+@wait 2
+@music -
+@mel 1
+@wait 1.2
+GALLIARD: I’m trying to be.
+@wait 1.8
+> It’s very quiet. Beside the door, Renzo is still laughing.
+@wait 1.2
+@dir me 6
+CAZ: Briska, I...
+BRISKA: Don’t.
+@wait 1
+BRISKA: You said you would, and then you tried till your hands bled. Do you know how many people have done even the first bit?
+@wait 1
+> She straightens her brother’s collar. She leaves the candlestick where it is.
+BRISKA: Back in a bit, Ren.
+@fadeout
+@goto landing
+== landing
+@room isle :landing 6
+@put sev :i1 6
+@put zen :i2 6
+@put bri :i3 6
+@put reeve :reeve 0 old
+@music sad
+@fadein
+@wait 1
+> Sixty boats. Every one has a lamp in the bow, and a covered dish.
+@wait 1
+CAZ: I can’t do it.
+@wait 1.4
+CAZ: I said I could, and I can’t. It’s too big. I should’ve looked before I said. I’m sorry.
+@wait 2
+> Nobody shouts. It would be easier if they did. One by one, they start to unload the dishes and set them on the step.
+@wait 1
+@walk reeve :reeve2
+Reeve=old: Forty-two. I’d brought a forty-second plate anyway. You get used to bringing it.
+@wait 1
+Reeve=old: Here. You have hers this year. It’s no good cold.
+@wait 1.2
+CAZ: I can’t take Lotte’s supper.
+Reeve=old: She’d say you look thin.
+@wait 1.4
+@pose me sit
+> It is a very good trout.
+@wait 1.4
+CAZ: ...Galliard.
+GALLIARD: Mm.
+CAZ: I shouldn’t have shouted.
+@wait 1
+GALLIARD: I should have said that it was too big. I knew at the quay. I liked it when they cheered.
+@wait .8
+CAZ: So did I.
+@wait 1.2
+Reeve=old: Funny thing. We used to steer home by the southerners’ holy light. You could see it over that notch, clear as a lamp. It’s behind the hill, these days.
+FENNIMORE: Lights don’t move.
+Reeve=old: That’s what my wife says. She says the hill’s grown.
+@wait .8
+ZENOBIA: ...How long has it been behind the hill?
+Reeve=old: Three weeks? Four?
+@wait .6
+> Zenobia writes it down. She looks at what she has written, and doesn’t seem to like it.
+@wait 1
+SEVERINE: Miss Lamontaine. I have been reviewing your arrest.
+BRISKA: Have you.
+SEVERINE: You went out of a window, committed the theft of a boat, a rope and a hat, and returned. The regulations say that a prisoner who returns voluntarily is a guest.
+@wait .8
+BRISKA: Is that a real regulation?
+SEVERINE: It will be by the time we reach Tor Kessel.
+@wait 1
+BRISKA: ...It’s not Lamontaine.
+SEVERINE: I am aware.
+BRISKA: It’s de Vere.
+SEVERINE: No, it is not.
+@bond bri 12
+@bond sev 12
+@bond caz 8
+@set weddingfail
+@fadeout
+@st 27
+@goto lowplan
+
+// ================= 2.6 the Low Road
+== lowplan
+@inn
+@room vinn :table 0
+@pose me sit
+@put sev :t2 4
+@put zen :t3 2
+@put bri :t4 2
+@music inn
+@fadein
+> A letter has come from the Warden. The handwriting is small and clear, and it leans forward a little, like a man listening.
+> “My dear Caz. I have heard. I’m not disappointed, and I’ll thank you not to be.”
+> “You have found out what one of you can lift. Now we must find out what seven can. The Bell Cities kept a survey of the great Rest, down on the Low Road. Would you fetch it? Wear something warm. A.L.”
+@wait .8
+> “P.S. The first Rest I tried to open was a hen house. I was there for nine weeks.”
+@wait .8
+CAZ: He’s not cross.
+SEVERINE: He is never cross. It is much worse.
+@wait .5
+ZENOBIA: The Low Road’s a Bell shaft, under the mountains. They built it to talk through. You sing in one end, and a door opens at the other.
+GALLIARD: Under? How far under?
+ZENOBIA: A mile.
+@wait .4
+GALLIARD: Oh, good. Down I can do. It’s only up.
+@pose me -
+@goal Take the Low Road, the old Bell shafts south of Lake Vesperine, and find the Bell Cities’ survey.
+@set r_low
+@next low
+@autosave
+
+== low_in if st=27 !lowin
+@put sev :c1 4
+@put zen :c2 4
+@put bri :c3 4
+@set lowin
+@music lowroad
+@cam :pipes 1.4
+@wait .8
+> The shaft goes down past the end of the lamplight. The walls are all pipes, from finger-thin to as wide as a cart.
+CAZ/smile: HELLO!
+@wait 1
+> Hello, says the shaft. Hello, it says again, a bit further off. Then a woman’s voice says, “Oh! Hello, dear.”
+@wait 1
+@emo me ?
+BRISKA: That wasn’t an echo.
+SEVERINE: It is a mile of old pipe. Voices carry from the wells.
+@wait .4
+ZENOBIA: From the wells?
+SEVERINE: So the engineers say.
+@wait .4
+CAZ: What, all of them?
+@wait .8
+SEVERINE/open: What have you been telling the wells, Hallowmast?
+CAZ: ...Nothing about your hair.
+@goal Sing into the pipes to open the bell doors. A low pipe opens a low door, and a high pipe opens a high one.
+== pipe_low
+@set pl
+@sfx bell .7
+> CAZ sings a low note into the wide pipe. A long way off, something heavy agrees with him.
+@if ph !lowdoor -> pipe_all
+== pipe_high
+@set ph
+@sfx bell 1.4
+> The narrow pipe wants a high note. Nobody will admit to having one, until Severine does it, once, perfectly, and dares anyone to mention it.
+@if pl !lowdoor -> pipe_all
+== pipe_wrong
+@set pl 0
+@set ph 0
+@sfx no
+> The note goes in, wanders about, and comes back disappointed.
+== pipe_all
+OTTOLINE: All together, darlings! From the diaphragm!
+FENNIMORE: I haven’t got a diaphragm.
+@sfx bell .7
+@sfx bell 1.4
+@set lowdoor
+== late_low
+> Bell-founders in old leather aprons, asleep on their feet. They have been listening at the pipes for three hundred years, and what they’ve heard is a battle.
+CAZ: It’s finished! You can stop!
+@battle lateb,late,bellb bg=border music=battle1
+> The last one blinks, takes off his ear-trumpet, and asks very politely if there’s any soup. There’s a whole camp of them by the stairs. Severine writes down their names.
+@set latelow
+
+== survey if st=27 lowdoor !survey
+@put sev :c1 4
+@put zen :c2 4
+@put bri :c3 4
+@set survey
+@music lowroad
+@cam :table 1
+@wait .6
+> On a stone table lies a sheet of bronze as thin as paper. It’s a map of a field. In the middle are seven small marks in a ring.
+OTTOLINE: That’s us. That’s where we stood. Isaveth there, me here, Dag, the twins, Celandine. And Fen, who was told to stay with the horses.
+FENNIMORE: The horses were fine.
+@wait .8
+GALLIARD: And where am I?
+@wait 1.2
+OTTOLINE: ...It’s a very old map, dear.
+@wait .8
+> Zenobia has her nose almost on the metal. She’s tracing one corner of it on to the back of a menu, as fast as she can go.
+ZENOBIA: There’s an eighth. Look. Not in the ring. Right down here off the edge, by the sea, on its own.
+@wait .6
+ZENOBIA: Who’s that, then?
+@wait .8
+@music -
+@put tor :tordoor 4
+Voice=tor: Good afternoon.
+@emo me !
+@cam :tordoor .8
+@wait .8
+> A tall man stands in the doorway with a longbow. He wears one red glove, and a sash in the bright blue of Solanterre.
+@cam -
+TORQUIL: I am sorry to interrupt. I need the map. I would prefer... not to hurt anyone.
+SEVERINE/angry: That is the property of the crown of Karstholm!
+TORQUIL: Yes. I expect it is.
+@wait .8
+CAZ: There’s five of us. Well, four. Well, nine.
+@wait .6
+TORQUIL: I had counted.
+@battle torb bg=border music=boss until=.45
+@music -
+@pose me kneel
+@pose sev kneel
+@pose zen kneel
+@pose bri kneel
+@put tor :table 6
+@wait 1.4
+> He isn’t out of breath. There are arrows in the wall, in a neat line, one beside each of your heads.
+TORQUIL: You are... very good. You drop your left shoulder, miss. Before you throw.
+BRISKA: Thanks. I’ll work on it.
+@wait .8
+> He rolls up the map as if it might bruise. Then he takes a roll of clean bandage out of his coat, and leaves that on the table instead.
+@wait .8
+OTTOLINE: Is that Celandine? That’s Celandine’s bow. Celandine! It’s Tilly! Celandine, you old crow, say something!
+@wait 1.8
+TORQUIL: She does not speak.
+@wait .8
+FENNIMORE: Has she gone Quiet?
+@wait .8
+TORQUIL: She has never... In four years. Not one word. I assumed that I was... not what she had hoped for.
+@wait 1.4
+@dir tor 4
+TORQUIL: How did you get yours to talk?
+@wait .8
+CAZ: Me? I didn’t. He just... I don’t know. I was there every morning.
+@wait .6
+CAZ: Have you tried saying good morning?
+@wait 2
+TORQUIL: ...No.
+@wait 1.4
+TORQUIL: Thank you. The stairs are slippery on the left side.
+@walk tor :tordoor
+@rm tor
+@wait 1.2
+> A long way up the shaft, through a mile of pipe, very faintly, you can hear a man clear his throat.
+Voice=tor: ...Good... afternoon, Sister.
+@wait 1.8
+> There’s no answer.
+@wait 1
+@music lowroad
+@pose me -
+@pose sev -
+@pose zen -
+@pose bri -
+SEVERINE: Solanterre’s colours. On our side of the border. Do you understand what that means?
+@wait .8
+ZENOBIA: It means that somebody wanted us to see them.
+@wait .6
+SEVERINE: It means a report. I must take it to the king.
+BRISKA: He put bandages. Who robs you and leaves bandages?
+@bond caz 6
+@bond zen 6
+@bond bri 6
+@bond sev 6
+@set torq1
+@fadeout
+@st 28
+@goal Go back to Tor Kessel. Severine must report to the king.
+@next kessel
+@map low
+
+// ================= 2.7 the king
+== council if st=28 !councildone
+@set councildone
+@fadeout
+@room throne :hallend 0
+@put king :throne 6
+@put drey :drey 2
+@put gen :gen 4 grd
+@put lull :lullk 6
+@put sev :sevk 0
+@put zen :zenk 0
+@put bri :brik 0
+@music tense
+@fadein
+DREY/angry: An archer, sire! In their colours, on our road, with our map! What more do they need to send? A band?
+General=grd: They have the light, they have the harbour, they have the grain! And now they want the Gravers!
+DREY: One third of our farmland is standing still. I have villages boiling grass. Theirs has not lost a field in ten years. Ask yourself why, sire!
+@wait .6
+> King Haldemar has the look of a man who has been asked for a decision every four minutes since he was nineteen.
+KING: Ambrosius. Tell me I needn’t.
+@wait .8
+LULL: You needn’t, sire. Not this week. One of my own officers saw the man. Sev?
+@wait .4
+@walk sev :middle
+SEVERINE: He was alone. He was courteous. He could have killed four people, and he bandaged them. The sash was Solanterre blue.
+@wait .6
+SEVERINE: It was also new. It had the shop’s folds in it.
+@wait 1.4
+> For a moment the Warden doesn’t move. Then he smiles at her.
+LULL: Did it? You’ve a good eye, Sev. I’d never have noticed that.
+@wait .8
+DREY: So they buy new sashes!
+@wait .6
+KING: What would you do?
+LULL: What I always do, sire. Go and knock. Send me south as your envoy. I’ll ask Queen Orianthe to her face, and while I’m there I’ll ask for her Gravers. She may say no. People so rarely do, if you’ve come a long way.
+KING: And if they keep you?
+LULL: Then you’ll save on biscuits.
+@wait .8
+LULL: I’d like to take young Caz. They’ll have heard of him, even there. It’s hard to be frightened of a country when you’ve met somebody from it who’ll carry your shopping.
+@wait .8
+KING: The boy who opened the sixty-one.
+CAZ: And didn’t open the two hundred and five.
+@wait 1
+KING: ...I had a cousin at that wedding. I was supposed to go. I had a cold.
+@wait 1.2
+KING: Thirty days, Ambrosius. I can hold my generals for thirty days. After that I shall have to be the sort of king they put on coins.
+@wait .8
+> Behind the throne, a choir begins the court’s version of the song. It has a verse about the king in it. He shuts his eyes until it’s over.
+@song kessel_court
+@wait .6
+ZENOBIA: Centipede.
+@fadeout
+@goto after_council
+== after_council
+@room kessel :gate 0
+@st 29
+@put lull :g1 4
+@put sev :g2 4
+@put zen :g4 0
+@put bri :g3 0
+@music lull
+@fadein
+LULL: We leave in the morning. Have a day off. That’s an order, Sev, and I’m going to say it twice. Have a day off.
+SEVERINE: Yes, sir. What are the objectives?
+@wait .6
+LULL: ...Caz, would you help her?
+@wait .8
+@walk lull :lullwall
+> On his way out he stops at the wall, near the bottom, where the names are small. He puts two fingers against one of them and says something. Then he goes to pack.
+@rm lull
+@set daysleave
+@inn
+@goal Day’s Leave. Read the duty list on the door of The Second Helping. When you’re ready to go, meet Severine on the wall.
+@next kessel
+@autosave
+
+// ================= 2.8 the joke
+== joke if st=29 daysleave
+@choice Sit with Severine. It’s the last night->joke_go|Not yet->end
+== joke_go
+@fadeout
+@room wallwalk :bench 0
+@pose me sit
+@put sev :bench2 0
+@pose sev sit
+@music joke
+@fadein
+@wait 1
+> The top of the city wall, after supper. You can see the whole country from here, and all the places in it that have stopped: small orange lights that never flicker.
+@wait 1.2
+CAZ: If you squint, it’s pretty.
+SEVERINE: I do not squint.
+@wait 1
+CAZ: What’s that one? The big one, right down there. It’s not orange. It’s sort of yellow.
+SEVERINE: That is not a Rest. That is the Lantern of Solanterre. They have a religion about it.
+@wait .6
+GALLIARD: I don’t care for it.
+CAZ: It’s miles away!
+GALLIARD: It’s high up. Look at it. It’s just... up there. With nothing under it.
+@wait 1.2
+> There’s a row of old pencil marks on the parapet, where the watch lines up the Lantern every New Year. Tonight it sits a thumb’s width below the lowest one.
+SEVERINE: The parapet has settled.
+@wait 1.4
+@dir sev 2
+SEVERINE: Hallowmast.
+CAZ: Mm?
+SEVERINE: I should like to tell you a joke.
+@wait .8
+CAZ/open: You’ve got a joke?
+SEVERINE: I have three. This is the one that is ready.
+@wait .8
+OTTOLINE: Oh, darling. Now? Oh, I’m so nervous.
+@wait .8
+SEVERINE: A man walks into a Rest.
+@wait 3
+CAZ: ...And?
+@wait 1
+SEVERINE: That is the joke.
+@wait 2
+> It takes him a moment. You can see it arrive.
+@pose me laugh
+@wait 1.8
+CAZ/smile: He’s still walking in!
+SEVERINE: He is still walking in.
+@wait 1.4
+@pose me -
+@pose me sit
+> She isn’t smiling, but it is clearly costing her something.
+@wait 1
+SEVERINE: My father would have liked it. He was carrying the shopping. He had one foot in the door.
+@wait 2
+CAZ: Then he’s halfway home.
+@wait 2
+SEVERINE: ...Yes. I had not thought of it like that.
+@wait 1.4
+CAZ: What are the other two?
+SEVERINE: They are scheduled.
+@wait 1
+CAZ: Night, Severine.
+@wait .8
+SEVERINE: Good night, Caz.
+@wait 1
+GALLIARD: She said “Caz”.
+OTTOLINE: Shush. I heard. Don’t frighten it.
+@bond sev 20
+@bond caz 10
+@set joked
+@wait 1
+@fadeout
+@goto ch2end
+== ch2end
+@room kessel :gate 0
+@card Chapter Two|Good Company
+@set ch 3
+@st 30
+@set r_south
+@goal Take the south road with the Warden, over the border to Solanterre.
+@next sol
+
+// ================= townspeople: Tor Kessel
+== t_kmaid
+Kitchen maid=wom: “Down with the barrels, the third from the wall.” Everyone in the kitchens knows that one. Nobody’s ever asked us.
+== t_kmaid:23
+Kitchen maid=wom: It’s quiet in the cellar without him. We used to leave a lamp. He said please and thank you for it.
+== t_kmaid:29
+Kitchen maid=wom: Tell Fen that Cook lost her hand of Beggar’s Bucket. He’ll know. He dealt it.
+== t_ladder
+Ladder man=man: I put them up. Ten years I’ve only ever put them up.
+== t_ladder:24
+Ladder man=man: Sixty-one lines, dead straight. I used a new chisel. Seemed only polite.
+== t_ladder:28
+Ladder man=man: Nothing for me to do this week. Some new one’s opened up near Harrow. I’ve got the names here. I’m not putting them up yet. I’m having my tea first.
+== t_schol
+@if job_book -> book_done
+@if job_goat goatbun -> goat_done
+Librarian=sch: We don’t say “thrown out”. We say “de-seated”.
+== t_schol:23
+@if job_book -> book_done
+@if job_goat goatbun -> goat_done
+Librarian=sch: I am told that something has been taken from my cellar. I’m told that it asked nicely, and has gone to see a dog.
+== t_schol:29
+@if job_book -> book_done
+@if job_goat goatbun -> goat_done
+Librarian=sch: The late king’s verse has eleven feet. I counted. I have counted several times. I haven’t slept.
+== t_baker
+@if job_goat !goatbun -> goat_bun
+Baker=mer: Buns. Kessel buns. You could build with them, and we did. That’s the east gate.
+CAZ: Which bit?
+Baker=mer: That’s a trade secret.
+== t_baker:24
+@if job_goat !goatbun -> goat_bun
+Baker=mer: Two bakers just walked into the guild who’ve been held since my father’s day. They say our buns have gone downhill. DOWNHILL. I’ve hired them.
+== t_baker:28
+@if job_goat !goatbun -> goat_bun
+Baker=mer: Flour’s up again. That’s the war talking. There isn’t one, but it talks.
+== t_guard2
+Guard=grd: No running in the square. No, all right, you can run. My lad’s got a broom he says is you.
+== t_guard2:26
+Guard=grd: You had a go. More than I did. Mind the step.
+== t_guard2:28
+Guard=grd: Archer in blue, they’re saying. I’ve got a cousin in Solanterre. She’s never said a word about archers. She’s mostly said about fish.
+== t_oldk
+Old woman=old: I come on Sundays. I come on Mondays as well, now. In case it’s catching.
+== t_oldk:24
+Old woman=old: They say you’re doing them in order. Are you doing them in order? He’s a K.
+== t_oldk:26
+Old woman=old: It’s all right, dear. I’ve waited thirty years. I’m extremely good at it.
+== t_smithk
+Smith=man: That’s never a Graver. Can I touch it? Does it mind?
+GALLIARD: It doesn’t mind at all. A little to the left.
+== t_smithk:24
+Smith=man: My uncle was one of your four at the anvil. He finished the horseshoe. Then he asked where the horse was. We’d had to explain about the horse.
+== t_innks
+Innkeeper=wom: The Second Helping. You don’t have to ask for it. It just comes.
+== t_innks:26
+Innkeeper=wom: I heard. Sit down. There’s dumplings, and nobody’s going to say anything to you about anything.
+== t_innks:29
+Innkeeper=wom: That duty list has been on my door since yesterday. She asked me for four pins. She measured the gaps.
+== t_window
+> A little brass plate has been screwed to the sill since you were last here. FENNIMORE’S WINDOW. It’s been polished already.
+== t_greenhat if st=29
+Man in a green hat=mer: Trapped relative? Very sad. Four thousand marks, and I know a fellow who knows a—
+BRISKA: Hello, Desmond.
+@wait 1
+Man in a green hat=mer: ...I can explain.
+SEVERINE: You can. There is a box for it.
+@gold 3000
+@set greenhat
+@bond bri 8
+@toast Three thousand marks came back
+@rm greenhat
+PELL: Can we keep the hat?
+
+// ================= townspeople: Vesperine
+== t_vfish
+Fisherman=sai: We don’t fish on that side of the island. It isn’t superstition. It’s manners.
+== t_vfish:26
+Fisherman=sai: Something moved in there. My boy saw a petal go. Forty-one years, and he saw it go. He’s told everybody. He’s been bought four puddings.
+== t_vrow
+@if job_race -> race_done
+Rower=wom: Boat races are Thursdays. Supper’s Midsummer. If a boat’s got a lamp on the front it’s supper, and you get out of its way.
+== t_vrow:26
+@if job_race -> race_done
+Rower=wom: You sat down and ate the trout. That was right. My gran said that was right.
+== t_vold
+Old man=old: I was asked to that wedding. I had a new hat. I couldn’t find the other boot.
+@wait .6
+Old man=old: I found it the next day.
+== t_vkid
+Boy=boy: If you stand on the end post and hold your nose, you can hear the band. You can’t really. But you can if you hold your nose.
+== t_vkid:26
+Boy=boy: My uncle’s asleep in there. He’s going to be SO annoyed.
+== t_vinn
+Innkeeper=wom: Every room has a view of the island. You can ask for one that hasn’t. Some people do. There’s no charge.
+== t_reeve
+Reeve=old: Lotte’s nineteen. I’m sixty-seven. I was the little one.
+== t_reeve:26
+Reeve=old: You come back, now. Not to have another go. Just come back. We’ve a good regatta.
+== t_isleplates
+> Forty-one years of clean plates. Somebody has scratched the date on the back of each one with a fork.
+
+// ================= the song, for the Songbook
+== song_v
+ZENOBIA: Sixty-five. No. Sixty-six. I’ve started to miss when I only had one.
+
+// ================= Asides, chapter 2
+== aside_2names if st>=21 st<30
+GALLIARD: Am I on it?
+CAZ: On what?
+GALLIARD: The wall. I was in a Rest. For three hundred and twelve years, if we’re boasting.
+@pose me think
+CAZ: You weren’t on the beach one. I’ve read that list. I know it off by heart.
+GALLIARD: Ah. Well. They will have run out of room. It’s a long name.
+== aside_2window if joinzen st<30
+FENNIMORE: What’s that?
+ZENOBIA: Cloud.
+FENNIMORE: I know it’s a cloud. What kind?
+ZENOBIA: ...I’ve been alive sixty-eight years and I couldn’t tell you.
+FENNIMORE: It’s the kind that looks like a boot, then.
+ZENOBIA: I’ll write it down.
+== aside_2surname if joinbri st<27
+SEVERINE: For the report. Ashgrove with an E?
+BRISKA: Two.
+SEVERINE: Where does the second E go?
+BRISKA: Wherever you’ve got room.
+== aside_2oldest if joinzen st<30
+FENNIMORE: Technically I’m the oldest one here.
+OTTOLINE: You are not, darling. I had grandchildren when you had a cold.
+FENNIMORE: Yes, but you’re not here to be the oldest. You’re here to be the loudest.
+@pose me laugh
+OTTOLINE: ...He was so shy before the vault.
+== aside_2shoelace if rests2>=11 st<30
+CAZ: What do you suppose he did? The shoelace man. When he got to his street.
+SEVERINE: Number nine has been a cobbler’s for fourteen years. They have taken him on.
+@pose me nod
+CAZ: You went back and looked?
+SEVERINE: I was passing. Twice.
+== aside_2dog if rests2>=11 st<30
+OTTOLINE: Sixty-two.
+SEVERINE: Sixty-one.
+OTTOLINE: He had a NAME, Severine. He had a name and a job.
+SEVERINE: ...What was the name?
+OTTOLINE: Biscuit.
+SEVERINE: I will make a note in the margin.
+== aside_2taller if rests2>=11 st<26
+GALLIARD: They’ve put up a poster. You have a chin.
+CAZ: I’ve got a chin.
+GALLIARD: Not like this one. You could moor a boat to it.
+@pose me hips
+CAZ: What’ve they given you?
+GALLIARD: Lightning.
+CAZ: That’s not right.
+GALLIARD: Leave it, Caz.
+== aside_2statue if rests2>=11 st<26
+GALLIARD: If they do a statue, I should be held at an angle.
+CAZ: What sort of angle?
+GALLIARD: Modest. But visible from a distance.
+@pose me reach
+CAZ: Like this?
+GALLIARD: Down a bit. DOWN. Not up. Never up.
+== aside_2hat if joinbri st<27
+SEVERINE: That is my hat.
+BRISKA: Is it? It was on the peg.
+SEVERINE: It was on my peg.
+BRISKA: Pegs are a state of mind.
+MELL: She likes it because it’s yours.
+BRISKA: Mell.
+MELL: She does, though.
+== aside_2argue if joinbri st<30
+PELL: Left.
+MELL: Right.
+PELL: It’s obviously left.
+MELL: We came from the left.
+@pose me point
+CAZ: It’s straight on.
+PELL: He’s no fun—
+MELL: —but he’s good with roads.
+== aside_2cough if joinzen st<30
+SEVERINE: Professor. That is the ninth time today.
+ZENOBIA: It’s chalk.
+SEVERINE: You do not use chalk.
+ZENOBIA: Then it’s a very good job I’ve stopped.
+FENNIMORE: Zenobia...
+ZENOBIA: Look, Fen. Boot cloud.
+== aside_2trout if weddingfail st<29
+GALLIARD: What did it taste of?
+@pose me think
+CAZ: Butter. Lemon. A bit of smoke off the lamp.
+@wait .5
+CAZ: Forty-two years.
+GALLIARD: What does that taste of?
+CAZ: Salt.
+== aside_2shout if weddingfail st<30
+GALLIARD: I have been thinking about what you said.
+CAZ: I said I’m sorry.
+GALLIARD: Not that. Before. “Be one.” I went to look for the bit where I was one. I can remember being told to wave.
+@pose me think
+CAZ: Wave at who?
+GALLIARD: I don’t know. Everybody. They were very small.
+== aside_2ren if weddingfail st<30
+BRISKA: He bites his nails. Ren. I keep thinking he’ll be furious I saw.
+CAZ: My mum’s got her boots on the wrong feet. She must’ve run out in a hurry.
+@wait .5
+BRISKA: ...Really?
+CAZ/smile: I’ve never told anyone that.
+== aside_2rope if weddingfail st<30
+SEVERINE: You tied that knot as a bowline with a double stop.
+BRISKA: So?
+SEVERINE: It would not have failed. I examined the end. It was cut on the edge of the door plate.
+@wait 1
+SEVERINE: It was not your knot. I thought that you should have it in writing.
+== aside_2wells if lowin st<30
+CAZ: Severine? I might have told a well about your hair.
+SEVERINE: Which well?
+@pose me slump
+CAZ: Which ones have we been to?
+== aside_2deep if lowin st<28
+FENNIMORE: How far down are we?
+GALLIARD: Far! Wonderfully far! There’s nothing to fall off at all!
+OTTOLINE: You used to go up ladders like a squirrel, somebody told me.
+GALLIARD: Who told you?
+@wait .6
+OTTOLINE: ...I must be thinking of some other squirrel.
+== aside_2glove if torq1 st<30
+BRISKA: Who wears one glove?
+ZENOBIA: Archers.
+SEVERINE: Falconers.
+CAZ: Someone who’s lost one.
+@wait .6
+PELL: Aw.
+MELL: Now I’m sad about it.
+== aside_2bandage if torq1 st<30
+CAZ: He folded them. The bandages. Corners and everything.
+SEVERINE: That is how the Survey folds them.
+@pose me think
+CAZ: Is it?
+SEVERINE: Everybody folds them that way. I expect.
+== aside_2drums if battles>=30 st>=23 st<30
+GALLIARD: Dame Ottoline, do you hear drums?
+OTTOLINE: When, darling?
+GALLIARD: Whenever something jumps out at us. Drums, and a sort of trumpet.
+OTTOLINE: Every single time. I thought that was my hip.
+FENNIMORE: I hear a tune when I look at a map.
+MELL: Nobody else say anything.
+== aside_2nine if joinbri st<30
+CAZ: There’s nine of us, if you count everybody.
+SEVERINE: There are four of us. For the purposes of hotel bills.
+PELL: She doesn’t count us—
+MELL: —she counts us for biscuits, though.
+== aside_2eighth if survey st<30
+FENNIMORE: Zenobia. The mark by the sea.
+ZENOBIA: Mm.
+FENNIMORE: You keep getting it out and looking at it. And then you look at Caz’s back.
+ZENOBIA: Do I? You’d better not tell anyone that, then.
+FENNIMORE: Is it a bad secret?
+ZENOBIA: I don’t know yet. That’s the worst kind.
+== aside_2joke if joked st>=29
+OTTOLINE: “He is still walking in.” Oh, it’s good. It’s very good.
+SEVERINE: Please do not repeat it. It loses value.
+OTTOLINE: What’s the second one about, darling?
+SEVERINE: A horse.
+
+// ================= good mornings, chapter 2 (gm2_, then g_ for the Graver)
+== gm2_caz_1
+CAZ: Good morning, me. You’re under arrest, you’ve got a bed, and somebody else is doing the washing up.
+== gm2_caz_2
+CAZ: Good morning, me. It’s only a big barn.
+== gm2_g_caz_1
+CAZ: Good morning, Galliard.
+GALLIARD: Good morning! I spent the night beside a bucket. We didn’t have much in common.
+== gm2_g_caz_2
+CAZ: Good morning, Galliard.
+GALLIARD: I’ve had a wonderful idea for a pose.
+CAZ: Can it wait till I’ve got my boots on?
+GALLIARD: The boots are part of it.
+== gm2_g_caz_3
+CAZ: Good morning, Galliard.
+GALLIARD: What’s morning like in the city?
+CAZ: Same. More bins.
+== gm2_g_caz_4
+CAZ: Good morning, Galliard.
+GALLIARD: Three thousand, six hundred and fifty-two. And however many it’s been since.
+CAZ: Three thousand, six hundred and fifty-two what?
+GALLIARD: Nothing. I was counting something.
+== gm2_sev_1
+CAZ: Good morning, Severine.
+SEVERINE: Good morning. I have pinned today to the door.
+== gm2_sev_2
+CAZ: Good morning, Severine.
+SEVERINE: Good morning. Did you sleep?
+@wait .5
+CAZ/open: Is that small talk?
+SEVERINE: It is on my list to try.
+== gm2_sev_3
+CAZ: Good morning, Severine.
+SEVERINE: Good morning, Hallowmast. There is a feather in your hair.
+CAZ: Is it regulation?
+SEVERINE: ...It may stay.
+== gm2_g_sev_1
+CAZ: Good morning, Dame Ottoline.
+OTTOLINE: Good morning, darling. I’ve been up all night with Fen, going over who’s dead. It was surprisingly jolly.
+== gm2_g_sev_2
+CAZ: Good morning, Dame Ottoline.
+OTTOLINE: She laughed in her sleep. Just the once, like a gate. I nearly fell off the hook.
+== gm2_zen_1
+CAZ: Good morning, Professor!
+ZENOBIA: Is it? Prove it.
+CAZ: The sun’s up.
+ZENOBIA: Circumstantial. Is there tea?
+== gm2_zen_2
+CAZ: Good morning, Zenobia.
+ZENOBIA: Shh. I’m listening to that woman scrub the step. She’s doing it in six-eight.
+== gm2_zen_3
+CAZ: Good morning, Zenobia. Did you sleep all right?
+ZENOBIA: Like a baby.
+FENNIMORE: Babies wake up every two hours and cough?
+ZENOBIA: ...He notices things. It’s very annoying.
+== gm2_g_zen_1
+CAZ: Good morning, Fen.
+FENNIMORE: Good morning! That’s eleven in a row now. Mornings, with somebody in them. I’m keeping count again, only this time it’s going up.
+== gm2_g_zen_2
+CAZ: Good morning, Fen.
+FENNIMORE: Good morning, Caz. What’s it like being seventeen?
+CAZ: Your knees hurt, and everyone thinks you’ve got a plan.
+FENNIMORE: Have you?
+CAZ: No.
+== gm2_g_zen_3
+CAZ: Good morning, Fen.
+FENNIMORE: Good morning. When you shave, does it feel like you’re being somebody else?
+CAZ: I’ve only done it twice.
+FENNIMORE: Did you do it for the other face?
+== gm2_bri_1
+CAZ: Good morning, Briska!
+BRISKA: Whatever it is, it was in my bag already.
+== gm2_bri_2
+CAZ: Good morning, Briska.
+BRISKA: How long have you been up?
+CAZ: Since five.
+BRISKA: On purpose?
+== gm2_bri_3
+CAZ: Good morning, Briska. You’re still here!
+BRISKA: The window sticks.
+== gm2_g_bri_1
+CAZ: Good morning, Pell. Good morning, Mell.
+PELL: Good—
+MELL: —morning. See? We can do it.
+PELL: I was going to say “good grief”.
+== gm2_g_bri_2
+CAZ: Good morning, you two.
+MELL: You said us as one.
+PELL: He said us as two.
+MELL: He said two as if it was one.
+CAZ: ...Good night.
+
+// ================= duty list: Tor Kessel
+== duty_kessel
+@if st>=23 -> duty_kessel_l
+> “THE SECOND HELPING. Rooms, dumplings, more dumplings.” There’s nothing else pinned up yet, but someone has already ruled the lines.
+== duty_kessel_l
+@list kessel
+== err_goat_caz
+BRISKA: “One goat, on the roof of the royal library.” How’s a goat a duty?
+CAZ: It’s eating the thatch round the clock. How did it get up there?
+BRISKA: Same way I do. Drainpipe, ledge, regret.
+@goal Duty: get something a goat would like better than thatch. The baker’s buns might do it.
+== err_goat_zen
+ZENOBIA: I’m not climbing a library. I’ve only just stopped falling off it.
+BRISKA: I climb. You distract it. You’re good at being shouted at by things with beards.
+@goal Duty: get something a goat would like better than thatch. The baker’s buns might do it.
+== goat_bun
+Baker=mer: For the goat? Take yesterday’s. No, take last week’s. She’s got the teeth for them.
+@set goatbun
+@sfx chest
+@goal Duty: take the bun to the library steps.
+== goat_done
+@if pair_goat_zen -> goat_zen
+BRISKA: Hold the drainpipe.
+CAZ: It’s not going anywhere. It’s cast iron, it’s about two hundred—
+BRISKA: Caz. Hold the drainpipe.
+@wait .8
+@sfx bell 1.6
+> She goes up the front of the royal library like a dropped thing in reverse. There’s a short discussion on the roof.
+Goat=: Mehhh.
+BRISKA: She’s got a point! It’s lovely up here!
+@wait .8
+CAZ: Do you look at people’s windows, when you’re up there?
+BRISKA: I used to look at the locks. ...There’s a family having pancakes. I’ve never noticed they’ve all got something to do after.
+@wait .6
+CAZ: You could come down and have pancakes.
+BRISKA: ...Is that an order, or a duty?
+CAZ: It’s pancakes.
+@goto goat_end
+== goat_zen
+@sfx bell 1.6
+Goat=: Mehhh.
+ZENOBIA: B flat! Do that again!
+Goat=: Mehhh.
+BRISKA: Are you writing down the GOAT?
+ZENOBIA: I write down everybody. You’d be amazed who’s never been asked.
+@wait .8
+BRISKA: You’ve not asked me.
+ZENOBIA: You’d have lied. What did your mother sing?
+@wait 1.2
+> There’s a pause on the roof. Then, quite quietly, and not very well, Briska sings four lines about a duck.
+ZENOBIA: ...Thank you. That one was true.
+@goto goat_end
+== goat_end
+@set job_goat 0
+@set err_goat
+@sfx good
+@toast Duty done: the goat
+@bond bri 8
+@if pair_goat_zen -> goat_bz
+@bond caz 8
+@end
+== goat_bz
+@bond zen 8
+== err_book_sev
+ZENOBIA: “One library book. Overdue: thirty-four years.” It’s mine.
+SEVERINE: You have had a library book for thirty-four years?
+ZENOBIA: I hadn’t finished it.
+@goal Duty: take Zenobia’s book back to the librarian.
+== err_book_bri
+ZENOBIA: I can’t go in. They’ve a picture of me on the door.
+BRISKA: You want me to break in and put something back?
+ZENOBIA: Is that a problem?
+BRISKA: It’s just upside down.
+@goal Duty: take Zenobia’s book back to the librarian.
+== book_done
+@if pair_book_bri -> book_bri
+Librarian=sch: The fine is two thousand, one hundred marks.
+SEVERINE: Article thirty of your own by-laws. No fine may exceed the price of the book. This book cost four marks.
+@wait .8
+Librarian=sch: ...No one has ever read the by-laws.
+SEVERINE: I read them at lunch.
+@wait .8
+ZENOBIA: Child, that was magnificent. Who taught you to fight like that?
+SEVERINE: The Warden. He says that a rule is only a promise someone wrote down.
+@wait .8
+ZENOBIA: And what if he breaks one?
+SEVERINE: He does not.
+@goto book_end
+== book_bri
+> Briska goes in by the front door, wearing a librarian’s gown. She comes out of it again four minutes later, without the book.
+BRISKA: Third floor, under Q. There was a gap. It’d been kept dusted.
+@wait 1
+ZENOBIA: ...Thirty-four years?
+BRISKA: There was a card in it. It says “Professor Z. will bring it back.” Somebody’s gone over the ink every few years.
+@wait 1.2
+ZENOBIA: Old Pettibone. I threw an inkwell at him.
+BRISKA: Yeah. That’s on the card as well.
+@goto book_end
+== book_end
+@set job_book 0
+@set err_book
+@sfx good
+@toast Duty done: the book
+@bond zen 8
+@if pair_book_bri -> book_zb
+@bond sev 8
+@end
+== book_zb
+@bond bri 8
+== err_pump_sev
+CAZ: “One pump, public. It groans.” That’s the washer. I can hear it from here.
+SEVERINE: It has been groaning for eleven years. People have become fond of it.
+@goal Duty: see to the pump in the square.
+== err_pump_zen
+CAZ: “One pump, public. It groans.”
+ZENOBIA: It doesn’t groan. It’s holding a G. I’ll come, or you’ll ruin it.
+@goal Duty: see to the pump in the square.
+== pump_done
+@if pair_pump_zen -> pump_zen
+@sfx lever
+@wait .6
+CAZ: There. Try it.
+@sfx clank
+SEVERINE: ...It is silent.
+> People have stopped all over the square. They look like people who’ve come home and found a chair gone.
+@wait 1
+SEVERINE: Put it back.
+CAZ: It’s fixed!
+SEVERINE: I know that it is fixed. Can you fix it so that it works, and also groans?
+@wait .8
+@sfx lever
+CAZ/smile: That’s the best thing you’ve ever said.
+> The pump gives four times the water, and groans like a cow with good news. Somebody claps.
+@goto pump_end
+== pump_zen
+@sfx lever
+ZENOBIA: Tighter. Tighter. STOP. There. That’s an A.
+CAZ: Does it matter?
+ZENOBIA: The bell on the bakery’s a D. Knife-grinder’s wheel is F sharp. Now the whole square’s in tune, and nobody will ever know why they feel better on a Thursday.
+@wait .8
+CAZ: You could tell them.
+ZENOBIA: At my age you leave a few things about for people to find.
+@wait 1
+CAZ: At your age you could come back and hear it.
+ZENOBIA: ...Hand me that spanner.
+@goto pump_end
+== pump_end
+@set job_pump 0
+@set err_pump
+@sfx good
+@toast Duty done: the pump
+@bond caz 8
+@if pair_pump_zen -> pump_cz
+@bond sev 8
+@end
+== pump_cz
+@bond zen 8
+
+// ================= duty list: Vesperine
+== duty_vesp
+@if weddingfail -> duty_vesp_l
+> “THE LANTERN ROWER. Please don’t ask the staff about the island. They will tell you.”
+== duty_vesp_l
+@list vesp
+== err_plates_bri
+SEVERINE: “Forty-one plates, to be returned to their owners.” I have made a list of the patterns.
+BRISKA: You’re sending me round people’s houses. To give them their own crockery.
+SEVERINE: Yes. I thought that you might like to see how it feels.
+@goal Duty: take the plates back. Try the houses along the quay.
+== err_plates_zen
+SEVERINE: “Forty-one plates, to be returned to their owners.”
+ZENOBIA: I’ll knock. You carry. I’m old, and you’re built like a sideboard.
+SEVERINE: Thank you.
+@goal Duty: take the plates back. Try the houses along the quay.
+== plates_done
+@if pair_plates_zen -> plates_zen
+> Door after door. Nobody says much. At the ninth, a woman takes her plate, holds it against her chest, and asks Briska whether she’s eaten.
+BRISKA: She gave me a pie. I didn’t do anything.
+SEVERINE: You brought something back.
+@wait .8
+BRISKA: Is it always like that?
+SEVERINE: I do not know. I usually bring summonses.
+@wait .8
+> There’s one plate left over at the end, with a pattern of small blue ducks. No one on the quay knows it.
+BRISKA: ...I know that one. It’s from our kitchen. Ren took a wedding present. He actually took them a present.
+@goto plates_end
+== plates_zen
+> At each door Zenobia asks for the plate’s story, and at each door she gets it. It takes until dark. Severine holds the pile the whole time and doesn’t shift her feet.
+ZENOBIA: You could have put them down.
+SEVERINE: They have been put down for forty-one years.
+@wait 1
+> Zenobia stops halfway up the last steps with her hand on the rail. It’s quite a long stop.
+SEVERINE: I have also not asked you about that.
+ZENOBIA: No. You haven’t.
+SEVERINE: I am not asking very loudly.
+@wait 1
+ZENOBIA: Give me your arm, then. And if you tell Fen, I’ll say you’re lying.
+@goto plates_end
+== plates_end
+@set job_plates 0
+@set err_plates
+@sfx good
+@toast Duty done: the plates
+@bond sev 8
+@if pair_plates_zen -> plates_sz
+@bond bri 8
+@end
+== plates_sz
+@bond zen 8
+== err_race_bri
+CAZ: “One crew of two, short by one crew of two. Thursday regatta.”
+BRISKA: I’ve only ever rowed away from things.
+CAZ: That’s perfect! Everyone else’ll be behind us!
+@goal Duty: talk to the rower on the quay when you’re ready to race.
+== err_race_sev
+CAZ: “One crew of two. Thursday regatta.” Can you row?
+SEVERINE: I have read about rowing.
+OTTOLINE: I’ve been thrown off a boat, if that helps.
+@goal Duty: talk to the rower on the quay when you’re ready to race.
+== race_done
+@if pair_race_sev -> race_sev
+@sfx shot
+> They go off like a cork. By the first buoy they’re three lengths clear. By the second, Briska has stopped looking behind her.
+BRISKA: Why’s nobody chasing us?
+CAZ/smile: They are! They’re just slower!
+BRISKA: I don’t know what to do when they’re slower!
+@wait .6
+> She laughs so much that they hit the finishing post. They come second. The post comes first.
+@goto race_end
+== race_sev
+@sfx shot
+SEVERINE: In. Out. In. Out. In.
+CAZ: We’re going round.
+SEVERINE: We are going round in good order.
+@wait .8
+CAZ: You’re pulling harder than me!
+SEVERINE: I am pulling correctly!
+@wait .8
+> They go round eleven times. By the sixth the whole quay is counting. By the ninth Severine Valcroft is counting with them, out loud, with her hat gone.
+Rower=wom: Last! By an hour! We’ve invented a cup for it!
+@wait .6
+SEVERINE: I should like to put it on my desk.
+@goto race_end
+== race_end
+@set job_race 0
+@set err_race
+@sfx good
+@toast Duty done: the regatta
+@bond caz 8
+@if pair_race_sev -> race_cs
+@bond bri 8
+@end
+== race_cs
+@bond sev 8
+== err_lotte_caz
+ZENOBIA: “One letter, to be taken to the island. Not urgent.” It’s from the old boy on the bench. The one with the boot.
+CAZ: Who’s it to?
+ZENOBIA: Read the front.
+CAZ: “Miss Lotte. By hand.”
+@goal Duty: row the letter out to the island’s landing stage.
+== err_lotte_bri
+ZENOBIA: “One letter, to be taken to the island.” I need somebody who can get it past the front door.
+BRISKA: Into her pocket, or her hand?
+ZENOBIA: ...I hadn’t thought there was a choice.
+@goal Duty: row the letter out to the island’s landing stage.
+== lotte_done
+@if pair_lotte_bri -> lotte_bri
+CAZ: Do we just... leave it with the plates?
+ZENOBIA: He’s done one a year. They’ll be in that box. Forty-one letters. He’ll have been twenty-six.
+@wait 1
+CAZ: She’ll come out, and she’ll be nineteen, and he’ll be sixty-seven.
+ZENOBIA: Yes.
+@wait 1
+CAZ: What do you think he says?
+ZENOBIA: I don’t open other people’s post. ...But the first one weighs a good deal more than the rest. I’d say that by the tenth he’d got it down to a page. I’d say by now it’s only “Good morning.”
+@wait 1.4
+CAZ: That’s all you need, really.
+@goto lotte_end
+== lotte_bri
+> Briska walks into the ballroom on her own two feet, without a rope. She’s gone for some time.
+ZENOBIA: Well?
+BRISKA: I was going to do her hand. But her hands are out for the flowers. If there’s a letter in one, she’ll drop them.
+@wait 1
+BRISKA: So it’s on her chair. Under her shawl, where you’d find it when you sat down. After the dancing.
+@wait 1.4
+ZENOBIA: Forty years I’ve been collecting how people love each other. I only ever wrote down the ones with tunes.
+BRISKA: Don’t tell anyone. I’ve got a reputation.
+@goto lotte_end
+== lotte_end
+@set job_lotte 0
+@set err_lotte
+@sfx good
+@toast Duty done: the letter
+@bond zen 8
+@if pair_lotte_bri -> lotte_zb
+@bond caz 8
+@end
+== lotte_zb
+@bond bri 8
+
+== pump
+@if job_pump -> pump_done
+@if err_pump -> pump_ok
+> The town pump. It groans.
+== pump_ok
+> The town pump. People look happier than they did, and don’t know why.
+== t_books
+> A stack of library books waiting to be put back. The top one is “On the Correct Length of Verses”.
+== boatland
+@if job_lotte -> lotte_done
+> A row of supper boats, each with a lamp in the bow.
+== plates
+@if job_plates -> plates_done
+> Tall narrow houses, all painted a different blue. Every window faces the island.
+== t_vmer
+Lake trader=mer: Lake iron, lake coats, and a spoon that floats. I don’t know why you’d want one. Nobody’s ever brought one back.

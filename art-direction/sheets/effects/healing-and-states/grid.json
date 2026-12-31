@@ -1,0 +1,270 @@
+{
+ "name": "Healing and states",
+ "cell": [
+  240,
+  135
+ ],
+ "anchor": [
+  120,
+  108
+ ],
+ "anchor_is": "the floor under the figure, or for the marks and the flask the middle of the drawing",
+ "unit": "times in 1/60 second",
+ "faces": "right",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Healing on one",
+   "times": "4 4 4 4 4 5 6",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Green motes wind up round the body. Anchor on the floor",
+   "frames": [
+    "01_healing_on_one_1.png",
+    "01_healing_on_one_2.png",
+    "01_healing_on_one_3.png",
+    "01_healing_on_one_4.png",
+    "01_healing_on_one_5.png",
+    "01_healing_on_one_6.png",
+    "01_healing_on_one_7.png"
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Healing on all, ring on the floor",
+   "times": "3 4 4 4 4 5 5",
+   "loop": false,
+   "layer": "ground",
+   "blend": "normal",
+   "use": "Spreads under the party. Then play the one-body row on each of them",
+   "frames": [
+    "02_healing_on_all_ring_on_the_floor_1.png",
+    "02_healing_on_all_ring_on_the_floor_2.png",
+    "02_healing_on_all_ring_on_the_floor_3.png",
+    "02_healing_on_all_ring_on_the_floor_4.png",
+    "02_healing_on_all_ring_on_the_floor_5.png",
+    "02_healing_on_all_ring_on_the_floor_6.png",
+    "02_healing_on_all_ring_on_the_floor_7.png"
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Getting up again",
+   "times": "4 4 3 4 4 5 5 8",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Play on the fallen one, then stand them up on the fourth drawing. Anchor on the floor",
+   "frames": [
+    "03_getting_up_again_1.png",
+    "03_getting_up_again_2.png",
+    "03_getting_up_again_3.png",
+    "03_getting_up_again_4.png",
+    "03_getting_up_again_5.png",
+    "03_getting_up_again_6.png",
+    "03_getting_up_again_7.png",
+    "03_getting_up_again_8.png"
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Item used",
+   "times": "4 5 5 4 4 8",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "A flask pops over the head of whoever uses it. Anchor at that spot",
+   "frames": [
+    "04_item_used_1.png",
+    "04_item_used_2.png",
+    "04_item_used_3.png",
+    "04_item_used_4.png",
+    "04_item_used_5.png",
+    "04_item_used_6.png"
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Burning",
+   "times": "5 5 5 5",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Over the head of anyone on fire",
+   "frames": [
+    "05_burning_1.png",
+    "05_burning_2.png",
+    "05_burning_3.png",
+    "05_burning_4.png"
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Slowed",
+   "times": "9 9 9 9",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Weighed down",
+   "frames": [
+    "06_slowed_1.png",
+    "06_slowed_2.png",
+    "06_slowed_3.png",
+    "06_slowed_4.png"
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Shaken",
+   "times": "4 4 4 4",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Trembling and sweating",
+   "frames": [
+    "07_shaken_1.png",
+    "07_shaken_2.png",
+    "07_shaken_3.png",
+    "07_shaken_4.png"
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Skipping",
+   "times": "8 4 4 8",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Time stutters on this one",
+   "frames": [
+    "08_skipping_1.png",
+    "08_skipping_2.png",
+    "08_skipping_3.png",
+    "08_skipping_4.png"
+   ]
+  },
+  {
+   "row": 8,
+   "name": "Quiet",
+   "times": "6 4 4 16",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Cannot call out moves. The stroke falls across the words",
+   "frames": [
+    "09_quiet_1.png",
+    "09_quiet_2.png",
+    "09_quiet_3.png",
+    "09_quiet_4.png"
+   ]
+  },
+  {
+   "row": 9,
+   "name": "Dizzy",
+   "times": "5 5 5 5 5 5",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Stars round the head",
+   "frames": [
+    "10_dizzy_1.png",
+    "10_dizzy_2.png",
+    "10_dizzy_3.png",
+    "10_dizzy_4.png",
+    "10_dizzy_5.png",
+    "10_dizzy_6.png"
+   ]
+  },
+  {
+   "row": 10,
+   "name": "Poisoned",
+   "times": "8 8 8 8",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Sour bubbles rise",
+   "frames": [
+    "11_poisoned_1.png",
+    "11_poisoned_2.png",
+    "11_poisoned_3.png",
+    "11_poisoned_4.png"
+   ]
+  },
+  {
+   "row": 11,
+   "name": "Asleep",
+   "times": "10 10 10 10",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "A small moon and drifting glints",
+   "frames": [
+    "12_asleep_1.png",
+    "12_asleep_2.png",
+    "12_asleep_3.png",
+    "12_asleep_4.png"
+   ]
+  },
+  {
+   "row": 12,
+   "name": "Attack up",
+   "times": "7 7 7 7",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Raised attack",
+   "frames": [
+    "13_attack_up_1.png",
+    "13_attack_up_2.png",
+    "13_attack_up_3.png",
+    "13_attack_up_4.png"
+   ]
+  },
+  {
+   "row": 13,
+   "name": "Guard up",
+   "times": "7 7 7 7",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Raised guard",
+   "frames": [
+    "14_guard_up_1.png",
+    "14_guard_up_2.png",
+    "14_guard_up_3.png",
+    "14_guard_up_4.png"
+   ]
+  },
+  {
+   "row": 14,
+   "name": "Attack down",
+   "times": "7 7 7 7",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Lowered attack",
+   "frames": [
+    "15_attack_down_1.png",
+    "15_attack_down_2.png",
+    "15_attack_down_3.png",
+    "15_attack_down_4.png"
+   ]
+  },
+  {
+   "row": 15,
+   "name": "Guard down",
+   "times": "7 7 7 7",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Lowered guard",
+   "frames": [
+    "16_guard_down_1.png",
+    "16_guard_down_2.png",
+    "16_guard_down_3.png",
+    "16_guard_down_4.png"
+   ]
+  }
+ ]
+}

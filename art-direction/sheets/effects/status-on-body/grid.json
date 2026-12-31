@@ -1,0 +1,352 @@
+{
+ "name": "States on the body",
+ "cell": [
+  141,
+  116
+ ],
+ "anchor": [
+  68,
+  105
+ ],
+ "anchor_is": "the floor under the figure",
+ "unit": "times in 1/60 second",
+ "faces": "right",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Burning",
+   "times": "5 5 5 5",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Flames catch on coat and boots",
+   "frames": [
+    "01_burning_1.png",
+    "01_burning_2.png",
+    "01_burning_3.png",
+    "01_burning_4.png"
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Poisoned",
+   "times": "7 7 7 7 7 7",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Sour bubbles and drips",
+   "frames": [
+    "02_poisoned_1.png",
+    "02_poisoned_2.png",
+    "02_poisoned_3.png",
+    "02_poisoned_4.png",
+    "02_poisoned_5.png",
+    "02_poisoned_6.png"
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Freezing over",
+   "times": "3 3 3 4 4",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Crystals climb from the boots. Stop the figure on the third drawing",
+   "frames": [
+    "03_freezing_over_1.png",
+    "03_freezing_over_2.png",
+    "03_freezing_over_3.png",
+    "03_freezing_over_4.png",
+    "03_freezing_over_5.png"
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Frozen",
+   "times": "14 14 14",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Held. The figure shows between the crystals",
+   "frames": [
+    "04_frozen_1.png",
+    "04_frozen_2.png",
+    "04_frozen_3.png"
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Ice breaks",
+   "times": "2 3 3 4 5",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Free again",
+   "frames": [
+    "05_ice_breaks_1.png",
+    "05_ice_breaks_2.png",
+    "05_ice_breaks_3.png",
+    "05_ice_breaks_4.png",
+    "05_ice_breaks_5.png"
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Shocked",
+   "times": "4 4 4 4",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Sparks crawl over the body. It cannot act",
+   "frames": [
+    "06_shocked_1.png",
+    "06_shocked_2.png",
+    "06_shocked_3.png",
+    "06_shocked_4.png"
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Turning to stone",
+   "times": "4 4 4 4 6",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Stone crust builds from the feet up. Hold the last one while it lasts",
+   "frames": [
+    "07_turning_to_stone_1.png",
+    "07_turning_to_stone_2.png",
+    "07_turning_to_stone_3.png",
+    "07_turning_to_stone_4.png",
+    "07_turning_to_stone_5.png"
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Stone falls away",
+   "times": "2 3 3 4 6",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Cured",
+   "frames": [
+    "08_stone_falls_away_1.png",
+    "08_stone_falls_away_2.png",
+    "08_stone_falls_away_3.png",
+    "08_stone_falls_away_4.png",
+    "08_stone_falls_away_5.png"
+   ]
+  },
+  {
+   "row": 8,
+   "name": "Blinded",
+   "times": "8 8 8 8",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "A blot over the eyes. Anchor on the eyes",
+   "frames": [
+    "09_blinded_1.png",
+    "09_blinded_2.png",
+    "09_blinded_3.png",
+    "09_blinded_4.png"
+   ]
+  },
+  {
+   "row": 9,
+   "name": "Cursed",
+   "times": "7 7 7 7 7 7",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Black threads wind up the body",
+   "frames": [
+    "10_cursed_1.png",
+    "10_cursed_2.png",
+    "10_cursed_3.png",
+    "10_cursed_4.png",
+    "10_cursed_5.png",
+    "10_cursed_6.png"
+   ]
+  },
+  {
+   "row": 10,
+   "name": "Hastened",
+   "times": "4 4 4 4",
+   "loop": true,
+   "layer": "behind",
+   "blend": "normal",
+   "use": "Strokes stream off the back. Draw behind the figure",
+   "frames": [
+    "11_hastened_1.png",
+    "11_hastened_2.png",
+    "11_hastened_3.png",
+    "11_hastened_4.png"
+   ]
+  },
+  {
+   "row": 11,
+   "name": "Dragged down",
+   "times": "9 9 9 9",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Slowed: iron weights drag at the ankles",
+   "frames": [
+    "12_dragged_down_1.png",
+    "12_dragged_down_2.png",
+    "12_dragged_down_3.png",
+    "12_dragged_down_4.png"
+   ]
+  },
+  {
+   "row": 12,
+   "name": "Mending",
+   "times": "8 8 8 8 8 8",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Health returns a little at a time",
+   "frames": [
+    "13_mending_1.png",
+    "13_mending_2.png",
+    "13_mending_3.png",
+    "13_mending_4.png",
+    "13_mending_5.png",
+    "13_mending_6.png"
+   ]
+  },
+  {
+   "row": 13,
+   "name": "Strength raised",
+   "times": "6 6 6 6 6 6",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Attack aura: arrows rise round the legs",
+   "frames": [
+    "14_strength_raised_1.png",
+    "14_strength_raised_2.png",
+    "14_strength_raised_3.png",
+    "14_strength_raised_4.png",
+    "14_strength_raised_5.png",
+    "14_strength_raised_6.png"
+   ]
+  },
+  {
+   "row": 14,
+   "name": "Spirit raised",
+   "times": "6 6 6 6 6 6",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Spells hit harder",
+   "frames": [
+    "15_spirit_raised_1.png",
+    "15_spirit_raised_2.png",
+    "15_spirit_raised_3.png",
+    "15_spirit_raised_4.png",
+    "15_spirit_raised_5.png",
+    "15_spirit_raised_6.png"
+   ]
+  },
+  {
+   "row": 15,
+   "name": "Guard raised, far side",
+   "times": "6 6 6 6 6 6",
+   "loop": true,
+   "layer": "behind",
+   "blend": "normal",
+   "use": "With the near side, plates circle the waist",
+   "frames": [
+    "16_guard_raised_far_side_1.png",
+    "16_guard_raised_far_side_2.png",
+    "16_guard_raised_far_side_3.png",
+    "16_guard_raised_far_side_4.png",
+    "16_guard_raised_far_side_5.png",
+    "16_guard_raised_far_side_6.png"
+   ]
+  },
+  {
+   "row": 16,
+   "name": "Guard raised, near side",
+   "times": "6 6 6 6 6 6",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Defence up",
+   "frames": [
+    "17_guard_raised_near_side_1.png",
+    "17_guard_raised_near_side_2.png",
+    "17_guard_raised_near_side_3.png",
+    "17_guard_raised_near_side_4.png",
+    "17_guard_raised_near_side_5.png",
+    "17_guard_raised_near_side_6.png"
+   ]
+  },
+  {
+   "row": 17,
+   "name": "Barrier",
+   "times": "8 8 8 8",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Panes stand in front. A shine runs up them",
+   "frames": [
+    "18_barrier_1.png",
+    "18_barrier_2.png",
+    "18_barrier_3.png",
+    "18_barrier_4.png"
+   ]
+  },
+  {
+   "row": 18,
+   "name": "Barrier takes a blow",
+   "times": "2 3 4 5 6",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "The panes flex and shine",
+   "frames": [
+    "19_barrier_takes_a_blow_1.png",
+    "19_barrier_takes_a_blow_2.png",
+    "19_barrier_takes_a_blow_3.png",
+    "19_barrier_takes_a_blow_4.png",
+    "19_barrier_takes_a_blow_5.png"
+   ]
+  },
+  {
+   "row": 19,
+   "name": "Mirror ward",
+   "times": "8 8 8 8",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Sends a spell back. Two shards circle",
+   "frames": [
+    "20_mirror_ward_1.png",
+    "20_mirror_ward_2.png",
+    "20_mirror_ward_3.png",
+    "20_mirror_ward_4.png"
+   ]
+  },
+  {
+   "row": 20,
+   "name": "Cleansed",
+   "times": "3 3 3 4 4 5 6",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Water winds up the body and throws the bad state off",
+   "frames": [
+    "21_cleansed_1.png",
+    "21_cleansed_2.png",
+    "21_cleansed_3.png",
+    "21_cleansed_4.png",
+    "21_cleansed_5.png",
+    "21_cleansed_6.png",
+    "21_cleansed_7.png"
+   ]
+  }
+ ]
+}

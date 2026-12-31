@@ -1,0 +1,137 @@
+{
+ "name": "Marsh Romp",
+ "cell": [
+  272,
+  200
+ ],
+ "ground_point": [
+  142,
+  20
+ ],
+ "faces": "left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Idle",
+   "detail": "a wobbling heap, always watching",
+   "frames": [
+    "01_idle_1.png",
+    "01_idle_2.png",
+    "01_idle_3.png",
+    "01_idle_4.png"
+   ],
+   "times": "14 10 14 10"
+  },
+  {
+   "row": 1,
+   "name": "Raft",
+   "detail": "rests on its back, holding paws",
+   "frames": [
+    "02_raft_1.png",
+    "02_raft_2.png"
+   ],
+   "times": "26 26"
+  },
+  {
+   "row": 2,
+   "name": "Run",
+   "detail": "bounding in a line",
+   "frames": [
+    "03_run_1.png",
+    "03_run_2.png",
+    "03_run_3.png",
+    "03_run_4.png"
+   ],
+   "times": "6 6 6 6"
+  },
+  {
+   "row": 3,
+   "name": "Warning 1",
+   "detail": "the big one grabs the others",
+   "frames": [
+    "04_warning_1_1.png",
+    "04_warning_1_2.png",
+    "04_warning_1_3.png"
+   ],
+   "times": "10 8 14"
+  },
+  {
+   "row": 4,
+   "name": "Attack 1",
+   "detail": "swings them like a flail",
+   "frames": [
+    "05_attack_1_1.png",
+    "05_attack_1_2.png",
+    "05_attack_1_3.png",
+    "05_attack_1_4.png"
+   ],
+   "times": "4 6 14 12"
+  },
+  {
+   "row": 5,
+   "name": "Warning 2",
+   "detail": "up on each other's shoulders",
+   "frames": [
+    "06_warning_2_1.png",
+    "06_warning_2_2.png",
+    "06_warning_2_3.png"
+   ],
+   "times": "10 10 14"
+  },
+  {
+   "row": 6,
+   "name": "Attack 2",
+   "detail": "falls over on purpose",
+   "frames": [
+    "07_attack_2_1.png",
+    "07_attack_2_2.png",
+    "07_attack_2_3.png",
+    "07_attack_2_4.png"
+   ],
+   "times": "6 4 18 12"
+  },
+  {
+   "row": 7,
+   "name": "Hit",
+   "detail": "",
+   "frames": [
+    "08_hit_1.png"
+   ],
+   "times": "28"
+  },
+  {
+   "row": 8,
+   "name": "Held in time",
+   "detail": "",
+   "frames": [
+    "09_held_in_time_1.png"
+   ],
+   "times": "hold"
+  },
+  {
+   "row": 9,
+   "name": "Staggered",
+   "detail": "",
+   "frames": [
+    "10_staggered_1.png",
+    "10_staggered_2.png"
+   ],
+   "times": "14 14"
+  },
+  {
+   "row": 10,
+   "name": "Defeated",
+   "detail": "the small ones hide behind the big one",
+   "frames": [
+    "11_defeated_1.png",
+    "11_defeated_2.png",
+    "11_defeated_3.png"
+   ],
+   "times": "8 10 hold"
+  }
+ ],
+ "title": "Marsh Romp",
+ "sub": "Swamp foe. Three otters who fight as one. # drawings.",
+ "spoiler": null
+}

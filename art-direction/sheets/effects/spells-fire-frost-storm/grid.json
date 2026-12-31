@@ -1,0 +1,173 @@
+{
+ "name": "Spells: fire, frost and storm",
+ "cell": [
+  267,
+  205
+ ],
+ "anchor": [
+  130,
+  185
+ ],
+ "anchor_is": "the head of a flying spell, or the floor under the target",
+ "unit": "times in 1/60 second",
+ "faces": "right",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Ember, in flight",
+   "times": "3 3 3 3",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Small fire spell. Flies right. When it lands play Fire bursts",
+   "frames": [
+    "01_ember_in_flight_1.png",
+    "01_ember_in_flight_2.png",
+    "01_ember_in_flight_3.png",
+    "01_ember_in_flight_4.png"
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Flame column",
+   "times": "4 3 4 5 5 4 5 6",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Middle fire spell, on one foe. Anchor on the floor under it",
+   "frames": [
+    "02_flame_column_1.png",
+    "02_flame_column_2.png",
+    "02_flame_column_3.png",
+    "02_flame_column_4.png",
+    "02_flame_column_5.png",
+    "02_flame_column_6.png",
+    "02_flame_column_7.png",
+    "02_flame_column_8.png"
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Wildfire",
+   "times": "3 3 4 4 4 4 5 6",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Great fire spell. Sweeps along the Battle Line. Anchor on the floor in the middle of the foes",
+   "frames": [
+    "03_wildfire_1.png",
+    "03_wildfire_2.png",
+    "03_wildfire_3.png",
+    "03_wildfire_4.png",
+    "03_wildfire_5.png",
+    "03_wildfire_6.png",
+    "03_wildfire_7.png",
+    "03_wildfire_8.png"
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Ice nail, in flight",
+   "times": "3 3 3 3",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Small frost spell. Flies right",
+   "frames": [
+    "04_ice_nail_in_flight_1.png",
+    "04_ice_nail_in_flight_2.png",
+    "04_ice_nail_in_flight_3.png",
+    "04_ice_nail_in_flight_4.png"
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Ice spikes",
+   "times": "3 3 4 6 8 8 3 5",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Middle frost spell. Anchor on the floor under the foe",
+   "frames": [
+    "05_ice_spikes_1.png",
+    "05_ice_spikes_2.png",
+    "05_ice_spikes_3.png",
+    "05_ice_spikes_4.png",
+    "05_ice_spikes_5.png",
+    "05_ice_spikes_6.png",
+    "05_ice_spikes_7.png",
+    "05_ice_spikes_8.png"
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Hard winter",
+   "times": "3 3 4 5 8 8 4 6",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Great frost spell, on the whole foe side",
+   "frames": [
+    "06_hard_winter_1.png",
+    "06_hard_winter_2.png",
+    "06_hard_winter_3.png",
+    "06_hard_winter_4.png",
+    "06_hard_winter_5.png",
+    "06_hard_winter_6.png",
+    "06_hard_winter_7.png",
+    "06_hard_winter_8.png"
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Spark ball, in flight",
+   "times": "3 3 3 3",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Small storm spell. Flies right",
+   "frames": [
+    "07_spark_ball_in_flight_1.png",
+    "07_spark_ball_in_flight_2.png",
+    "07_spark_ball_in_flight_3.png",
+    "07_spark_ball_in_flight_4.png"
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Chain spark",
+   "times": "3 3 4 4 3 4",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Middle storm spell. Leaps foe to foe. Anchor on the floor in the middle",
+   "frames": [
+    "08_chain_spark_1.png",
+    "08_chain_spark_2.png",
+    "08_chain_spark_3.png",
+    "08_chain_spark_4.png",
+    "08_chain_spark_5.png",
+    "08_chain_spark_6.png"
+   ]
+  },
+  {
+   "row": 8,
+   "name": "Tempest",
+   "times": "5 5 3 4 3 3 4 7",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Great storm spell. Cloud first, then bolts along the foe side",
+   "frames": [
+    "09_tempest_1.png",
+    "09_tempest_2.png",
+    "09_tempest_3.png",
+    "09_tempest_4.png",
+    "09_tempest_5.png",
+    "09_tempest_6.png",
+    "09_tempest_7.png",
+    "09_tempest_8.png"
+   ]
+  }
+ ]
+}

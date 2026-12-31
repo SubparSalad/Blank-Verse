@@ -1,0 +1,326 @@
+{
+ "name": "House door",
+ "what": "the lamp burns when you can go in",
+ "cell": [
+  97,
+  116
+ ],
+ "ground_point": [
+  51,
+  96
+ ],
+ "solid": [
+  52,
+  16
+ ],
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Shut",
+   "frames": 4,
+   "times": "22 16 22 16",
+   "lights": [
+    [
+     [
+      87,
+      38,
+      "ffb450",
+      60
+     ],
+     [
+      87,
+      40,
+      "ffb450",
+      70
+     ]
+    ],
+    [
+     [
+      88,
+      38,
+      "ffb450",
+      60
+     ],
+     [
+      87,
+      40,
+      "ffb450",
+      70
+     ]
+    ],
+    [
+     [
+      87,
+      38,
+      "ffb450",
+      60
+     ],
+     [
+      87,
+      40,
+      "ffb450",
+      70
+     ]
+    ],
+    [
+     [
+      86,
+      38,
+      "ffb450",
+      60
+     ],
+     [
+      87,
+      40,
+      "ffb450",
+      70
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Locked",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Rattles",
+   "frames": 4,
+   "times": "4 4 4 12",
+   "lights": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Opening",
+   "frames": 5,
+   "times": "7 5 5 6 held",
+   "lights": [
+    [
+     [
+      88,
+      38,
+      "ffb450",
+      60
+     ],
+     [
+      87,
+      40,
+      "ffb450",
+      70
+     ]
+    ],
+    [
+     [
+      85,
+      38,
+      "ffb450",
+      60
+     ],
+     [
+      87,
+      40,
+      "ffb450",
+      70
+     ]
+    ],
+    [
+     [
+      89,
+      38,
+      "ffb450",
+      60
+     ],
+     [
+      87,
+      40,
+      "ffb450",
+      70
+     ]
+    ],
+    [
+     [
+      86,
+      38,
+      "ffb450",
+      60
+     ],
+     [
+      87,
+      40,
+      "ffb450",
+      70
+     ]
+    ],
+    [
+     [
+      87,
+      38,
+      "ffb450",
+      60
+     ],
+     [
+      87,
+      40,
+      "ffb450",
+      70
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Open",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      87,
+      38,
+      "ffb450",
+      60
+     ],
+     [
+      87,
+      40,
+      "ffb450",
+      70
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Boarded up",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Boards come down",
+   "frames": 4,
+   "times": "6 5 6 held",
+   "lights": [
+    [],
+    [],
+    [],
+    [
+     [
+      87,
+      38,
+      "ffb450",
+      60
+     ],
+     [
+      87,
+      40,
+      "ffb450",
+      70
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Shut, turned left",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      78,
+      44,
+      "ffb450",
+      60
+     ],
+     [
+      77,
+      47,
+      "ffb450",
+      70
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 8,
+   "name": "Open, turned left",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      78,
+      44,
+      "ffb450",
+      60
+     ],
+     [
+      77,
+      47,
+      "ffb450",
+      70
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 9,
+   "name": "Shut, turned right",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      85,
+      31,
+      "ffb450",
+      60
+     ],
+     [
+      86,
+      34,
+      "ffb450",
+      70
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 10,
+   "name": "Open, turned right",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      85,
+      31,
+      "ffb450",
+      60
+     ],
+     [
+      86,
+      34,
+      "ffb450",
+      70
+     ]
+    ]
+   ]
+  }
+ ]
+}

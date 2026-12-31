@@ -1,0 +1,175 @@
+{
+ "name": "Button Crab",
+ "cell": [
+  76,
+  60
+ ],
+ "foot": [
+  38,
+  44
+ ],
+ "faces": "right; mirror for left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Stand down",
+   "frames": 3,
+   "times": "40 6 14",
+   "files": [
+    "01_stand_down_1.png",
+    "01_stand_down_2.png",
+    "01_stand_down_3.png"
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Stand side",
+   "frames": 2,
+   "times": "40 14",
+   "files": [
+    "02_stand_side_1.png",
+    "02_stand_side_2.png"
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Stand up",
+   "frames": 2,
+   "times": "40 14",
+   "files": [
+    "03_stand_up_1.png",
+    "03_stand_up_2.png"
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Scuttles sideways, facing us",
+   "frames": 4,
+   "times": "4 4 4 4",
+   "files": [
+    "04_scuttles_sideways_facing_us_1.png",
+    "04_scuttles_sideways_facing_us_2.png",
+    "04_scuttles_sideways_facing_us_3.png",
+    "04_scuttles_sideways_facing_us_4.png"
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Scuttles sideways, facing away",
+   "frames": 4,
+   "times": "4 4 4 4",
+   "files": [
+    "05_scuttles_sideways_facing_away_1.png",
+    "05_scuttles_sideways_facing_away_2.png",
+    "05_scuttles_sideways_facing_away_3.png",
+    "05_scuttles_sideways_facing_away_4.png"
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Scuttles down and up the beach",
+   "frames": 4,
+   "times": "4 4 4 4",
+   "files": [
+    "06_scuttles_down_and_up_the_beach_1.png",
+    "06_scuttles_down_and_up_the_beach_2.png",
+    "06_scuttles_down_and_up_the_beach_3.png",
+    "06_scuttles_down_and_up_the_beach_4.png"
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Waves its good claw",
+   "frames": 4,
+   "times": "8 8 8 8",
+   "files": [
+    "07_waves_its_good_claw_1.png",
+    "07_waves_its_good_claw_2.png",
+    "07_waves_its_good_claw_3.png",
+    "07_waves_its_good_claw_4.png"
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Notices you",
+   "frames": 2,
+   "times": "8 8",
+   "files": [
+    "08_notices_you_1.png",
+    "08_notices_you_2.png"
+   ]
+  },
+  {
+   "row": 8,
+   "name": "Backs away",
+   "frames": 2,
+   "times": "5 5",
+   "files": [
+    "09_backs_away_1.png",
+    "09_backs_away_2.png"
+   ]
+  },
+  {
+   "row": 9,
+   "name": "Eats",
+   "frames": 2,
+   "times": "9 9",
+   "files": [
+    "10_eats_1.png",
+    "10_eats_2.png"
+   ]
+  },
+  {
+   "row": 10,
+   "name": "Digs itself in",
+   "frames": 3,
+   "times": "7 7 9",
+   "files": [
+    "11_digs_itself_in_1.png",
+    "11_digs_itself_in_2.png",
+    "11_digs_itself_in_3.png"
+   ]
+  },
+  {
+   "row": 11,
+   "name": "Peeks out of the sand",
+   "frames": 2,
+   "times": "50 8",
+   "files": [
+    "12_peeks_out_of_the_sand_1.png",
+    "12_peeks_out_of_the_sand_2.png"
+   ]
+  },
+  {
+   "row": 12,
+   "name": "Rolled on its back",
+   "frames": 3,
+   "times": "7 7 7",
+   "files": [
+    "13_rolled_on_its_back_1.png",
+    "13_rolled_on_its_back_2.png",
+    "13_rolled_on_its_back_3.png"
+   ]
+  },
+  {
+   "row": 13,
+   "name": "Tucks in to sleep",
+   "frames": 2,
+   "times": "50 50",
+   "files": [
+    "14_tucks_in_to_sleep_1.png",
+    "14_tucks_in_to_sleep_2.png"
+   ]
+  },
+  {
+   "row": 14,
+   "name": "Held in time",
+   "frames": 1,
+   "times": "hold",
+   "files": [
+    "15_held_in_time_1.png"
+   ]
+  }
+ ]
+}

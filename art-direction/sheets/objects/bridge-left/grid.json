@@ -1,0 +1,179 @@
+{
+ "name": "Drawbridge, hinged on the left",
+ "what": "the far end comes down to you",
+ "cell": [
+  132,
+  106
+ ],
+ "ground_point": [
+  72,
+  95
+ ],
+ "solid": null,
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Up",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      7,
+      49,
+      "ffb450",
+      52
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Let down",
+   "frames": 7,
+   "times": "8 7 6 5 6 6 held",
+   "lights": [
+    [
+     [
+      7,
+      49,
+      "ffb450",
+      52
+     ]
+    ],
+    [
+     [
+      7,
+      49,
+      "ffb450",
+      52
+     ]
+    ],
+    [
+     [
+      7,
+      49,
+      "ffb450",
+      52
+     ]
+    ],
+    [
+     [
+      7,
+      49,
+      "ffb450",
+      52
+     ]
+    ],
+    [
+     [
+      7,
+      49,
+      "ffb450",
+      52
+     ]
+    ],
+    [
+     [
+      7,
+      49,
+      "ffb450",
+      52
+     ]
+    ],
+    [
+     [
+      7,
+      49,
+      "ffb450",
+      52
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Down",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      7,
+      49,
+      "ffb450",
+      52
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Hauled up",
+   "frames": 6,
+   "times": "8 8 8 8 8 held",
+   "lights": [
+    [
+     [
+      7,
+      49,
+      "ffb450",
+      52
+     ]
+    ],
+    [
+     [
+      7,
+      49,
+      "ffb450",
+      52
+     ]
+    ],
+    [
+     [
+      7,
+      49,
+      "ffb450",
+      52
+     ]
+    ],
+    [
+     [
+      7,
+      49,
+      "ffb450",
+      52
+     ]
+    ],
+    [
+     [
+      7,
+      49,
+      "ffb450",
+      52
+     ]
+    ],
+    [
+     [
+      7,
+      49,
+      "ffb450",
+      52
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Stuck halfway",
+   "frames": 3,
+   "times": "5 5 24",
+   "lights": [
+    [],
+    [],
+    []
+   ]
+  }
+ ]
+}

@@ -1,0 +1,171 @@
+{
+ "name": "Reed Frog",
+ "cell": [
+  64,
+  56
+ ],
+ "foot": [
+  32,
+  42
+ ],
+ "faces": "right; mirror for left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Sit down",
+   "frames": 3,
+   "times": "50 6 12",
+   "files": [
+    "01_sit_down_1.png",
+    "01_sit_down_2.png",
+    "01_sit_down_3.png"
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Sit side",
+   "frames": 3,
+   "times": "50 6 12",
+   "files": [
+    "02_sit_side_1.png",
+    "02_sit_side_2.png",
+    "02_sit_side_3.png"
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Sit up",
+   "frames": 2,
+   "times": "50 14",
+   "files": [
+    "03_sit_up_1.png",
+    "03_sit_up_2.png"
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Hops down",
+   "frames": 3,
+   "times": "5 7 6",
+   "files": [
+    "04_hops_down_1.png",
+    "04_hops_down_2.png",
+    "04_hops_down_3.png"
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Hops side",
+   "frames": 3,
+   "times": "5 7 6",
+   "files": [
+    "05_hops_side_1.png",
+    "05_hops_side_2.png",
+    "05_hops_side_3.png"
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Hops up",
+   "frames": 3,
+   "times": "5 7 6",
+   "files": [
+    "06_hops_up_1.png",
+    "06_hops_up_2.png",
+    "06_hops_up_3.png"
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Croaks",
+   "frames": 3,
+   "times": "6 16 6",
+   "files": [
+    "07_croaks_1.png",
+    "07_croaks_2.png",
+    "07_croaks_3.png"
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Snaps at a fly",
+   "frames": 3,
+   "times": "16 5 14",
+   "files": [
+    "08_snaps_at_a_fly_1.png",
+    "08_snaps_at_a_fly_2.png",
+    "08_snaps_at_a_fly_3.png"
+   ]
+  },
+  {
+   "row": 8,
+   "name": "Notices you",
+   "frames": 1,
+   "times": "30",
+   "files": [
+    "09_notices_you_1.png"
+   ]
+  },
+  {
+   "row": 9,
+   "name": "Dives in",
+   "frames": 3,
+   "times": "6 5 5",
+   "files": [
+    "10_dives_in_1.png",
+    "10_dives_in_2.png",
+    "10_dives_in_3.png"
+   ]
+  },
+  {
+   "row": 10,
+   "name": "Eyes above the water",
+   "frames": 2,
+   "times": "60 8",
+   "files": [
+    "11_eyes_above_the_water_1.png",
+    "11_eyes_above_the_water_2.png"
+   ]
+  },
+  {
+   "row": 11,
+   "name": "Swims",
+   "frames": 2,
+   "times": "10 14",
+   "files": [
+    "12_swims_1.png",
+    "12_swims_2.png"
+   ]
+  },
+  {
+   "row": 12,
+   "name": "Clings to a reed",
+   "frames": 2,
+   "times": "50 50",
+   "files": [
+    "13_clings_to_a_reed_1.png",
+    "13_clings_to_a_reed_2.png"
+   ]
+  },
+  {
+   "row": 13,
+   "name": "Sleep",
+   "frames": 2,
+   "times": "50 50",
+   "files": [
+    "14_sleep_1.png",
+    "14_sleep_2.png"
+   ]
+  },
+  {
+   "row": 14,
+   "name": "Held in time",
+   "frames": 1,
+   "times": "hold",
+   "files": [
+    "15_held_in_time_1.png"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "name": "Late Boarder",
+ "cell": [
+  236,
+  168
+ ],
+ "ground_point": [
+  138,
+  20
+ ],
+ "faces": "left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Idle",
+   "detail": "",
+   "frames": [
+    "01_idle_1.png",
+    "01_idle_2.png",
+    "01_idle_3.png",
+    "01_idle_4.png"
+   ],
+   "times": "13 13 13 13"
+  },
+  {
+   "row": 1,
+   "name": "Run",
+   "detail": "",
+   "frames": [
+    "02_run_1.png",
+    "02_run_2.png",
+    "02_run_3.png",
+    "02_run_4.png",
+    "02_run_5.png",
+    "02_run_6.png"
+   ],
+   "times": "6 6 6 6 6 6"
+  },
+  {
+   "row": 2,
+   "name": "Entrance",
+   "detail": "wakes out of the amber, shakes his head",
+   "frames": [
+    "03_entrance_1.png",
+    "03_entrance_2.png",
+    "03_entrance_3.png",
+    "03_entrance_4.png"
+   ],
+   "times": "40 10 14 14"
+  },
+  {
+   "row": 3,
+   "name": "Warning 1",
+   "detail": "axe goes over his head",
+   "frames": [
+    "04_warning_1_1.png",
+    "04_warning_1_2.png",
+    "04_warning_1_3.png"
+   ],
+   "times": "6 8 14"
+  },
+  {
+   "row": 4,
+   "name": "Attack 1",
+   "detail": "boarding chop",
+   "frames": [
+    "05_attack_1_1.png",
+    "05_attack_1_2.png",
+    "05_attack_1_3.png",
+    "05_attack_1_4.png"
+   ],
+   "times": "4 16 8 8"
+  },
+  {
+   "row": 5,
+   "name": "Hit",
+   "detail": "high and low",
+   "frames": [
+    "06_hit_1.png",
+    "06_hit_2.png"
+   ],
+   "times": "28 28"
+  },
+  {
+   "row": 6,
+   "name": "Held in time",
+   "detail": "",
+   "frames": [
+    "07_held_in_time_1.png"
+   ],
+   "times": "hold"
+  },
+  {
+   "row": 7,
+   "name": "Staggered",
+   "detail": "",
+   "frames": [
+    "08_staggered_1.png",
+    "08_staggered_2.png"
+   ],
+   "times": "16 16"
+  },
+  {
+   "row": 8,
+   "name": "Defeated",
+   "detail": "gives up, hands where you can see them",
+   "frames": [
+    "09_defeated_1.png",
+    "09_defeated_2.png",
+    "09_defeated_3.png"
+   ],
+   "times": "10 12 hold"
+  }
+ ],
+ "title": "Late Boarder",
+ "sub": "Chapter 2 foe. First pass, free method. # drawings.",
+ "spoiler": null
+}

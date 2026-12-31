@@ -1,0 +1,131 @@
+{
+ "name": "Robber Captain",
+ "cell": [
+  320,
+  230
+ ],
+ "ground_point": [
+  168,
+  22
+ ],
+ "faces": "left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Idle",
+   "detail": "strokes his beard",
+   "frames": [
+    "01_idle_1.png",
+    "01_idle_2.png",
+    "01_idle_3.png",
+    "01_idle_4.png"
+   ],
+   "times": "18 14 14 18"
+  },
+  {
+   "row": 1,
+   "name": "Walk",
+   "detail": "falchion on his shoulder, takings jingling",
+   "frames": [
+    "02_walk_1.png",
+    "02_walk_2.png",
+    "02_walk_3.png",
+    "02_walk_4.png",
+    "02_walk_5.png",
+    "02_walk_6.png"
+   ],
+   "times": "10 10 10 10 10 10"
+  },
+  {
+   "row": 2,
+   "name": "Warning 1",
+   "detail": "heaves the falchion over his head",
+   "frames": [
+    "03_warning_1_1.png",
+    "03_warning_1_2.png",
+    "03_warning_1_3.png"
+   ],
+   "times": "10 12 18"
+  },
+  {
+   "row": 3,
+   "name": "Attack 1",
+   "detail": "chops",
+   "frames": [
+    "04_attack_1_1.png",
+    "04_attack_1_2.png",
+    "04_attack_1_3.png",
+    "04_attack_1_4.png"
+   ],
+   "times": "4 22 14 12"
+  },
+  {
+   "row": 4,
+   "name": "Warning 2",
+   "detail": "unhooks his takings and whirls them",
+   "frames": [
+    "05_warning_2_1.png",
+    "05_warning_2_2.png",
+    "05_warning_2_3.png"
+   ],
+   "times": "10 9 14"
+  },
+  {
+   "row": 5,
+   "name": "Attack 2",
+   "detail": "swings the sack (the spray of coins is an effect)",
+   "frames": [
+    "06_attack_2_1.png",
+    "06_attack_2_2.png",
+    "06_attack_2_3.png",
+    "06_attack_2_4.png"
+   ],
+   "times": "4 8 16 14"
+  },
+  {
+   "row": 6,
+   "name": "Hit",
+   "detail": "high and low",
+   "frames": [
+    "07_hit_1.png",
+    "07_hit_2.png"
+   ],
+   "times": "28 28"
+  },
+  {
+   "row": 7,
+   "name": "Held in time",
+   "detail": "",
+   "frames": [
+    "08_held_in_time_1.png"
+   ],
+   "times": "hold"
+  },
+  {
+   "row": 8,
+   "name": "Staggered",
+   "detail": "out of breath",
+   "frames": [
+    "09_staggered_1.png",
+    "09_staggered_2.png"
+   ],
+   "times": "18 18"
+  },
+  {
+   "row": 9,
+   "name": "Defeated",
+   "detail": "only a poor old man; here, have a coin",
+   "frames": [
+    "10_defeated_1.png",
+    "10_defeated_2.png",
+    "10_defeated_3.png",
+    "10_defeated_4.png"
+   ],
+   "times": "10 18 16 hold"
+  }
+ ],
+ "title": "Robber Captain",
+ "sub": "New foe, fits any story. First pass, free method. # drawings.",
+ "spoiler": null
+}

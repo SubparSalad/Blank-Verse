@@ -1,0 +1,186 @@
+{
+ "name": "Village Dog",
+ "cell": [
+  128,
+  104
+ ],
+ "foot": [
+  62,
+  86
+ ],
+ "coats": [
+  "magpie",
+  "fawn",
+  "smoke"
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Stand down",
+   "frames": 3,
+   "times": "40 40 6"
+  },
+  {
+   "row": 1,
+   "name": "Stand side",
+   "frames": 3,
+   "times": "40 40 6"
+  },
+  {
+   "row": 2,
+   "name": "Stand up",
+   "frames": 2,
+   "times": "40 40"
+  },
+  {
+   "row": 3,
+   "name": "Walk down",
+   "frames": 4,
+   "times": "7 7 7 7"
+  },
+  {
+   "row": 4,
+   "name": "Walk side",
+   "frames": 4,
+   "times": "7 7 7 7"
+  },
+  {
+   "row": 5,
+   "name": "Walk up",
+   "frames": 4,
+   "times": "7 7 7 7"
+  },
+  {
+   "row": 6,
+   "name": "Run",
+   "frames": 5,
+   "times": "5 5 5 5 5"
+  },
+  {
+   "row": 7,
+   "name": "Sits",
+   "frames": 3,
+   "times": "14 14 40"
+  },
+  {
+   "row": 8,
+   "name": "Sits, facing us",
+   "frames": 3,
+   "times": "14 14 50"
+  },
+  {
+   "row": 9,
+   "name": "Barks",
+   "frames": 2,
+   "times": "7 9"
+  },
+  {
+   "row": 10,
+   "name": "Wags its tail",
+   "frames": 3,
+   "times": "5 4 5"
+  },
+  {
+   "row": 11,
+   "name": "Jumps for joy",
+   "frames": 3,
+   "times": "6 12 7"
+  },
+  {
+   "row": 12,
+   "name": "Wants to play",
+   "frames": 2,
+   "times": "8 8"
+  },
+  {
+   "row": 13,
+   "name": "Sniffs along",
+   "frames": 3,
+   "times": "8 8 8"
+  },
+  {
+   "row": 14,
+   "name": "Digs",
+   "frames": 4,
+   "times": "4 4 4 4"
+  },
+  {
+   "row": 15,
+   "name": "Gives a paw",
+   "frames": 3,
+   "times": "8 30 20"
+  },
+  {
+   "row": 16,
+   "name": "Scratches an ear",
+   "frames": 2,
+   "times": "4 4"
+  },
+  {
+   "row": 17,
+   "name": "Shakes itself",
+   "frames": 3,
+   "times": "4 3 4"
+  },
+  {
+   "row": 18,
+   "name": "Howls",
+   "frames": 3,
+   "times": "10 26 26"
+  },
+  {
+   "row": 19,
+   "name": "Brings a stick",
+   "frames": 2,
+   "times": "7 7"
+  },
+  {
+   "row": 20,
+   "name": "Drops it, waits",
+   "frames": 2,
+   "times": "10 40"
+  },
+  {
+   "row": 21,
+   "name": "Eats",
+   "frames": 2,
+   "times": "7 7"
+  },
+  {
+   "row": 22,
+   "name": "Startled",
+   "frames": 2,
+   "times": "5 10"
+  },
+  {
+   "row": 23,
+   "name": "Lies down",
+   "frames": 3,
+   "times": "50 40 30"
+  },
+  {
+   "row": 24,
+   "name": "Chin on its paws",
+   "frames": 3,
+   "times": "60 20 60"
+  },
+  {
+   "row": 25,
+   "name": "Rolls over",
+   "frames": 2,
+   "times": "9 9"
+  },
+  {
+   "row": 26,
+   "name": "Asleep, dreaming",
+   "frames": 3,
+   "times": "50 50 6"
+  },
+  {
+   "row": 27,
+   "name": "Held in time",
+   "frames": 1,
+   "times": "hold"
+  }
+ ]
+}

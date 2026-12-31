@@ -1,0 +1,131 @@
+{
+ "name": "Keg Smuggler",
+ "cell": [
+  340,
+  230
+ ],
+ "ground_point": [
+  178,
+  22
+ ],
+ "faces": "left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Idle",
+   "detail": "keg on her shoulder",
+   "frames": [
+    "01_idle_1.png",
+    "01_idle_2.png",
+    "01_idle_3.png",
+    "01_idle_4.png"
+   ],
+   "times": "18 14 26 16"
+  },
+  {
+   "row": 1,
+   "name": "Walk",
+   "detail": "",
+   "frames": [
+    "02_walk_1.png",
+    "02_walk_2.png",
+    "02_walk_3.png",
+    "02_walk_4.png",
+    "02_walk_5.png",
+    "02_walk_6.png"
+   ],
+   "times": "10 10 10 10 10 10"
+  },
+  {
+   "row": 2,
+   "name": "Warning 1",
+   "detail": "swings the keg back",
+   "frames": [
+    "03_warning_1_1.png",
+    "03_warning_1_2.png",
+    "03_warning_1_3.png"
+   ],
+   "times": "9 10 16"
+  },
+  {
+   "row": 3,
+   "name": "Attack 1",
+   "detail": "swings it through",
+   "frames": [
+    "04_attack_1_1.png",
+    "04_attack_1_2.png",
+    "04_attack_1_3.png",
+    "04_attack_1_4.png"
+   ],
+   "times": "4 18 16 14"
+  },
+  {
+   "row": 4,
+   "name": "Warning 2",
+   "detail": "sets it down and draws it back",
+   "frames": [
+    "05_warning_2_1.png",
+    "05_warning_2_2.png",
+    "05_warning_2_3.png"
+   ],
+   "times": "10 10 18"
+  },
+  {
+   "row": 5,
+   "name": "Attack 2",
+   "detail": "bowls it at you",
+   "frames": [
+    "06_attack_2_1.png",
+    "06_attack_2_2.png",
+    "06_attack_2_3.png",
+    "06_attack_2_4.png"
+   ],
+   "times": "4 10 14 16"
+  },
+  {
+   "row": 6,
+   "name": "Hit",
+   "detail": "high and low",
+   "frames": [
+    "07_hit_1.png",
+    "07_hit_2.png"
+   ],
+   "times": "28 28"
+  },
+  {
+   "row": 7,
+   "name": "Held in time",
+   "detail": "",
+   "frames": [
+    "08_held_in_time_1.png"
+   ],
+   "times": "hold"
+  },
+  {
+   "row": 8,
+   "name": "Staggered",
+   "detail": "out of puff",
+   "frames": [
+    "09_staggered_1.png",
+    "09_staggered_2.png"
+   ],
+   "times": "18 18"
+  },
+  {
+   "row": 9,
+   "name": "Defeated",
+   "detail": "sits on the keg and names a price",
+   "frames": [
+    "10_defeated_1.png",
+    "10_defeated_2.png",
+    "10_defeated_3.png",
+    "10_defeated_4.png"
+   ],
+   "times": "10 18 16 hold"
+  }
+ ],
+ "title": "Keg Smuggler",
+ "sub": "New foe, fits any story. First pass, free method. # drawings.",
+ "spoiler": null
+}

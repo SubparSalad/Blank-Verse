@@ -1,0 +1,148 @@
+{
+ "name": "Cairn Marmot",
+ "cell": [
+  176,
+  152
+ ],
+ "ground_point": [
+  88,
+  18
+ ],
+ "faces": "left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Idle",
+   "detail": "keeps the pile steady",
+   "frames": [
+    "01_idle_1.png",
+    "01_idle_2.png",
+    "01_idle_3.png",
+    "01_idle_4.png"
+   ],
+   "times": "14 14 14 14"
+  },
+  {
+   "row": 1,
+   "name": "Walk",
+   "detail": "",
+   "frames": [
+    "02_walk_1.png",
+    "02_walk_2.png",
+    "02_walk_3.png",
+    "02_walk_4.png"
+   ],
+   "times": "9 9 9 9"
+  },
+  {
+   "row": 2,
+   "name": "Whistle",
+   "detail": "calls down the next slope",
+   "frames": [
+    "03_whistle_1.png",
+    "03_whistle_2.png",
+    "03_whistle_3.png"
+   ],
+   "times": "8 8 26"
+  },
+  {
+   "row": 3,
+   "name": "Warning 1",
+   "detail": "takes the top stone",
+   "frames": [
+    "04_warning_1_1.png",
+    "04_warning_1_2.png",
+    "04_warning_1_3.png"
+   ],
+   "times": "8 8 12"
+  },
+  {
+   "row": 4,
+   "name": "Attack 1",
+   "detail": "throws it (the flying stone is separate)",
+   "frames": [
+    "05_attack_1_1.png",
+    "05_attack_1_2.png",
+    "05_attack_1_3.png"
+   ],
+   "times": "4 18 8"
+  },
+  {
+   "row": 5,
+   "name": "Pick up",
+   "detail": "puts a new stone on top",
+   "frames": [
+    "06_pick_up_1.png",
+    "06_pick_up_2.png",
+    "06_pick_up_3.png"
+   ],
+   "times": "10 8 12"
+  },
+  {
+   "row": 6,
+   "name": "Warning 2",
+   "detail": "hoists the whole pile",
+   "frames": [
+    "07_warning_2_1.png",
+    "07_warning_2_2.png",
+    "07_warning_2_3.png"
+   ],
+   "times": "10 8 14"
+  },
+  {
+   "row": 7,
+   "name": "Attack 2",
+   "detail": "brings it all down",
+   "frames": [
+    "08_attack_2_1.png",
+    "08_attack_2_2.png",
+    "08_attack_2_3.png",
+    "08_attack_2_4.png"
+   ],
+   "times": "4 6 16 10"
+  },
+  {
+   "row": 8,
+   "name": "Hit",
+   "detail": "the pile jumps",
+   "frames": [
+    "09_hit_1.png"
+   ],
+   "times": "28"
+  },
+  {
+   "row": 9,
+   "name": "Held in time",
+   "detail": "",
+   "frames": [
+    "10_held_in_time_1.png"
+   ],
+   "times": "hold"
+  },
+  {
+   "row": 10,
+   "name": "Staggered",
+   "detail": "the pile wobbles",
+   "frames": [
+    "11_staggered_1.png",
+    "11_staggered_2.png"
+   ],
+   "times": "14 14"
+  },
+  {
+   "row": 11,
+   "name": "Defeated",
+   "detail": "the pile falls, and it starts again",
+   "frames": [
+    "12_defeated_1.png",
+    "12_defeated_2.png",
+    "12_defeated_3.png"
+   ],
+   "times": "8 14 hold"
+  }
+ ],
+ "title": "Cairn Marmot",
+ "sub": "Mountain foe. Throws its pile a stone at a time, then all at once. # drawings.",
+ "spoiler": null
+}

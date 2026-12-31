@@ -1,0 +1,114 @@
+{
+ "name": "Hanging lantern",
+ "what": "under a beam; hang it at any height",
+ "cell": [
+  36,
+  56
+ ],
+ "ground_point": [
+  18,
+  97
+ ],
+ "solid": null,
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Out",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Catching",
+   "frames": 4,
+   "times": "5 4 6 held",
+   "lights": [
+    [
+     [
+      18,
+      41,
+      "c0601a",
+      65
+     ]
+    ],
+    [],
+    [
+     [
+      18,
+      41,
+      "c0601a",
+      65
+     ]
+    ],
+    [
+     [
+      18,
+      41,
+      "ffb450",
+      92
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Burning",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      18,
+      41,
+      "ffb450",
+      92
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Swinging",
+   "frames": 4,
+   "times": "14 10 14 10",
+   "lights": [
+    [
+     [
+      18,
+      41,
+      "ffb450",
+      92
+     ]
+    ],
+    [
+     [
+      25,
+      40,
+      "ffb450",
+      92
+     ]
+    ],
+    [
+     [
+      18,
+      41,
+      "ffb450",
+      92
+     ]
+    ],
+    [
+     [
+      11,
+      40,
+      "ffb450",
+      92
+     ]
+    ]
+   ]
+  }
+ ]
+}

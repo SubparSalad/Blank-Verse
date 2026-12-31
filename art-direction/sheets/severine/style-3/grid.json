@@ -1,0 +1,78 @@
+{
+ "cell": [
+  196,
+  152
+ ],
+ "foot": [
+  84,
+  136
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Entrance, a turn of the cape",
+   "frames": 4,
+   "times": "8 8 18 8"
+  },
+  {
+   "row": 1,
+   "name": "Ready, one hand",
+   "frames": 4,
+   "times": "13 13 13 13"
+  },
+  {
+   "row": 2,
+   "name": "Waiting, twirls the spear",
+   "frames": 6,
+   "times": "26 5 5 14 5 5"
+  },
+  {
+   "row": 3,
+   "name": "Run",
+   "frames": 6,
+   "times": "6 6 6 6 6 6"
+  },
+  {
+   "row": 4,
+   "name": "Attack 1, the long lunge",
+   "frames": 5,
+   "times": "6 4 18 4* 6"
+  },
+  {
+   "row": 5,
+   "name": "Attack 2, turns with the cape",
+   "frames": 5,
+   "times": "6 4 16 4* 5"
+  },
+  {
+   "row": 6,
+   "name": "Attack 3, behind her back",
+   "frames": 6,
+   "times": "7 5 4 20 5* 6"
+  },
+  {
+   "row": 7,
+   "name": "Air attack, the dive",
+   "frames": 3,
+   "times": "7 4 16*"
+  },
+  {
+   "row": 8,
+   "name": "The Last Word",
+   "frames": 7,
+   "times": "8 7 7 12 18 24* 6"
+  },
+  {
+   "row": 9,
+   "name": "Guard, and struck",
+   "frames": 2,
+   "times": "held 10"
+  },
+  {
+   "row": 10,
+   "name": "Victory, laughs out loud",
+   "frames": 4,
+   "times": "8 10 10 40"
+  }
+ ]
+}

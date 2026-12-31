@@ -1,0 +1,52 @@
+rate 300
+opt control 2
+skip 1
+begin
+wait 1
+party caz,sev 4
+set st 15
+set ch1plate
+set noaxe 0
+set ch1axe
+set left1
+set ch1arrest
+set ch1lunch
+set ch1hold
+set canhold
+set ch1shin
+set ch1mess
+room loft 2 9
+until 60 free
+go 2.5,9
+until 60 free
+print loft
+ride p1 2 4.5,2.5
+use c1
+until 9 free
+use l1
+until 9 free
+ride p1 0 4.5,7.4
+go 15.5,9
+until 90 free
+use well
+until 20 free
+go 16,5
+until 90 free
+use c2
+until 9 free
+print to knee
+door knee
+go 10,6
+until 400 ch1brask
+until 300 free
+print brask done
+door map
+until 20 onmap
+mapgo milk
+until 20 free
+go 7,6
+until 200 ch>=2
+until 60 free
+print chapter 1 done
+door map
+quit

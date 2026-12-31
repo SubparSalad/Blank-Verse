@@ -1,0 +1,188 @@
+{
+ "name": "Shop door",
+ "what": "a little bell over it jumps when the door knocks it",
+ "cell": [
+  89,
+  125
+ ],
+ "ground_point": [
+  50,
+  106
+ ],
+ "solid": [
+  52,
+  16
+ ],
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Shut",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      50,
+      56,
+      "ffc070",
+      60
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Opening, the bell rings",
+   "frames": 7,
+   "times": "6 5 6 6 6 7 held",
+   "lights": [
+    [
+     [
+      50,
+      56,
+      "ffc070",
+      60
+     ]
+    ],
+    [
+     [
+      50,
+      56,
+      "ffc070",
+      60
+     ]
+    ],
+    [
+     [
+      50,
+      56,
+      "ffc070",
+      60
+     ]
+    ],
+    [
+     [
+      50,
+      56,
+      "ffc070",
+      60
+     ]
+    ],
+    [
+     [
+      50,
+      56,
+      "ffc070",
+      60
+     ]
+    ],
+    [
+     [
+      50,
+      56,
+      "ffc070",
+      60
+     ]
+    ],
+    [
+     [
+      50,
+      56,
+      "ffc070",
+      60
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Open",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      50,
+      56,
+      "ffc070",
+      60
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Shut for the night",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Shut, turned left",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      48,
+      55,
+      "ffc070",
+      60
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Open, turned left",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      48,
+      55,
+      "ffc070",
+      60
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Shut, turned right",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      52,
+      55,
+      "ffc070",
+      60
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Open, turned right",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      52,
+      55,
+      "ffc070",
+      60
+     ]
+    ]
+   ]
+  }
+ ]
+}

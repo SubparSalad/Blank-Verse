@@ -1,0 +1,87 @@
+rate 300
+skip 1
+opt control 2
+new
+set ch 4
+set st 40
+set canhold
+set ch1hold
+set joinzen
+set joinbri
+set joineva
+set r_karst
+set r_east
+set left1
+set ch1axe
+party caz,sev,zen,bri,eva 26
+room strand
+until 20 free
+play home
+until 60 free
+print home
+door gran
+until 90 gomum
+until 60 free
+door strand
+until 20 free
+go 32,7
+until 200 st=41
+until 200 wellknown
+until 60 free
+print well
+room kessel
+until 200 jail_ok
+until 60 free
+print jail
+room solanterre
+until 100 sol4
+until 60 free
+door sinn
+until 200 st=42
+until 60 free
+print zen
+room quiet
+until 100 quietin
+until 60 free
+print quiet
+set quietkey
+go 26,4
+use quiet_door
+until 60 quietopen
+until 20 free
+go 25.6,.6
+until 60 cellsin
+until 350 hushdone
+until 60 free
+print hush
+go 23.6,.5
+until 400 st=45
+until 60 free
+print fifth
+room solanterre
+until 500 st=46
+until 60 free
+print speech
+room emberspan
+until 100 emberin
+until 60 free
+print ember
+go 25.6,7
+until 400 dreydone
+until 400 st=48
+until 60 free
+print drey
+room tarriance
+until 100 lastleave
+until 60 free
+print tarr
+go 35.4,7
+until 60 st=49
+until 60 free
+print amber
+use amber_arrow
+until 20 free
+go 30,11
+until 500 ch>=5
+print chapter 4 done
+quit

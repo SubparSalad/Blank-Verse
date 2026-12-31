@@ -1,0 +1,16 @@
+rate 1
+skip 0
+new
+set noaxe 0
+set st 15
+room underfoot
+wait .6
+shot w_near
+play supper
+wait 4
+tap ok
+wait .4
+tap ok
+wait 3
+shot w_talk
+quit

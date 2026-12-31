@@ -1,0 +1,133 @@
+{
+ "name": "Pig",
+ "cell": [
+  120,
+  88
+ ],
+ "foot": [
+  56,
+  72
+ ],
+ "coats": [
+  "pink",
+  "spotted",
+  "saddle",
+  "muddy"
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Stand down",
+   "frames": 3,
+   "times": "40 40 6"
+  },
+  {
+   "row": 1,
+   "name": "Stand side",
+   "frames": 3,
+   "times": "40 40 6"
+  },
+  {
+   "row": 2,
+   "name": "Stand up",
+   "frames": 2,
+   "times": "40 40"
+  },
+  {
+   "row": 3,
+   "name": "Walk down",
+   "frames": 4,
+   "times": "7 7 7 7"
+  },
+  {
+   "row": 4,
+   "name": "Walk side",
+   "frames": 4,
+   "times": "7 7 7 7"
+  },
+  {
+   "row": 5,
+   "name": "Walk up",
+   "frames": 4,
+   "times": "7 7 7 7"
+  },
+  {
+   "row": 6,
+   "name": "Run",
+   "frames": 5,
+   "times": "5 5 5 5 5"
+  },
+  {
+   "row": 7,
+   "name": "Roots about",
+   "frames": 4,
+   "times": "9 9 9 7"
+  },
+  {
+   "row": 8,
+   "name": "Sniffs the air",
+   "frames": 3,
+   "times": "10 10 24"
+  },
+  {
+   "row": 9,
+   "name": "Squeals",
+   "frames": 3,
+   "times": "5 14 6"
+  },
+  {
+   "row": 10,
+   "name": "Eats, noisily",
+   "frames": 3,
+   "times": "7 7 9"
+  },
+  {
+   "row": 11,
+   "name": "Flaps its ears",
+   "frames": 2,
+   "times": "4 4"
+  },
+  {
+   "row": 12,
+   "name": "Trots, pleased",
+   "frames": 4,
+   "times": "6 5 6 5"
+  },
+  {
+   "row": 13,
+   "name": "Sits",
+   "frames": 3,
+   "times": "50 40 6"
+  },
+  {
+   "row": 14,
+   "name": "Wallows",
+   "frames": 3,
+   "times": "10 10 10"
+  },
+  {
+   "row": 15,
+   "name": "Startled",
+   "frames": 2,
+   "times": "5 10"
+  },
+  {
+   "row": 16,
+   "name": "Lies down",
+   "frames": 3,
+   "times": "50 14 40"
+  },
+  {
+   "row": 17,
+   "name": "Asleep, snoring",
+   "frames": 3,
+   "times": "40 40 10"
+  },
+  {
+   "row": 18,
+   "name": "Held in time",
+   "frames": 1,
+   "times": "hold"
+  }
+ ]
+}

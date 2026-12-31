@@ -1,0 +1,228 @@
+{
+ "name": "Pages and light",
+ "cell": [
+  226,
+  165
+ ],
+ "anchor": [
+  75,
+  97
+ ],
+ "anchor_is": "named in each row’s note",
+ "unit": "times in 1/60 second",
+ "faces": "right",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Page turning over",
+   "times": "4 4 4 4 4 4 4 4",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "One loose page. Move it along any path while it plays",
+   "frames": [
+    "01_page_turning_over_1.png",
+    "01_page_turning_over_2.png",
+    "01_page_turning_over_3.png",
+    "01_page_turning_over_4.png",
+    "01_page_turning_over_5.png",
+    "01_page_turning_over_6.png",
+    "01_page_turning_over_7.png",
+    "01_page_turning_over_8.png"
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Gust of pages",
+   "times": "3 3 3 3 3 3",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Flying right. Anchor at the start of the gust",
+   "frames": [
+    "02_gust_of_pages_1.png",
+    "02_gust_of_pages_2.png",
+    "02_gust_of_pages_3.png",
+    "02_gust_of_pages_4.png",
+    "02_gust_of_pages_5.png",
+    "02_gust_of_pages_6.png"
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Pages circling, far side",
+   "times": "5 5 5 5 5 5 5 5",
+   "loop": true,
+   "layer": "behind",
+   "blend": "normal",
+   "use": "Draw behind the figure, with the near side at the same time. Anchor on the chest",
+   "frames": [
+    "03_pages_circling_far_side_1.png",
+    "03_pages_circling_far_side_2.png",
+    "03_pages_circling_far_side_3.png",
+    "03_pages_circling_far_side_4.png",
+    "03_pages_circling_far_side_5.png",
+    "03_pages_circling_far_side_6.png",
+    "03_pages_circling_far_side_7.png",
+    "03_pages_circling_far_side_8.png"
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Pages circling, near side",
+   "times": "5 5 5 5 5 5 5 5",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Draw over the figure",
+   "frames": [
+    "04_pages_circling_near_side_1.png",
+    "04_pages_circling_near_side_2.png",
+    "04_pages_circling_near_side_3.png",
+    "04_pages_circling_near_side_4.png",
+    "04_pages_circling_near_side_5.png",
+    "04_pages_circling_near_side_6.png",
+    "04_pages_circling_near_side_7.png",
+    "04_pages_circling_near_side_8.png"
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Pages burst",
+   "times": "2 3 4 4 5 6",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "A stack knocked apart, or a paper guard taking a blow",
+   "frames": [
+    "05_pages_burst_1.png",
+    "05_pages_burst_2.png",
+    "05_pages_burst_3.png",
+    "05_pages_burst_4.png",
+    "05_pages_burst_5.png",
+    "05_pages_burst_6.png"
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Torn scraps",
+   "times": "3 4 4 5 6",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Small bits when paper is cut or struck",
+   "frames": [
+    "06_torn_scraps_1.png",
+    "06_torn_scraps_2.png",
+    "06_torn_scraps_3.png",
+    "06_torn_scraps_4.png",
+    "06_torn_scraps_5.png"
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Page settles on the floor",
+   "times": "6 6 6 6 6 6 10 30",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Falls rocking from side to side. Anchor on the floor",
+   "frames": [
+    "07_page_settles_on_the_floor_1.png",
+    "07_page_settles_on_the_floor_2.png",
+    "07_page_settles_on_the_floor_3.png",
+    "07_page_settles_on_the_floor_4.png",
+    "07_page_settles_on_the_floor_5.png",
+    "07_page_settles_on_the_floor_6.png",
+    "07_page_settles_on_the_floor_7.png",
+    "07_page_settles_on_the_floor_8.png"
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Ribbon of writing",
+   "times": "4 4 4 4 4 4",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Unwinds from a book or a hand. Anchor at its start",
+   "frames": [
+    "08_ribbon_of_writing_1.png",
+    "08_ribbon_of_writing_2.png",
+    "08_ribbon_of_writing_3.png",
+    "08_ribbon_of_writing_4.png",
+    "08_ribbon_of_writing_5.png",
+    "08_ribbon_of_writing_6.png"
+   ]
+  },
+  {
+   "row": 8,
+   "name": "Floating light",
+   "times": "6 6 6 6 6 6",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "A small light that hangs in the air. Staff tip, lantern, a marker",
+   "frames": [
+    "09_floating_light_1.png",
+    "09_floating_light_2.png",
+    "09_floating_light_3.png",
+    "09_floating_light_4.png",
+    "09_floating_light_5.png",
+    "09_floating_light_6.png"
+   ]
+  },
+  {
+   "row": 9,
+   "name": "Lights rising",
+   "times": "6 6 6 6 6 6",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Slow motes off the floor. Anchor on the floor",
+   "frames": [
+    "10_lights_rising_1.png",
+    "10_lights_rising_2.png",
+    "10_lights_rising_3.png",
+    "10_lights_rising_4.png",
+    "10_lights_rising_5.png",
+    "10_lights_rising_6.png"
+   ]
+  },
+  {
+   "row": 10,
+   "name": "Light gathers",
+   "times": "5 4 4 3 3 4 6",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Before a light move. Anchor at the hand or staff tip",
+   "frames": [
+    "11_light_gathers_1.png",
+    "11_light_gathers_2.png",
+    "11_light_gathers_3.png",
+    "11_light_gathers_4.png",
+    "11_light_gathers_5.png",
+    "11_light_gathers_6.png",
+    "11_light_gathers_7.png"
+   ]
+  },
+  {
+   "row": 11,
+   "name": "Light bursts",
+   "times": "2 3 3 4 4 5",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Release. Never fills the screen white",
+   "frames": [
+    "12_light_bursts_1.png",
+    "12_light_bursts_2.png",
+    "12_light_bursts_3.png",
+    "12_light_bursts_4.png",
+    "12_light_bursts_5.png",
+    "12_light_bursts_6.png"
+   ]
+  }
+ ]
+}

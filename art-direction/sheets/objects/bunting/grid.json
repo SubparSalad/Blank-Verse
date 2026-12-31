@@ -1,0 +1,37 @@
+{
+ "name": "Bunting",
+ "what": "strung up for a fair",
+ "cell": [
+  140,
+  81
+ ],
+ "ground_point": [
+  70,
+  76
+ ],
+ "solid": null,
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Still",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Fluttering",
+   "frames": 4,
+   "times": "10 10 10 10",
+   "lights": [
+    [],
+    [],
+    [],
+    []
+   ]
+  }
+ ]
+}

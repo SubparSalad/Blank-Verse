@@ -1,0 +1,37 @@
+rate 1
+opt control 2
+skip 1
+begin
+wait 1
+party caz,sev 4
+set st 15
+set ch1plate
+set noaxe 0
+set ch1axe
+set left1
+set ch1arrest
+set ch1lunch
+set ch1hold
+set canhold
+set ch1shin
+set ch1mess
+room ankle 12 11
+wait 1.2
+shot v_ankle
+room shin 9 14
+wait 1.2
+shot v_shin
+room mess 3 7
+wait 1.2
+shot v_mess
+room loft 5 10
+wait 1.2
+shot v_loft
+room milkrest 4 6
+wait 1.2
+shot v_milkrest
+set ch1loft
+room knee 4 7
+wait 1
+shot v_knee
+quit

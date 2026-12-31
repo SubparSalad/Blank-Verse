@@ -1,0 +1,58 @@
+{
+ "name": "Signpost",
+ "what": "read it at a crossroads",
+ "cell": [
+  64,
+  72
+ ],
+ "ground_point": [
+  32,
+  66
+ ],
+ "solid": [
+  16,
+  16
+ ],
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Still",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Bumped",
+   "frames": 4,
+   "times": "4 4 4 held",
+   "lights": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Still, turned left",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Still, turned right",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  }
+ ]
+}

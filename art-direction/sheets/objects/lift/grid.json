@@ -1,0 +1,185 @@
+{
+ "name": "Chain lift",
+ "what": "step on, pull the lever",
+ "cell": [
+  94,
+  113
+ ],
+ "ground_point": [
+  47,
+  102
+ ],
+ "solid": null,
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Waiting",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      9,
+      44,
+      "ffb450",
+      56
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 1,
+   "name": "You step on",
+   "frames": 3,
+   "times": "6 6 held",
+   "lights": [
+    [
+     [
+      9,
+      44,
+      "ffb450",
+      56
+     ]
+    ],
+    [
+     [
+      9,
+      44,
+      "ffb450",
+      56
+     ]
+    ],
+    [
+     [
+      9,
+      44,
+      "ffb450",
+      56
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Lever pulled",
+   "frames": 3,
+   "times": "5 8 held",
+   "lights": [
+    [
+     [
+      9,
+      44,
+      "ffb450",
+      56
+     ]
+    ],
+    [
+     [
+      9,
+      44,
+      "ffb450",
+      56
+     ]
+    ],
+    [
+     [
+      9,
+      44,
+      "ffb450",
+      56
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Travelling",
+   "frames": 4,
+   "times": "5 5 5 5",
+   "lights": [
+    [
+     [
+      9,
+      44,
+      "ffb450",
+      56
+     ]
+    ],
+    [
+     [
+      9,
+      44,
+      "ffb450",
+      56
+     ]
+    ],
+    [
+     [
+      9,
+      44,
+      "ffb450",
+      56
+     ]
+    ],
+    [
+     [
+      9,
+      44,
+      "ffb450",
+      56
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Arrives",
+   "frames": 4,
+   "times": "5 5 6 held",
+   "lights": [
+    [
+     [
+      9,
+      44,
+      "ffb450",
+      56
+     ]
+    ],
+    [
+     [
+      9,
+      44,
+      "ffb450",
+      56
+     ]
+    ],
+    [
+     [
+      9,
+      44,
+      "ffb450",
+      56
+     ]
+    ],
+    [
+     [
+      9,
+      44,
+      "ffb450",
+      56
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Broken",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  }
+ ]
+}

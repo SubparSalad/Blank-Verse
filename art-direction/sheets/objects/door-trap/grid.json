@@ -1,0 +1,61 @@
+{
+ "name": "Trapdoor",
+ "what": "cellars, lofts and the way down",
+ "cell": [
+  60,
+  56
+ ],
+ "ground_point": [
+  30,
+  45
+ ],
+ "solid": [
+  50,
+  40
+ ],
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Shut",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Rattles",
+   "frames": 3,
+   "times": "4 4 16",
+   "lights": [
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Opening",
+   "frames": 5,
+   "times": "7 6 6 6 held",
+   "lights": [
+    [],
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Open",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "name": "Donkey with baskets",
+ "cell": [
+  176,
+  136
+ ],
+ "foot": [
+  80,
+  118
+ ],
+ "coats": [
+  "grey-apples",
+  "brown-wood",
+  "dun-bread"
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Stand down",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 1,
+   "name": "Stand side",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 2,
+   "name": "Stand up",
+   "frames": 2,
+   "times": "44 44"
+  },
+  {
+   "row": 3,
+   "name": "Walk down",
+   "frames": 4,
+   "times": "9 9 9 9"
+  },
+  {
+   "row": 4,
+   "name": "Walk side",
+   "frames": 4,
+   "times": "9 9 9 9"
+  },
+  {
+   "row": 5,
+   "name": "Walk up",
+   "frames": 4,
+   "times": "9 9 9 9"
+  },
+  {
+   "row": 6,
+   "name": "Trots",
+   "frames": 4,
+   "times": "7 7 7 7"
+  },
+  {
+   "row": 7,
+   "name": "Brays",
+   "frames": 3,
+   "times": "10 14 20"
+  },
+  {
+   "row": 8,
+   "name": "Will not move",
+   "frames": 3,
+   "times": "14 12 40"
+  },
+  {
+   "row": 9,
+   "name": "Grazes",
+   "frames": 3,
+   "times": "20 9 9"
+  },
+  {
+   "row": 10,
+   "name": "Chews, thinking",
+   "frames": 3,
+   "times": "10 10 10"
+  },
+  {
+   "row": 11,
+   "name": "Swishes at flies",
+   "frames": 3,
+   "times": "8 8 8"
+  },
+  {
+   "row": 12,
+   "name": "Turns to look",
+   "frames": 3,
+   "times": "10 50 6"
+  },
+  {
+   "row": 13,
+   "name": "Dozes on its feet",
+   "frames": 3,
+   "times": "60 60 10"
+  },
+  {
+   "row": 14,
+   "name": "Held in time",
+   "frames": 1,
+   "times": "hold"
+  }
+ ]
+}

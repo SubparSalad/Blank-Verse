@@ -1,0 +1,228 @@
+{
+ "name": "Grand coffer",
+ "what": "the best finds. It opens in two leaves",
+ "cell": [
+  102,
+  69
+ ],
+ "ground_point": [
+  53,
+  58
+ ],
+ "solid": [
+  52,
+  30
+ ],
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Shut",
+   "frames": 4,
+   "times": "22 16 22 16",
+   "lights": [
+    [
+     [
+      53,
+      48,
+      "ffb450",
+      56
+     ]
+    ],
+    [
+     [
+      54,
+      48,
+      "ffb450",
+      56
+     ]
+    ],
+    [
+     [
+      53,
+      48,
+      "ffb450",
+      56
+     ]
+    ],
+    [
+     [
+      52,
+      48,
+      "ffb450",
+      56
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Opening",
+   "frames": 6,
+   "times": "7 5 5 5 6 held",
+   "lights": [
+    [
+     [
+      53,
+      48,
+      "ffb450",
+      56
+     ]
+    ],
+    [
+     [
+      50,
+      43,
+      "ffb450",
+      56
+     ]
+    ],
+    [
+     [
+      37,
+      31,
+      "c0601a",
+      39
+     ]
+    ],
+    [
+     [
+      23,
+      29,
+      "c0601a",
+      39
+     ]
+    ],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Empty",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Shut, turned left",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      43,
+      47,
+      "ffb450",
+      56
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Opening, turned left",
+   "frames": 5,
+   "times": "5 5 5 6 held",
+   "lights": [
+    [
+     [
+      40,
+      42,
+      "ffb450",
+      56
+     ]
+    ],
+    [
+     [
+      30,
+      27,
+      "c0601a",
+      39
+     ]
+    ],
+    [
+     [
+      17,
+      23,
+      "c0601a",
+      39
+     ]
+    ],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Empty, turned left",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Shut, turned right",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      63,
+      47,
+      "ffb450",
+      56
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Opening, turned right",
+   "frames": 5,
+   "times": "5 5 5 6 held",
+   "lights": [
+    [
+     [
+      61,
+      43,
+      "ffb450",
+      56
+     ]
+    ],
+    [
+     [
+      50,
+      33,
+      "c0601a",
+      39
+     ]
+    ],
+    [
+     [
+      37,
+      34,
+      "c0601a",
+      39
+     ]
+    ],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 8,
+   "name": "Empty, turned right",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  }
+ ]
+}

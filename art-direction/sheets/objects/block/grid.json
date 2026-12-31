@@ -1,0 +1,145 @@
+{
+ "name": "Pushing block",
+ "what": "a brass bar on the faces you can push",
+ "cell": [
+  62,
+  65
+ ],
+ "ground_point": [
+  31,
+  50
+ ],
+ "solid": [
+  46,
+  46
+ ],
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Resting",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Shoved to the right",
+   "frames": 4,
+   "times": "6 6 6 held",
+   "lights": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Sliding to the right",
+   "frames": 4,
+   "times": "6 6 6 6",
+   "lights": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Shoved to the left",
+   "frames": 4,
+   "times": "6 6 6 held",
+   "lights": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Sliding to the left",
+   "frames": 4,
+   "times": "6 6 6 6",
+   "lights": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Clicks into place",
+   "frames": 4,
+   "times": "6 6 8 held",
+   "lights": [
+    [],
+    [],
+    [
+     [
+      31,
+      54,
+      "9fe8ee",
+      40
+     ]
+    ],
+    [
+     [
+      31,
+      54,
+      "9fe8ee",
+      40
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Set",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      31,
+      54,
+      "9fe8ee",
+      40
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Its place, empty",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 8,
+   "name": "Resting, turned left",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 9,
+   "name": "Resting, turned right",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  }
+ ]
+}

@@ -1,0 +1,132 @@
+{
+ "name": "Stopped time",
+ "cell": [
+  109,
+  158
+ ],
+ "anchor": [
+  55,
+  109
+ ],
+ "anchor_is": "the floor under the one it happens to (A blow held in amber: the blow)",
+ "unit": "times in 1/60 second",
+ "faces": "right",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Time stops on someone",
+   "times": "3 3 3 4 4 5 6",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Twelve strokes close in and lock. Then play the held row. Freeze the foe on its drawing",
+   "frames": [
+    "01_time_stops_on_someone_1.png",
+    "01_time_stops_on_someone_2.png",
+    "01_time_stops_on_someone_3.png",
+    "01_time_stops_on_someone_4.png",
+    "01_time_stops_on_someone_5.png",
+    "01_time_stops_on_someone_6.png",
+    "01_time_stops_on_someone_7.png"
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Held in time",
+   "times": "10 10 10 10 10 10",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Nothing moves but the one glint. Draw over the frozen figure",
+   "frames": [
+    "02_held_in_time_1.png",
+    "02_held_in_time_2.png",
+    "02_held_in_time_3.png",
+    "02_held_in_time_4.png",
+    "02_held_in_time_5.png",
+    "02_held_in_time_6.png"
+   ]
+  },
+  {
+   "row": 2,
+   "name": "A blow held in amber",
+   "times": "12 12 12 12",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "The hit stays in the air until time lets go. Anchor at the hit",
+   "frames": [
+    "03_a_blow_held_in_amber_1.png",
+    "03_a_blow_held_in_amber_2.png",
+    "03_a_blow_held_in_amber_3.png",
+    "03_a_blow_held_in_amber_4.png"
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Time lets go",
+   "times": "2 3 3 4 4 5",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "The lock breaks and the pieces fall",
+   "frames": [
+    "04_time_lets_go_1.png",
+    "04_time_lets_go_2.png",
+    "04_time_lets_go_3.png",
+    "04_time_lets_go_4.png",
+    "04_time_lets_go_5.png",
+    "04_time_lets_go_6.png"
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Wearing off",
+   "times": "6 6 6 6",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Warning that time is about to move again. Cracks jump about",
+   "frames": [
+    "05_wearing_off_1.png",
+    "05_wearing_off_2.png",
+    "05_wearing_off_3.png",
+    "05_wearing_off_4.png"
+   ]
+  },
+  {
+   "row": 5,
+   "name": "A blink, time skips",
+   "times": "2 2 3 3 4",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Play over a figure as it jumps to a new place. Anchor where it lands",
+   "frames": [
+    "06_a_blink_time_skips_1.png",
+    "06_a_blink_time_skips_2.png",
+    "06_a_blink_time_skips_3.png",
+    "06_a_blink_time_skips_4.png",
+    "06_a_blink_time_skips_5.png"
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Gone",
+   "times": "3 3 3 3 4 5 8",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "A foe struck out of time folds into one point. Remove the figure on the fifth drawing",
+   "frames": [
+    "07_gone_1.png",
+    "07_gone_2.png",
+    "07_gone_3.png",
+    "07_gone_4.png",
+    "07_gone_5.png",
+    "07_gone_6.png",
+    "07_gone_7.png"
+   ]
+  }
+ ]
+}

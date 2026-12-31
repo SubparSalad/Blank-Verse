@@ -1,0 +1,138 @@
+{
+ "name": "Casque Runner",
+ "cell": [
+  232,
+  176
+ ],
+ "ground_point": [
+  134,
+  18
+ ],
+ "faces": "left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Idle",
+   "detail": "tall, stiff and watchful",
+   "frames": [
+    "01_idle_1.png",
+    "01_idle_2.png",
+    "01_idle_3.png",
+    "01_idle_4.png"
+   ],
+   "times": "16 12 18 12"
+  },
+  {
+   "row": 1,
+   "name": "Walk",
+   "detail": "high, deliberate steps",
+   "frames": [
+    "02_walk_1.png",
+    "02_walk_2.png",
+    "02_walk_3.png",
+    "02_walk_4.png"
+   ],
+   "times": "9 9 9 9"
+  },
+  {
+   "row": 2,
+   "name": "Boom",
+   "detail": "drops its head and booms, coat on end",
+   "frames": [
+    "03_boom_1.png",
+    "03_boom_2.png",
+    "03_boom_3.png"
+   ],
+   "times": "10 10 26"
+  },
+  {
+   "row": 3,
+   "name": "Warning 1",
+   "detail": "lowers its helmet and scrapes",
+   "frames": [
+    "04_warning_1_1.png",
+    "04_warning_1_2.png",
+    "04_warning_1_3.png"
+   ],
+   "times": "8 8 16"
+  },
+  {
+   "row": 4,
+   "name": "Attack 1",
+   "detail": "charges helmet first",
+   "frames": [
+    "05_attack_1_1.png",
+    "05_attack_1_2.png",
+    "05_attack_1_3.png",
+    "05_attack_1_4.png"
+   ],
+   "times": "4 6 14 10"
+  },
+  {
+   "row": 5,
+   "name": "Warning 2",
+   "detail": "rears up on one foot",
+   "frames": [
+    "06_warning_2_1.png",
+    "06_warning_2_2.png",
+    "06_warning_2_3.png"
+   ],
+   "times": "8 8 14"
+  },
+  {
+   "row": 6,
+   "name": "Attack 2",
+   "detail": "two kicks with the dagger claw",
+   "frames": [
+    "07_attack_2_1.png",
+    "07_attack_2_2.png",
+    "07_attack_2_3.png",
+    "07_attack_2_4.png"
+   ],
+   "times": "4 8 8 12"
+  },
+  {
+   "row": 7,
+   "name": "Hit",
+   "detail": "",
+   "frames": [
+    "08_hit_1.png"
+   ],
+   "times": "28"
+  },
+  {
+   "row": 8,
+   "name": "Held in time",
+   "detail": "",
+   "frames": [
+    "09_held_in_time_1.png"
+   ],
+   "times": "hold"
+  },
+  {
+   "row": 9,
+   "name": "Staggered",
+   "detail": "",
+   "frames": [
+    "10_staggered_1.png",
+    "10_staggered_2.png"
+   ],
+   "times": "14 14"
+  },
+  {
+   "row": 10,
+   "name": "Defeated",
+   "detail": "sits down and tucks its head away",
+   "frames": [
+    "11_defeated_1.png",
+    "11_defeated_2.png",
+    "11_defeated_3.png"
+   ],
+   "times": "10 12 hold"
+  }
+ ],
+ "title": "Casque Runner",
+ "sub": "Forest foe. A tall shaggy bird that charges behind its helmet and kicks. # drawings.",
+ "spoiler": null
+}

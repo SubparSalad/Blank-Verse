@@ -1,0 +1,98 @@
+{
+ "name": "Garden gate",
+ "what": "yards and orchards",
+ "cell": [
+  76,
+  71
+ ],
+ "ground_point": [
+  44,
+  55
+ ],
+ "solid": [
+  52,
+  8
+ ],
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Shut",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Latch",
+   "frames": 3,
+   "times": "5 5 10",
+   "lights": [
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Swinging open",
+   "frames": 6,
+   "times": "6 5 5 6 6 held",
+   "lights": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Open",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Shut, turned left",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Open, turned left",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Shut, turned right",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Open, turned right",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  }
+ ]
+}

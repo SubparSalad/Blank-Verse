@@ -1,0 +1,78 @@
+{
+ "cell": [
+  192,
+  168
+ ],
+ "foot": [
+  84,
+  148
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Entrance, he comes when called",
+   "frames": 4,
+   "times": "24 10 14 8"
+  },
+  {
+   "row": 1,
+   "name": "Ready, the duet",
+   "frames": 4,
+   "times": "14 14 14 14"
+  },
+  {
+   "row": 2,
+   "name": "Waiting, he taps on her head",
+   "frames": 4,
+   "times": "14 14 26 22"
+  },
+  {
+   "row": 3,
+   "name": "Run",
+   "frames": 6,
+   "times": "5 5 5 5 5 5"
+  },
+  {
+   "row": 4,
+   "name": "Attack 1, her cue",
+   "frames": 4,
+   "times": "5 3 18 4*"
+  },
+  {
+   "row": 5,
+   "name": "Attack 2, from hand to hand",
+   "frames": 6,
+   "times": "4 4 4 3 16 4*"
+  },
+  {
+   "row": 6,
+   "name": "Attack 3, the downbeat",
+   "frames": 5,
+   "times": "5 8 3 18 4*"
+  },
+  {
+   "row": 7,
+   "name": "Air attack, rides him down",
+   "frames": 3,
+   "times": "8 4 16*"
+  },
+  {
+   "row": 8,
+   "name": "Guard, and struck",
+   "frames": 2,
+   "times": "held 10"
+  },
+  {
+   "row": 9,
+   "name": "Flourish, one dance",
+   "frames": 7,
+   "times": "20 9 9 10 14 20 24*"
+  },
+  {
+   "row": 10,
+   "name": "Victory, both take a bow",
+   "frames": 4,
+   "times": "16 24 24 40"
+  }
+ ]
+}

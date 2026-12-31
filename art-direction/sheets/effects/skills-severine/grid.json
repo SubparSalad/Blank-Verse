@@ -1,0 +1,127 @@
+{
+ "name": "Severine: skills",
+ "cell": [
+  346,
+  133
+ ],
+ "anchor": [
+  72,
+  127
+ ],
+ "anchor_is": "the floor point named in each note; faces right",
+ "unit": "times in 1/60 second",
+ "faces": "right",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Good Posture",
+   "times": "9 3 4 5 6 7",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "One long, exactly straight thrust. Verve 15. Anchor at Severine’s feet",
+   "frames": [
+    "01_good_posture_1.png",
+    "01_good_posture_2.png",
+    "01_good_posture_3.png",
+    "01_good_posture_4.png",
+    "01_good_posture_5.png",
+    "01_good_posture_6.png"
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Stand Fast",
+   "times": "14 3 3 4 6",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "A colour is planted and the order given. Then use the stopped time sheet. Verve 25. Anchor on the floor under the foe",
+   "frames": [
+    "02_stand_fast_1.png",
+    "02_stand_fast_2.png",
+    "02_stand_fast_3.png",
+    "02_stand_fast_4.png",
+    "02_stand_fast_5.png"
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Close Ranks",
+   "times": "12 4 4 4 4 4 6 8",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Three thrusts, then a line pushes back. Verve 20. Anchor at Severine’s feet",
+   "frames": [
+    "03_close_ranks_1.png",
+    "03_close_ranks_2.png",
+    "03_close_ranks_3.png",
+    "03_close_ranks_4.png",
+    "03_close_ranks_5.png",
+    "03_close_ranks_6.png",
+    "03_close_ranks_7.png",
+    "03_close_ranks_8.png"
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Get Up, My Dear",
+   "times": "6 6 6 6 8 8 8 10",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Play when the chant ends: two ribbons lift the fallen friend. Verve 40. Anchor on the floor under them",
+   "frames": [
+    "04_get_up_my_dear_1.png",
+    "04_get_up_my_dear_2.png",
+    "04_get_up_my_dear_3.png",
+    "04_get_up_my_dear_4.png",
+    "04_get_up_my_dear_5.png",
+    "04_get_up_my_dear_6.png",
+    "04_get_up_my_dear_7.png",
+    "04_get_up_my_dear_8.png"
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Cavalry Manners",
+   "times": "10 4 4 4 4 6 6 8",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Straight through, and a polite flourish after. Verve 28. Anchor where the run starts",
+   "frames": [
+    "05_cavalry_manners_1.png",
+    "05_cavalry_manners_2.png",
+    "05_cavalry_manners_3.png",
+    "05_cavalry_manners_4.png",
+    "05_cavalry_manners_5.png",
+    "05_cavalry_manners_6.png",
+    "05_cavalry_manners_7.png",
+    "05_cavalry_manners_8.png"
+   ]
+  },
+  {
+   "row": 5,
+   "name": "The Charge Nobody Ordered",
+   "times": "8 8 16 6 6 6 6 6 8 10",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "A rank of lances appears and goes through everything. Verve 100. Anchor at Severine’s feet",
+   "frames": [
+    "06_the_charge_nobody_ordered_1.png",
+    "06_the_charge_nobody_ordered_2.png",
+    "06_the_charge_nobody_ordered_3.png",
+    "06_the_charge_nobody_ordered_4.png",
+    "06_the_charge_nobody_ordered_5.png",
+    "06_the_charge_nobody_ordered_6.png",
+    "06_the_charge_nobody_ordered_7.png",
+    "06_the_charge_nobody_ordered_8.png",
+    "06_the_charge_nobody_ordered_9.png",
+    "06_the_charge_nobody_ordered_10.png"
+   ]
+  }
+ ]
+}

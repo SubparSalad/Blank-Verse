@@ -1,0 +1,131 @@
+{
+ "name": "Crest Lancer",
+ "cell": [
+  380,
+  270
+ ],
+ "ground_point": [
+  198,
+  24
+ ],
+ "faces": "left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Idle",
+   "detail": "",
+   "frames": [
+    "01_idle_1.png",
+    "01_idle_2.png",
+    "01_idle_3.png",
+    "01_idle_4.png"
+   ],
+   "times": "14 12 16 12"
+  },
+  {
+   "row": 1,
+   "name": "Run",
+   "detail": "lance level",
+   "frames": [
+    "02_run_1.png",
+    "02_run_2.png",
+    "02_run_3.png",
+    "02_run_4.png",
+    "02_run_5.png",
+    "02_run_6.png"
+   ],
+   "times": "6 6 6 6 6 6"
+  },
+  {
+   "row": 2,
+   "name": "Warning 1",
+   "detail": "draws the lance back",
+   "frames": [
+    "03_warning_1_1.png",
+    "03_warning_1_2.png",
+    "03_warning_1_3.png"
+   ],
+   "times": "8 8 14"
+  },
+  {
+   "row": 3,
+   "name": "Attack 1",
+   "detail": "long lunge",
+   "frames": [
+    "04_attack_1_1.png",
+    "04_attack_1_2.png",
+    "04_attack_1_3.png",
+    "04_attack_1_4.png"
+   ],
+   "times": "3 8 14 14"
+  },
+  {
+   "row": 4,
+   "name": "Warning 2",
+   "detail": "starts the lance spinning",
+   "frames": [
+    "05_warning_2_1.png",
+    "05_warning_2_2.png",
+    "05_warning_2_3.png"
+   ],
+   "times": "8 8 12"
+  },
+  {
+   "row": 5,
+   "name": "Attack 2",
+   "detail": "wheel strike (the spin trail is an effect)",
+   "frames": [
+    "06_attack_2_1.png",
+    "06_attack_2_2.png",
+    "06_attack_2_3.png",
+    "06_attack_2_4.png"
+   ],
+   "times": "5 8 14 14"
+  },
+  {
+   "row": 6,
+   "name": "Hit",
+   "detail": "high and low",
+   "frames": [
+    "07_hit_1.png",
+    "07_hit_2.png"
+   ],
+   "times": "28 28"
+  },
+  {
+   "row": 7,
+   "name": "Held in time",
+   "detail": "",
+   "frames": [
+    "08_held_in_time_1.png"
+   ],
+   "times": "hold"
+  },
+  {
+   "row": 8,
+   "name": "Staggered",
+   "detail": "leans on the lance",
+   "frames": [
+    "09_staggered_1.png",
+    "09_staggered_2.png"
+   ],
+   "times": "16 16"
+  },
+  {
+   "row": 9,
+   "name": "Defeated",
+   "detail": "kneels and yields with good grace",
+   "frames": [
+    "10_defeated_1.png",
+    "10_defeated_2.png",
+    "10_defeated_3.png",
+    "10_defeated_4.png"
+   ],
+   "times": "10 18 16 hold"
+  }
+ ],
+ "title": "Crest Lancer",
+ "sub": "New foe, fits any story. First pass, free method. # drawings.",
+ "spoiler": null
+}

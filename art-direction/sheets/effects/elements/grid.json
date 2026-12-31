@@ -1,0 +1,265 @@
+{
+ "name": "Water, fire, frost and storm",
+ "cell": [
+  185,
+  263
+ ],
+ "anchor": [
+  64,
+  215
+ ],
+ "anchor_is": "the mouth, the middle or the ground point, as the row says",
+ "unit": "times in 1/60 second",
+ "faces": "right",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Water spit",
+   "times": "3 4 4 4 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Tide Crab. Leaves the mouth, stretches, lets go",
+   "frames": [
+    "01_water_spit_1.png",
+    "01_water_spit_2.png",
+    "01_water_spit_3.png",
+    "01_water_spit_4.png",
+    "01_water_spit_5.png"
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Water ball",
+   "times": "3 3 3 3",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "A slower, rounder spit",
+   "frames": [
+    "02_water_ball_1.png",
+    "02_water_ball_2.png",
+    "02_water_ball_3.png",
+    "02_water_ball_4.png"
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Water lands",
+   "times": "3 4 5 5 5",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "",
+   "frames": [
+    "03_water_lands_1.png",
+    "03_water_lands_2.png",
+    "03_water_lands_3.png",
+    "03_water_lands_4.png",
+    "03_water_lands_5.png"
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Water spout",
+   "times": "4 4 4 5 5 5 5 5",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Rises through the floor. Drawings 4 and 5 can go round to hold it",
+   "frames": [
+    "04_water_spout_1.png",
+    "04_water_spout_2.png",
+    "04_water_spout_3.png",
+    "04_water_spout_4.png",
+    "04_water_spout_5.png",
+    "04_water_spout_6.png",
+    "04_water_spout_7.png",
+    "04_water_spout_8.png"
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Wave rolls along",
+   "times": "4 4 4 4 4 4",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Moves with the Battle Line. The curl breaks again and again",
+   "frames": [
+    "05_wave_rolls_along_1.png",
+    "05_wave_rolls_along_2.png",
+    "05_wave_rolls_along_3.png",
+    "05_wave_rolls_along_4.png",
+    "05_wave_rolls_along_5.png",
+    "05_wave_rolls_along_6.png"
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Wine thrown from the mouth",
+   "times": "4 5 6 5 4",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Sour Vintage, attack 2",
+   "frames": [
+    "06_wine_thrown_from_the_mouth_1.png",
+    "06_wine_thrown_from_the_mouth_2.png",
+    "06_wine_thrown_from_the_mouth_3.png",
+    "06_wine_thrown_from_the_mouth_4.png",
+    "06_wine_thrown_from_the_mouth_5.png"
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Puddle",
+   "times": "3 4 24 24 8 8",
+   "loop": false,
+   "layer": "ground",
+   "blend": "normal",
+   "use": "Spreads, sits and dries. Drawings 3 and 4 take turns while it lies there",
+   "frames": [
+    "07_puddle_1.png",
+    "07_puddle_2.png",
+    "07_puddle_3.png",
+    "07_puddle_4.png",
+    "07_puddle_5.png",
+    "07_puddle_6.png"
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Steam",
+   "times": "3 4 5 6 7 8",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Pipes, kettles, furnace doors",
+   "frames": [
+    "08_steam_1.png",
+    "08_steam_2.png",
+    "08_steam_3.png",
+    "08_steam_4.png",
+    "08_steam_5.png",
+    "08_steam_6.png"
+   ]
+  },
+  {
+   "row": 8,
+   "name": "Torch flame",
+   "times": "3 3 3 3",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Welding Moth, attack 2",
+   "frames": [
+    "09_torch_flame_1.png",
+    "09_torch_flame_2.png",
+    "09_torch_flame_3.png",
+    "09_torch_flame_4.png"
+   ]
+  },
+  {
+   "row": 9,
+   "name": "Fire on the ground",
+   "times": "5 5 5 5",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Burns where it was dropped",
+   "frames": [
+    "10_fire_on_the_ground_1.png",
+    "10_fire_on_the_ground_2.png",
+    "10_fire_on_the_ground_3.png",
+    "10_fire_on_the_ground_4.png"
+   ]
+  },
+  {
+   "row": 10,
+   "name": "Fire bursts",
+   "times": "2 4 5 5 5 6 6",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "A foe struck by fire",
+   "frames": [
+    "11_fire_bursts_1.png",
+    "11_fire_bursts_2.png",
+    "11_fire_bursts_3.png",
+    "11_fire_bursts_4.png",
+    "11_fire_bursts_5.png",
+    "11_fire_bursts_6.png",
+    "11_fire_bursts_7.png"
+   ]
+  },
+  {
+   "row": 11,
+   "name": "Furnace door opens",
+   "times": "3 5 6 5 6 7",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Furnace Hand, from the belly",
+   "frames": [
+    "12_furnace_door_opens_1.png",
+    "12_furnace_door_opens_2.png",
+    "12_furnace_door_opens_3.png",
+    "12_furnace_door_opens_4.png",
+    "12_furnace_door_opens_5.png",
+    "12_furnace_door_opens_6.png"
+   ]
+  },
+  {
+   "row": 12,
+   "name": "Frost grows and breaks",
+   "times": "3 4 5 18 3 5 6",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Hold the fourth drawing while a foe is frozen to the spot",
+   "frames": [
+    "13_frost_grows_and_breaks_1.png",
+    "13_frost_grows_and_breaks_2.png",
+    "13_frost_grows_and_breaks_3.png",
+    "13_frost_grows_and_breaks_4.png",
+    "13_frost_grows_and_breaks_5.png",
+    "13_frost_grows_and_breaks_6.png",
+    "13_frost_grows_and_breaks_7.png"
+   ]
+  },
+  {
+   "row": 13,
+   "name": "Frost hit",
+   "times": "2 4 4 5 5",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "A foe struck by frost",
+   "frames": [
+    "14_frost_hit_1.png",
+    "14_frost_hit_2.png",
+    "14_frost_hit_3.png",
+    "14_frost_hit_4.png",
+    "14_frost_hit_5.png"
+   ]
+  },
+  {
+   "row": 14,
+   "name": "Storm strikes",
+   "times": "2 3 3 4 5 5",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "One bolt from above. The second and third drawings are two different bolts, so it flickers",
+   "frames": [
+    "15_storm_strikes_1.png",
+    "15_storm_strikes_2.png",
+    "15_storm_strikes_3.png",
+    "15_storm_strikes_4.png",
+    "15_storm_strikes_5.png",
+    "15_storm_strikes_6.png"
+   ]
+  }
+ ]
+}

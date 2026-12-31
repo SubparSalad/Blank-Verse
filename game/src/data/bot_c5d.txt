@@ -1,0 +1,33 @@
+rate 300
+skip 1
+opt control 2
+new
+set canhold
+set ch1hold
+set joinzen
+set joinbri
+set joineva
+set jointor
+set celwake
+set galface
+set dreydone
+set err_names
+set pair_names_tor
+set left1
+set ch1axe
+set ch 5
+party caz,sev,zen,tor,bri,eva 38
+set st 54
+room wicktop5
+until 20 free
+play aboard_go
+until 60 battle
+until 900 called
+print called
+wait 60
+shot prompt
+rate 300
+tap r1
+until 200 st=56
+print swung
+quit

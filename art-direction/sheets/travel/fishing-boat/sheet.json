@@ -1,0 +1,213 @@
+{
+ "name": "Fishing boat",
+ "cell": [
+  340,
+  292
+ ],
+ "ground": [
+  164,
+  248
+ ],
+ "layers": [
+  "front",
+  "water"
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Sailing side",
+   "frames": 4,
+   "times": [
+    12,
+    12,
+    12,
+    12
+   ],
+   "on": "water",
+   "points": [
+    {},
+    {},
+    {},
+    {}
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Sailing down",
+   "frames": 4,
+   "times": [
+    12,
+    12,
+    12,
+    12
+   ],
+   "on": "water",
+   "points": [
+    {},
+    {},
+    {},
+    {}
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Sailing up",
+   "frames": 4,
+   "times": [
+    12,
+    12,
+    12,
+    12
+   ],
+   "on": "water",
+   "points": [
+    {},
+    {},
+    {},
+    {}
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Slack sail",
+   "frames": 4,
+   "times": [
+    18,
+    18,
+    18,
+    18
+   ],
+   "on": "water",
+   "points": [
+    {},
+    {},
+    {},
+    {}
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Making sail",
+   "frames": 4,
+   "times": [
+    24,
+    20,
+    16,
+    30
+   ],
+   "on": "water",
+   "points": [
+    {},
+    {},
+    {},
+    {}
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Moored",
+   "frames": 4,
+   "times": [
+    20,
+    20,
+    20,
+    20
+   ],
+   "on": "water",
+   "points": [
+    {
+     "helm": [
+      88.5,
+      229.9
+     ],
+     "mid": [
+      146.8,
+      234.2
+     ],
+     "bow": [
+      225.7,
+      240.1
+     ]
+    },
+    {
+     "helm": [
+      88.8,
+      227.8
+     ],
+     "mid": [
+      147.1,
+      233.0
+     ],
+     "bow": [
+      226.0,
+      240.0
+     ]
+    },
+    {
+     "helm": [
+      89.2,
+      226.7
+     ],
+     "mid": [
+      147.4,
+      233.4
+     ],
+     "bow": [
+      226.4,
+      242.4
+     ]
+    },
+    {
+     "helm": [
+      88.8,
+      228.9
+     ],
+     "mid": [
+      147.1,
+      234.7
+     ],
+     "bow": [
+      226.0,
+      242.5
+     ]
+    }
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Loading the catch",
+   "frames": 4,
+   "times": [
+    16,
+    14,
+    24,
+    22
+   ],
+   "on": "water",
+   "points": [
+    {},
+    {},
+    {},
+    {}
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Hauling the net",
+   "frames": 4,
+   "times": [
+    16,
+    14,
+    16,
+    12
+   ],
+   "on": "water",
+   "points": [
+    {},
+    {},
+    {},
+    {}
+   ]
+  }
+ ]
+}

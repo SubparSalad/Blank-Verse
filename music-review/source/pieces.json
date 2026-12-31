@@ -1,0 +1,42 @@
+[
+{"title":"Heard all through the game","rows":[
+["title","Seven Went Down","The title screen. The whole song, then eight bars where the tune is missing on purpose.","Clarinet, accordion, fiddle, humming, horn, then trumpet with choir."],
+["road","On the road","The world map. Also The Milkmaid’s Rest, Ambling School, Pennyfold Mill and Saddle Bridge.","Whistle, fiddle and horn over a walking guitar."],
+["battle1","Hold the Line, Darling","Ordinary fights in chapters 1 and 2.","Trumpet and brass, then fiddle and flute. Fast and hopeful."],
+["boss","Boss fight","The Crane in the opening, Captain Brask in chapter 1, and the big fights after them.","Tuba and brass, then trumpet, fiddle and choir."],
+["win","Fight won","Straight after you win a fight.","A trumpet flourish, then accordion."],
+["inn","The inn","The Big Toe, The Lantern Rower and the other inns.","Clarinet, then accordion, over piano."],
+["camp","Camp","Nights at camp.","Whistle, then clarinet, over guitar."],
+["supper","Supper","Suppers together, and the Palace Balcony in chapter 3.","Humming over guitar. The tune rests for eight bars."],
+["hope","Hopeful scenes","Turning points in chapters 1, 2 and 4.","Horn, then fiddle, over harp."],
+["sad","Sad scenes","Quiet, sad scenes in every chapter, and the Records Ship in chapter 3.","Fiddle, then clarinet, over piano."],
+["tense","Tense scenes","Trouble brewing, and the Hall of the Kings in chapter 2.","Clarinet, then horn, over a low pulse."],
+["lull","The Warden’s lullaby","Scenes with Warden Lull.","One clarinet alone, then with harp. It should end politely."]]},
+{"title":"The opening and chapter 1","rows":[
+["strand","Sennet Strand","The beach of wrecks where the game begins, and Gran’s hut.","Accordion, clarinet and whistle over guitar. The design asked for one distant horn over hammering, so check whether this fits."],
+["underfoot","Underfoot","The market town under the giant’s raised foot.","Clarinet, accordion and fiddle over tuba."],
+["stride","Grandstride","The climb up the war machine: Ankle, Shin, Knee and Gear Loft.","Marimba with clarinet, horn and flute."]]},
+{"title":"Chapter 2","rows":[
+["kessel","Tor Kessel","The Ignaran capital.","A tuba march with horn, trumpet and clarinet."],
+["lowroad","The Low Road","The bell shafts under the hills, and the Library Cellar.","Horn, fiddle and clarinet over plucked strings."],
+["vesp","Vesperine","The lake town.","Flute, fiddle and celesta over harp."],
+["amber","Where time stopped","The Held Wedding in chapter 2, the Standing Wave in chapter 3, and one later place.","Celesta and bells over choir and harp. Slow and still."],
+["joke","A light moment","Comic scenes, and the walk along the city wall.","Clarinet and whistle over tuba. Very short."]]},
+{"title":"Chapter 3","rows":[
+["battle2","Fights in chapter 3","Ordinary fights in chapter 3. It replaces Hold the Line, Darling.","Brass, fiddle, trumpet and choir."],
+["sola","Solanterre","The harbour city and its palace.","Fiddle, flute and horn over harp."],
+["wick0","The Wick","The tower. It has no tune on purpose.","Bass, tuba, guitar, marimba, brass, fiddle and clarinet, with nobody leading."]]},
+{"title":"Written, but not in the game yet","rows":[
+["bells","Bells","Nowhere yet. No place or scene in the game asks for this one.","Bells, horn and choir over harp."]]},
+{"title":"Chapters 4 and 5, and the ending","spoil":true,"rows":[
+["ember","Emberspan","The mountain quay in chapter 4.","Fiddle, brass and clarinet over a driving bass.","Chapter 4"],
+["battle3","Fights from chapter 4 on","Ordinary fights, and the fight with the Warden in chapter 4.","Horn, trumpet, fiddle and choir.","Chapter 4"],
+["wick1","The Wick, floor 2","Chapter 5. The tuba has gone.","One instrument leaves on every floor.","Chapter 5"],
+["wick2","The Wick, floor 3","Chapter 5. The guitar has gone.","One instrument leaves on every floor.","Chapter 5"],
+["wick3","The Wick, floor 4","Chapter 5. The marimba has gone.","One instrument leaves on every floor.","Chapter 5"],
+["wick4","The Wick, floor 5","Chapter 5. The brass has gone.","Only fiddle, clarinet, bass and drums are left.","Chapter 5"],
+["wick5","The Wick, after the last floor","The scene after Fennimore lets go of the door.","Only clarinet, bass and drums are left.","Chapter 5"],
+["lastboss","The last boss","The final fight, at the wheel of the Lantern.","The Warden’s lullaby turned into a battle: clarinet, then choir and horn.","Chapter 5"],
+["swing","The swing","Caz’s last swing. The missing tune from the title song plays in full for the first time.","Whistle, fiddle, then trumpet with choir.","Chapter 5"],
+["credits","Credits","Written for the credits, but the game does not ask for it yet, so they run in silence.","The title song again, with its empty verse filled.","After the ending"]]}
+]

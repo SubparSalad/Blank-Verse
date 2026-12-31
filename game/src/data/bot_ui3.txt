@@ -1,0 +1,62 @@
+rate 1
+skip 1
+new
+room underfoot
+party caz,sev,zen,bri 12 120
+give tea 2
+menu main
+wait .6
+shot m_main
+shut
+menu items
+wait .3
+shot m_items
+shut
+menu fl
+wait .3
+shot m_fl
+shut
+menu equip
+wait .3
+shot m_equip
+shut
+menu orders
+wait .3
+shot m_orders
+shut
+menu opt
+wait .3
+shot m_opt
+shut
+menu save
+wait .3
+shot m_save
+shut
+menu shop under
+wait .3
+shot m_shop
+shut
+menu camp
+wait .3
+shot m_camp
+shut
+menu cook
+wait .3
+shot m_cook
+shut
+menu list
+wait .3
+shot m_list
+shut
+menu morning
+wait .3
+shot m_morning
+shut
+menu book
+wait .3
+shot m_book
+shut
+menu pick
+wait .3
+shot m_pick
+quit

@@ -1,0 +1,40 @@
+rate 1
+opt control 2
+new
+set canhold
+party caz,sev 5
+set left1
+set st 13
+map underfoot
+wait 1
+asides
+wait 6
+shot w_aside
+room underfoot
+skip 0
+play haggle
+wait 2
+tap ok
+wait 1.5
+tap ok
+wait 1.5
+tap ok
+wait 2
+shot w_choice
+skip 1
+fight brask knee
+wait 4
+shot w_knee
+room toe
+fight sentry leg
+wait 3
+shot w_leg
+room toe
+fight dog amber
+wait 3
+shot w_amber
+room toe
+fight wolf border
+wait 3
+shot w_border
+quit

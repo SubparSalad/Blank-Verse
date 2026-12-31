@@ -1,0 +1,276 @@
+{
+ "cell": [
+  196,
+  152
+ ],
+ "foot": [
+  84,
+  136
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Entrance",
+   "frames": 5,
+   "times": "20 6 6 12 8"
+  },
+  {
+   "row": 1,
+   "name": "Ready",
+   "frames": 4,
+   "times": "12 12 12 12"
+  },
+  {
+   "row": 2,
+   "name": "Waiting, flicks her braid back",
+   "frames": 4,
+   "times": "30 8 14 30"
+  },
+  {
+   "row": 3,
+   "name": "Run",
+   "frames": 6,
+   "times": "6 6 6 6 6 6"
+  },
+  {
+   "row": 4,
+   "name": "Dash",
+   "frames": 2,
+   "times": "5 5"
+  },
+  {
+   "row": 5,
+   "name": "Jump and land",
+   "frames": 5,
+   "times": "4 6 6 6 8*"
+  },
+  {
+   "row": 6,
+   "name": "Attack 1, thrust",
+   "frames": 6,
+   "times": "4 8 4 18 4* 6"
+  },
+  {
+   "row": 7,
+   "name": "Attack 2, sweep",
+   "frames": 5,
+   "times": "5 3 14 5* 6"
+  },
+  {
+   "row": 8,
+   "name": "Attack 3, lift and strike",
+   "frames": 6,
+   "times": "5 3 8 6 20* 6"
+  },
+  {
+   "row": 9,
+   "name": "Air attack",
+   "frames": 3,
+   "times": "8 4 16*"
+  },
+  {
+   "row": 10,
+   "name": "Good Posture",
+   "frames": 6,
+   "times": "16 10 4 28 6* 6"
+  },
+  {
+   "row": 11,
+   "name": "Close Ranks",
+   "frames": 7,
+   "times": "6 10 4 10 4 22* 6"
+  },
+  {
+   "row": 12,
+   "name": "Stand Fast",
+   "frames": 2,
+   "times": "8 held"
+  },
+  {
+   "row": 13,
+   "name": "Get Up, My Dear",
+   "frames": 3,
+   "times": "8 10 24"
+  },
+  {
+   "row": 14,
+   "name": "The Charge Nobody Ordered",
+   "frames": 7,
+   "times": "34 24 12 5 5 36 40"
+  },
+  {
+   "row": 15,
+   "name": "Hold a foe",
+   "frames": 3,
+   "times": "6 6 10"
+  },
+  {
+   "row": 16,
+   "name": "Let Go",
+   "frames": 3,
+   "times": "5 18* 6"
+  },
+  {
+   "row": 17,
+   "name": "Line Break",
+   "frames": 3,
+   "times": "5 8 5*"
+  },
+  {
+   "row": 18,
+   "name": "Guard, and struck",
+   "frames": 2,
+   "times": "held 10"
+  },
+  {
+   "row": 19,
+   "name": "Use an item",
+   "frames": 3,
+   "times": "8 10 20"
+  },
+  {
+   "row": 20,
+   "name": "Hit, high and low",
+   "frames": 2,
+   "times": "28 28"
+  },
+  {
+   "row": 21,
+   "name": "Knocked down",
+   "frames": 3,
+   "times": "10 6 held"
+  },
+  {
+   "row": 22,
+   "name": "Getting up",
+   "frames": 3,
+   "times": "12 10 6"
+  },
+  {
+   "row": 23,
+   "name": "Low health",
+   "frames": 2,
+   "times": "22 22"
+  },
+  {
+   "row": 24,
+   "name": "Dizzy",
+   "frames": 2,
+   "times": "16 16"
+  },
+  {
+   "row": 25,
+   "name": "Fallen",
+   "frames": 2,
+   "times": "30 30"
+  },
+  {
+   "row": 26,
+   "name": "Victory",
+   "frames": 4,
+   "times": "8 20 24 30"
+  },
+  {
+   "row": 27,
+   "name": "Stand down",
+   "frames": 2,
+   "times": "30 30"
+  },
+  {
+   "row": 28,
+   "name": "Stand side",
+   "frames": 2,
+   "times": "30 30"
+  },
+  {
+   "row": 29,
+   "name": "Stand up",
+   "frames": 2,
+   "times": "30 30"
+  },
+  {
+   "row": 30,
+   "name": "Walk down",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 31,
+   "name": "Walk side",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 32,
+   "name": "Walk up",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 33,
+   "name": "Talk",
+   "frames": 3,
+   "times": "10 10 10"
+  },
+  {
+   "row": 34,
+   "name": "Surprise",
+   "frames": 1,
+   "times": "40"
+  },
+  {
+   "row": 35,
+   "name": "Laugh",
+   "frames": 2,
+   "times": "7 7"
+  },
+  {
+   "row": 36,
+   "name": "Sad",
+   "frames": 2,
+   "times": "40 40"
+  },
+  {
+   "row": 37,
+   "name": "Angry",
+   "frames": 2,
+   "times": "8 8"
+  },
+  {
+   "row": 38,
+   "name": "Think",
+   "frames": 1,
+   "times": "60"
+  },
+  {
+   "row": 39,
+   "name": "Nod",
+   "frames": 2,
+   "times": "8 10"
+  },
+  {
+   "row": 40,
+   "name": "Sit",
+   "frames": 1,
+   "times": "hold"
+  },
+  {
+   "row": 41,
+   "name": "Sleep",
+   "frames": 2,
+   "times": "50 50"
+  },
+  {
+   "row": 42,
+   "name": "Straightens her cuffs",
+   "frames": 3,
+   "times": "10 10 20"
+  },
+  {
+   "row": 43,
+   "name": "Without her spear",
+   "frames": 3,
+   "times": "held"
+  }
+ ]
+}

@@ -1,0 +1,219 @@
+{
+ "name": "Birch Deer, fawn",
+ "cell": [
+  96,
+  84
+ ],
+ "foot": [
+  42,
+  72
+ ],
+ "faces": "right; mirror for left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Stand down",
+   "frames": 2,
+   "times": "46 10",
+   "files": [
+    "01_stand_down_1.png",
+    "01_stand_down_2.png"
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Stand side",
+   "frames": 3,
+   "times": "46 10 30",
+   "files": [
+    "02_stand_side_1.png",
+    "02_stand_side_2.png",
+    "02_stand_side_3.png"
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Stand up",
+   "frames": 2,
+   "times": "46 10",
+   "files": [
+    "03_stand_up_1.png",
+    "03_stand_up_2.png"
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Walk down",
+   "frames": 4,
+   "times": "9 9 9 9",
+   "files": [
+    "04_walk_down_1.png",
+    "04_walk_down_2.png",
+    "04_walk_down_3.png",
+    "04_walk_down_4.png"
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Walk side",
+   "frames": 4,
+   "times": "9 9 9 9",
+   "files": [
+    "05_walk_side_1.png",
+    "05_walk_side_2.png",
+    "05_walk_side_3.png",
+    "05_walk_side_4.png"
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Walk up",
+   "frames": 4,
+   "times": "9 9 9 9",
+   "files": [
+    "06_walk_up_1.png",
+    "06_walk_up_2.png",
+    "06_walk_up_3.png",
+    "06_walk_up_4.png"
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Bounds away down",
+   "frames": 4,
+   "times": "5 8 5 5",
+   "files": [
+    "07_bounds_away_down_1.png",
+    "07_bounds_away_down_2.png",
+    "07_bounds_away_down_3.png",
+    "07_bounds_away_down_4.png"
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Bounds away side",
+   "frames": 4,
+   "times": "5 8 5 5",
+   "files": [
+    "08_bounds_away_side_1.png",
+    "08_bounds_away_side_2.png",
+    "08_bounds_away_side_3.png",
+    "08_bounds_away_side_4.png"
+   ]
+  },
+  {
+   "row": 8,
+   "name": "Bounds away up",
+   "frames": 4,
+   "times": "5 8 5 5",
+   "files": [
+    "09_bounds_away_up_1.png",
+    "09_bounds_away_up_2.png",
+    "09_bounds_away_up_3.png",
+    "09_bounds_away_up_4.png"
+   ]
+  },
+  {
+   "row": 9,
+   "name": "Grazes",
+   "frames": 3,
+   "times": "20 12 24",
+   "files": [
+    "10_grazes_1.png",
+    "10_grazes_2.png",
+    "10_grazes_3.png"
+   ]
+  },
+  {
+   "row": 10,
+   "name": "Notices you",
+   "frames": 2,
+   "times": "40 10",
+   "files": [
+    "11_notices_you_1.png",
+    "11_notices_you_2.png"
+   ]
+  },
+  {
+   "row": 11,
+   "name": "Stamps",
+   "frames": 2,
+   "times": "10 14",
+   "files": [
+    "12_stamps_1.png",
+    "12_stamps_2.png"
+   ]
+  },
+  {
+   "row": 12,
+   "name": "Turns and leaps",
+   "frames": 3,
+   "times": "7 6 10",
+   "files": [
+    "13_turns_and_leaps_1.png",
+    "13_turns_and_leaps_2.png",
+    "13_turns_and_leaps_3.png"
+   ]
+  },
+  {
+   "row": 13,
+   "name": "Skips about",
+   "frames": 2,
+   "times": "8 8",
+   "files": [
+    "14_skips_about_1.png",
+    "14_skips_about_2.png"
+   ]
+  },
+  {
+   "row": 14,
+   "name": "Wobbles",
+   "frames": 2,
+   "times": "14 14",
+   "files": [
+    "15_wobbles_1.png",
+    "15_wobbles_2.png"
+   ]
+  },
+  {
+   "row": 15,
+   "name": "Drinks",
+   "frames": 2,
+   "times": "16 10",
+   "files": [
+    "16_drinks_1.png",
+    "16_drinks_2.png"
+   ]
+  },
+  {
+   "row": 16,
+   "name": "Lie down",
+   "frames": 2,
+   "times": "40 14",
+   "files": [
+    "17_lie_down_1.png",
+    "17_lie_down_2.png"
+   ]
+  },
+  {
+   "row": 17,
+   "name": "Sleep",
+   "frames": 2,
+   "times": "44 44",
+   "files": [
+    "18_sleep_1.png",
+    "18_sleep_2.png"
+   ]
+  },
+  {
+   "row": 18,
+   "name": "Held in time",
+   "frames": 1,
+   "times": "hold",
+   "files": [
+    "19_held_in_time_1.png"
+   ]
+  }
+ ]
+}

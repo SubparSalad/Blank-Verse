@@ -1,0 +1,209 @@
+{
+ "name": "Bay Dolphin",
+ "cell": [
+  116,
+  116
+ ],
+ "foot": [
+  58,
+  92
+ ],
+ "faces": "right; mirror for left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Swims under water",
+   "frames": 4,
+   "times": "8 7 8 7",
+   "files": [
+    "01_swims_under_water_1.png",
+    "01_swims_under_water_2.png",
+    "01_swims_under_water_3.png",
+    "01_swims_under_water_4.png"
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Swims under water, down",
+   "frames": 4,
+   "times": "8 7 8 7",
+   "files": [
+    "02_swims_under_water_down_1.png",
+    "02_swims_under_water_down_2.png",
+    "02_swims_under_water_down_3.png",
+    "02_swims_under_water_down_4.png"
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Swims under water, up",
+   "frames": 4,
+   "times": "8 7 8 7",
+   "files": [
+    "03_swims_under_water_up_1.png",
+    "03_swims_under_water_up_2.png",
+    "03_swims_under_water_up_3.png",
+    "03_swims_under_water_up_4.png"
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Back cuts the water, side",
+   "frames": 4,
+   "times": "9 9 9 9",
+   "files": [
+    "04_back_cuts_the_water_side_1.png",
+    "04_back_cuts_the_water_side_2.png",
+    "04_back_cuts_the_water_side_3.png",
+    "04_back_cuts_the_water_side_4.png"
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Back cuts the water, down",
+   "frames": 4,
+   "times": "9 9 9 9",
+   "files": [
+    "05_back_cuts_the_water_down_1.png",
+    "05_back_cuts_the_water_down_2.png",
+    "05_back_cuts_the_water_down_3.png",
+    "05_back_cuts_the_water_down_4.png"
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Back cuts the water, up",
+   "frames": 4,
+   "times": "9 9 9 9",
+   "files": [
+    "06_back_cuts_the_water_up_1.png",
+    "06_back_cuts_the_water_up_2.png",
+    "06_back_cuts_the_water_up_3.png",
+    "06_back_cuts_the_water_up_4.png"
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Leaps, side",
+   "frames": 6,
+   "times": "5 6 10 6 5 6",
+   "files": [
+    "07_leaps_side_1.png",
+    "07_leaps_side_2.png",
+    "07_leaps_side_3.png",
+    "07_leaps_side_4.png",
+    "07_leaps_side_5.png",
+    "07_leaps_side_6.png"
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Leaps, down",
+   "frames": 6,
+   "times": "5 6 10 6 5 6",
+   "files": [
+    "08_leaps_down_1.png",
+    "08_leaps_down_2.png",
+    "08_leaps_down_3.png",
+    "08_leaps_down_4.png",
+    "08_leaps_down_5.png",
+    "08_leaps_down_6.png"
+   ]
+  },
+  {
+   "row": 8,
+   "name": "Leaps, up",
+   "frames": 6,
+   "times": "5 6 10 6 5 6",
+   "files": [
+    "09_leaps_up_1.png",
+    "09_leaps_up_2.png",
+    "09_leaps_up_3.png",
+    "09_leaps_up_4.png",
+    "09_leaps_up_5.png",
+    "09_leaps_up_6.png"
+   ]
+  },
+  {
+   "row": 9,
+   "name": "Leaps and spins",
+   "frames": 3,
+   "times": "5 5 5",
+   "files": [
+    "10_leaps_and_spins_1.png",
+    "10_leaps_and_spins_2.png",
+    "10_leaps_and_spins_3.png"
+   ]
+  },
+  {
+   "row": 10,
+   "name": "Looks out at you",
+   "frames": 2,
+   "times": "24 40",
+   "files": [
+    "11_looks_out_at_you_1.png",
+    "11_looks_out_at_you_2.png"
+   ]
+  },
+  {
+   "row": 11,
+   "name": "Chatters",
+   "frames": 2,
+   "times": "6 6",
+   "files": [
+    "12_chatters_1.png",
+    "12_chatters_2.png"
+   ]
+  },
+  {
+   "row": 12,
+   "name": "Dances on its tail",
+   "frames": 2,
+   "times": "7 7",
+   "files": [
+    "13_dances_on_its_tail_1.png",
+    "13_dances_on_its_tail_2.png"
+   ]
+  },
+  {
+   "row": 13,
+   "name": "Waves a flipper",
+   "frames": 2,
+   "times": "12 12",
+   "files": [
+    "14_waves_a_flipper_1.png",
+    "14_waves_a_flipper_2.png"
+   ]
+  },
+  {
+   "row": 14,
+   "name": "Slaps its tail",
+   "frames": 2,
+   "times": "10 8",
+   "files": [
+    "15_slaps_its_tail_1.png",
+    "15_slaps_its_tail_2.png"
+   ]
+  },
+  {
+   "row": 15,
+   "name": "Rests at the surface",
+   "frames": 2,
+   "times": "60 60",
+   "files": [
+    "16_rests_at_the_surface_1.png",
+    "16_rests_at_the_surface_2.png"
+   ]
+  },
+  {
+   "row": 16,
+   "name": "Held in time",
+   "frames": 1,
+   "times": "hold",
+   "files": [
+    "17_held_in_time_1.png"
+   ]
+  }
+ ]
+}

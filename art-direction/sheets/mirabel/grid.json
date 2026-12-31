@@ -1,0 +1,139 @@
+{
+ "name": "Mirabel",
+ "cell": [
+  160,
+  152
+ ],
+ "foot": [
+  70,
+  136
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Stand down",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 1,
+   "name": "Stand side",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 2,
+   "name": "Stand up",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 3,
+   "name": "Walk down",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 4,
+   "name": "Walk side",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 5,
+   "name": "Walk up",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 6,
+   "name": "Talk",
+   "frames": 3,
+   "times": "10 8 10"
+  },
+  {
+   "row": 7,
+   "name": "In the air for ten years",
+   "frames": 1,
+   "times": "600"
+  },
+  {
+   "row": 8,
+   "name": "She comes down",
+   "frames": 3,
+   "times": "6 8 40"
+  },
+  {
+   "row": 9,
+   "name": "Did you SEE?",
+   "frames": 2,
+   "times": "8 8"
+  },
+  {
+   "row": 10,
+   "name": "You\u2019ve gone OLD",
+   "frames": 2,
+   "times": "40 40"
+  },
+  {
+   "row": 11,
+   "name": "It doesn\u2019t come out",
+   "frames": 2,
+   "times": "20 30"
+  },
+  {
+   "row": 12,
+   "name": "I DID it!",
+   "frames": 3,
+   "times": "24 8 8"
+  },
+  {
+   "row": 13,
+   "name": "Come ON!",
+   "frames": 4,
+   "times": "6 6 6 6"
+  },
+  {
+   "row": 14,
+   "name": "Cough",
+   "frames": 2,
+   "times": "7 10"
+  },
+  {
+   "row": 15,
+   "name": "Reaches up for a hug",
+   "frames": 1,
+   "times": "60"
+  },
+  {
+   "row": 16,
+   "name": "Swings her legs",
+   "frames": 4,
+   "times": "10 6 10 6"
+  },
+  {
+   "row": 17,
+   "name": "Laugh",
+   "frames": 2,
+   "times": "8 8"
+  },
+  {
+   "row": 18,
+   "name": "Surprise",
+   "frames": 1,
+   "times": "40"
+  },
+  {
+   "row": 19,
+   "name": "Sad",
+   "frames": 1,
+   "times": "60"
+  },
+  {
+   "row": 20,
+   "name": "Shy",
+   "frames": 1,
+   "times": "50"
+  }
+ ]
+}

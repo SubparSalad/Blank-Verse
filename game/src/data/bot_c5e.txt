@@ -1,0 +1,65 @@
+rate 300
+skip 1
+opt control 2
+new
+set canhold
+set ch1hold
+set joinzen
+set joinbri
+set joineva
+set jointor
+set celwake
+set galface
+set dreydone
+set err_names
+set pair_names_tor
+set left1
+set ch1axe
+set ch 5
+party caz,sev,zen,tor,bri,eva 38
+set st 56
+set ch 6
+set pair_glass_zen
+set pair_barley_caz
+room solheld
+until 20 free
+play ep3
+until 100 free
+print supper
+use sup_sev
+until 20 free
+use sup_zen
+until 20 free
+use sup_bri
+until 20 free
+use sup_eva
+until 20 free
+use sup_tor
+until 20 free
+use sup_king
+until 20 free
+use sup_bra
+until 20 free
+shot supper
+rate 300
+play sup_end
+until 200 lastmorn
+rate 1
+skip 0
+wait .8
+shot morn
+tap ok
+wait 1
+shot blank
+wait 3
+shot morn2
+tap ok
+wait 3.6
+shot late
+skip 1
+rate 300
+until 60 !lastmorn
+print answered
+wait 90
+print after
+quit

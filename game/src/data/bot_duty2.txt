@@ -1,0 +1,154 @@
+rate 300
+skip 1
+opt control 2
+new
+set ch 2
+set st 26
+set ch2wall
+set joinzen
+set joinbri
+set vespin
+set weddingfail
+set toastdone
+party caz,sev,zen,bri 10
+room kessel
+until 20 free
+set err_goat 0
+set goatbun 0
+set pair_goat_caz 1
+set pair_goat_zen 0
+set job_goat
+play err_goat_caz
+until 30 free
+use baker
+until 40 free
+use schol
+until 40 free
+until 1 err_goat
+print goat caz
+set err_goat 0
+set goatbun 0
+set pair_goat_caz 0
+set pair_goat_zen 1
+set job_goat
+play err_goat_zen
+until 30 free
+use baker
+until 40 free
+use schol
+until 40 free
+until 1 err_goat
+print goat zen
+set err_book 0
+set goatbun 0
+set pair_book_sev 1
+set pair_book_bri 0
+set job_book
+play err_book_sev
+until 30 free
+use schol
+until 40 free
+until 1 err_book
+print book sev
+set err_book 0
+set goatbun 0
+set pair_book_sev 0
+set pair_book_bri 1
+set job_book
+play err_book_bri
+until 30 free
+use schol
+until 40 free
+until 1 err_book
+print book bri
+set err_pump 0
+set goatbun 0
+set pair_pump_sev 1
+set pair_pump_zen 0
+set job_pump
+play err_pump_sev
+until 30 free
+use pump
+until 40 free
+until 1 err_pump
+print pump sev
+set err_pump 0
+set goatbun 0
+set pair_pump_sev 0
+set pair_pump_zen 1
+set job_pump
+play err_pump_zen
+until 30 free
+use pump
+until 40 free
+until 1 err_pump
+print pump zen
+room vesperine
+until 20 free
+set err_plates 0
+set goatbun 0
+set pair_plates_bri 1
+set pair_plates_zen 0
+set job_plates
+play err_plates_bri
+until 30 free
+use plates
+until 40 free
+until 1 err_plates
+print plates bri
+set err_plates 0
+set goatbun 0
+set pair_plates_bri 0
+set pair_plates_zen 1
+set job_plates
+play err_plates_zen
+until 30 free
+use plates
+until 40 free
+until 1 err_plates
+print plates zen
+set err_race 0
+set goatbun 0
+set pair_race_bri 1
+set pair_race_sev 0
+set job_race
+play err_race_bri
+until 30 free
+use vrow
+until 40 free
+until 1 err_race
+print race bri
+set err_race 0
+set goatbun 0
+set pair_race_bri 0
+set pair_race_sev 1
+set job_race
+play err_race_sev
+until 30 free
+use vrow
+until 40 free
+until 1 err_race
+print race sev
+set err_lotte 0
+set goatbun 0
+set pair_lotte_caz 1
+set pair_lotte_bri 0
+set job_lotte
+play err_lotte_caz
+until 30 free
+use boatland
+until 40 free
+until 1 err_lotte
+print lotte caz
+set err_lotte 0
+set goatbun 0
+set pair_lotte_caz 0
+set pair_lotte_bri 1
+set job_lotte
+play err_lotte_bri
+until 30 free
+use boatland
+until 40 free
+until 1 err_lotte
+print lotte bri
+quit

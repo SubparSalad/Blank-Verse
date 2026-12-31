@@ -1,0 +1,131 @@
+{
+ "name": "Evariste: skills",
+ "cell": [
+  359,
+  290
+ ],
+ "anchor": [
+  113,
+  235
+ ],
+ "anchor_is": "the floor point named in each note; faces right",
+ "unit": "times in 1/60 second",
+ "faces": "right",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Good Wall",
+   "times": "17 5 4 4 5 6 7",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "One slow blow that breaks a guard into blocks. Verve 18. Anchor at Evariste’s feet",
+   "frames": [
+    "01_good_wall_1.png",
+    "01_good_wall_2.png",
+    "01_good_wall_3.png",
+    "01_good_wall_4.png",
+    "01_good_wall_5.png",
+    "01_good_wall_6.png",
+    "01_good_wall_7.png"
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Down Tools",
+   "times": "10 10 3 4 4 7",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "The tools drop and somebody puts a cup of tea there. Then use the stopped time sheet. Verve 25. Anchor on the floor under the foe",
+   "frames": [
+    "02_down_tools_1.png",
+    "02_down_tools_2.png",
+    "02_down_tools_3.png",
+    "02_down_tools_4.png",
+    "02_down_tools_5.png",
+    "02_down_tools_6.png"
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Meant to Stay",
+   "times": "5 5 5 5 6 8 40 40 10",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "A wall goes up course by course. Hold the seventh and eighth while it lasts. Verve 25. Anchor on the floor in front of the party",
+   "frames": [
+    "03_meant_to_stay_1.png",
+    "03_meant_to_stay_2.png",
+    "03_meant_to_stay_3.png",
+    "03_meant_to_stay_4.png",
+    "03_meant_to_stay_5.png",
+    "03_meant_to_stay_6.png",
+    "03_meant_to_stay_7.png",
+    "03_meant_to_stay_8.png",
+    "03_meant_to_stay_9.png"
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Plumb Line",
+   "times": "8 6 4 6 6 6 8 8 6",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "A plumb bob marks the line and the floor runs along it, then up. Verve 24. Anchor at Evariste’s feet",
+   "frames": [
+    "04_plumb_line_1.png",
+    "04_plumb_line_2.png",
+    "04_plumb_line_3.png",
+    "04_plumb_line_4.png",
+    "04_plumb_line_5.png",
+    "04_plumb_line_6.png",
+    "04_plumb_line_7.png",
+    "04_plumb_line_8.png",
+    "04_plumb_line_9.png"
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Foundation",
+   "times": "6 6 6 6 8 8 10 10",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "A course of stone is laid under everyone, and they stand steadier. Verve 28. Anchor on the floor in the middle of the party",
+   "frames": [
+    "05_foundation_1.png",
+    "05_foundation_2.png",
+    "05_foundation_3.png",
+    "05_foundation_4.png",
+    "05_foundation_5.png",
+    "05_foundation_6.png",
+    "05_foundation_7.png",
+    "05_foundation_8.png"
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Bend Your Knees",
+   "times": "14 12 12 4 5 8 8 8 10 14",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "The hammer is lifted properly, once. Shake the view on the fifth drawing. Verve 100. Anchor at Evariste’s feet",
+   "frames": [
+    "06_bend_your_knees_1.png",
+    "06_bend_your_knees_2.png",
+    "06_bend_your_knees_3.png",
+    "06_bend_your_knees_4.png",
+    "06_bend_your_knees_5.png",
+    "06_bend_your_knees_6.png",
+    "06_bend_your_knees_7.png",
+    "06_bend_your_knees_8.png",
+    "06_bend_your_knees_9.png",
+    "06_bend_your_knees_10.png"
+   ]
+  }
+ ]
+}

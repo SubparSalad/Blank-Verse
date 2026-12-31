@@ -1,0 +1,284 @@
+{
+ "name": "Traveller\u2019s trunk",
+ "what": "the common chest. Locked, it rattles its chain",
+ "cell": [
+  76,
+  65
+ ],
+ "ground_point": [
+  38,
+  55
+ ],
+ "solid": [
+  44,
+  28
+ ],
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Shut",
+   "frames": 4,
+   "times": "22 16 22 16",
+   "lights": [
+    [
+     [
+      38,
+      51,
+      "ffb450",
+      50
+     ]
+    ],
+    [
+     [
+      39,
+      51,
+      "ffb450",
+      50
+     ]
+    ],
+    [
+     [
+      38,
+      51,
+      "ffb450",
+      50
+     ]
+    ],
+    [
+     [
+      37,
+      51,
+      "ffb450",
+      50
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Opening",
+   "frames": 6,
+   "times": "7 5 5 5 6 held",
+   "lights": [
+    [
+     [
+      38,
+      51,
+      "ffb450",
+      50
+     ]
+    ],
+    [
+     [
+      37,
+      45,
+      "ffb450",
+      50
+     ]
+    ],
+    [
+     [
+      36,
+      26,
+      "c0601a",
+      35
+     ]
+    ],
+    [
+     [
+      39,
+      13,
+      "c0601a",
+      35
+     ]
+    ],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Empty",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Locked",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      38,
+      51,
+      "ffb450",
+      50
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Rattles",
+   "frames": 4,
+   "times": "4 4 4 12",
+   "lights": [
+    [
+     [
+      42,
+      51,
+      "ffb450",
+      50
+     ]
+    ],
+    [
+     [
+      34,
+      51,
+      "ffb450",
+      50
+     ]
+    ],
+    [
+     [
+      40,
+      51,
+      "ffb450",
+      50
+     ]
+    ],
+    [
+     [
+      38,
+      51,
+      "ffb450",
+      50
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Shut, turned left",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      29,
+      50,
+      "ffb450",
+      50
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Opening, turned left",
+   "frames": 5,
+   "times": "5 5 5 6 held",
+   "lights": [
+    [
+     [
+      28,
+      44,
+      "ffb450",
+      50
+     ]
+    ],
+    [
+     [
+      33,
+      25,
+      "c0601a",
+      35
+     ]
+    ],
+    [
+     [
+      46,
+      14,
+      "c0601a",
+      35
+     ]
+    ],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Empty, turned left",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 8,
+   "name": "Shut, turned right",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      47,
+      50,
+      "ffb450",
+      50
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 9,
+   "name": "Opening, turned right",
+   "frames": 5,
+   "times": "5 5 5 6 held",
+   "lights": [
+    [
+     [
+      46,
+      45,
+      "ffb450",
+      50
+     ]
+    ],
+    [
+     [
+      39,
+      26,
+      "c0601a",
+      35
+     ]
+    ],
+    [
+     [
+      32,
+      14,
+      "c0601a",
+      35
+     ]
+    ],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 10,
+   "name": "Empty, turned right",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  }
+ ]
+}

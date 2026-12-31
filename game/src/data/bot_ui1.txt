@@ -1,0 +1,32 @@
+rate 1
+opt control 2
+skip 0
+title
+wait 2.2
+shot u_title
+begin
+wait 1.2
+shot u_card
+skip 1
+until 60 free
+skip 0
+room underfoot
+party caz,sev,zen,bri 8 120
+wait 1
+say caz smile I looked up. Then I looked up again, because the first time it did not seem to have finished being that tall.
+wait 6
+shot u_say
+tap ok
+wait .5
+say gal base Lad. Don’t look up.
+wait 3
+shot u_gal
+tap ok
+wait .5
+map underfoot
+wait 1
+shot u_map
+set bigmap 1
+wait .5
+shot u_bigmap
+quit

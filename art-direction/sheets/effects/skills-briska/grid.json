@@ -1,0 +1,127 @@
+{
+ "name": "Briska: skills",
+ "cell": [
+  302,
+  139
+ ],
+ "anchor": [
+  157,
+  113
+ ],
+ "anchor_is": "the floor point named in each note; faces right",
+ "unit": "times in 1/60 second",
+ "faces": "right",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Both Pockets",
+   "times": "7 3 2 3 3 4 5 5",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Two quick cuts and a third, and something drops out of a pocket. Verve 12. Anchor at Briska’s feet",
+   "frames": [
+    "01_both_pockets_1.png",
+    "01_both_pockets_2.png",
+    "01_both_pockets_3.png",
+    "01_both_pockets_4.png",
+    "01_both_pockets_5.png",
+    "01_both_pockets_6.png",
+    "01_both_pockets_7.png",
+    "01_both_pockets_8.png"
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Hands Off",
+   "times": "8 3 3 4 6",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "A tap where it is least expected, and a knot. Then use the stopped time sheet. Verve 25. Anchor on the floor under the foe",
+   "frames": [
+    "02_hands_off_1.png",
+    "02_hands_off_2.png",
+    "02_hands_off_3.png",
+    "02_hands_off_4.png",
+    "02_hands_off_5.png"
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Family Argument",
+   "times": "8 6 6 6 8 4 4 6",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Silver, green, silver, green, then both at once. Verve 20. Anchor at Briska’s feet",
+   "frames": [
+    "03_family_argument_1.png",
+    "03_family_argument_2.png",
+    "03_family_argument_3.png",
+    "03_family_argument_4.png",
+    "03_family_argument_5.png",
+    "03_family_argument_6.png",
+    "03_family_argument_7.png",
+    "03_family_argument_8.png"
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Rope Trick",
+   "times": "3 3 3 3",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Three small knives on one long string. Flies right. Verve 18",
+   "frames": [
+    "04_rope_trick_1.png",
+    "04_rope_trick_2.png",
+    "04_rope_trick_3.png",
+    "04_rope_trick_4.png"
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Not Here",
+   "times": "8 4 4 8 20 30 8 10",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "A smoke pot bursts and hides the whole party. Verve 20. Anchor on the floor in the middle of them",
+   "frames": [
+    "05_not_here_1.png",
+    "05_not_here_2.png",
+    "05_not_here_3.png",
+    "05_not_here_4.png",
+    "05_not_here_5.png",
+    "05_not_here_6.png",
+    "05_not_here_7.png",
+    "05_not_here_8.png"
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Out Before the Bell",
+   "times": "12 6 6 6 6 6 6 6 8 8 10 12",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Cuts from every side, footprints walking off, and only then the big one lands. Verve 100. Anchor on the floor under the foe",
+   "frames": [
+    "06_out_before_the_bell_1.png",
+    "06_out_before_the_bell_2.png",
+    "06_out_before_the_bell_3.png",
+    "06_out_before_the_bell_4.png",
+    "06_out_before_the_bell_5.png",
+    "06_out_before_the_bell_6.png",
+    "06_out_before_the_bell_7.png",
+    "06_out_before_the_bell_8.png",
+    "06_out_before_the_bell_9.png",
+    "06_out_before_the_bell_10.png",
+    "06_out_before_the_bell_11.png",
+    "06_out_before_the_bell_12.png"
+   ]
+  }
+ ]
+}

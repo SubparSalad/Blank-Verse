@@ -1,0 +1,126 @@
+{
+ "name": "Farm duck",
+ "cell": [
+  88,
+  72
+ ],
+ "foot": [
+  42,
+  60
+ ],
+ "coats": [
+  "white",
+  "khaki",
+  "pied"
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Stand down",
+   "frames": 3,
+   "times": "40 40 6"
+  },
+  {
+   "row": 1,
+   "name": "Stand side",
+   "frames": 3,
+   "times": "40 40 6"
+  },
+  {
+   "row": 2,
+   "name": "Stand up",
+   "frames": 2,
+   "times": "40 40"
+  },
+  {
+   "row": 3,
+   "name": "Walk down",
+   "frames": 4,
+   "times": "6 6 6 6"
+  },
+  {
+   "row": 4,
+   "name": "Walk side",
+   "frames": 4,
+   "times": "6 6 6 6"
+  },
+  {
+   "row": 5,
+   "name": "Walk up",
+   "frames": 4,
+   "times": "6 6 6 6"
+  },
+  {
+   "row": 6,
+   "name": "Run",
+   "frames": 4,
+   "times": "4 4 4 4"
+  },
+  {
+   "row": 7,
+   "name": "Quacks",
+   "frames": 4,
+   "times": "6 9 6 12"
+  },
+  {
+   "row": 8,
+   "name": "Wags its tail",
+   "frames": 3,
+   "times": "4 4 4"
+  },
+  {
+   "row": 9,
+   "name": "Flaps",
+   "frames": 3,
+   "times": "4 4 5"
+  },
+  {
+   "row": 10,
+   "name": "Nibbles the ground",
+   "frames": 3,
+   "times": "6 6 6"
+  },
+  {
+   "row": 11,
+   "name": "Preens",
+   "frames": 3,
+   "times": "10 12 10"
+  },
+  {
+   "row": 12,
+   "name": "Looks up",
+   "frames": 2,
+   "times": "30 20"
+  },
+  {
+   "row": 13,
+   "name": "Sits",
+   "frames": 2,
+   "times": "50 30"
+  },
+  {
+   "row": 14,
+   "name": "Asleep, head tucked",
+   "frames": 2,
+   "times": "56 56"
+  },
+  {
+   "row": 15,
+   "name": "Swims",
+   "frames": 3,
+   "times": "14 14 14"
+  },
+  {
+   "row": 16,
+   "name": "Dabbles, tail in the air",
+   "frames": 4,
+   "times": "8 16 16 14"
+  },
+  {
+   "row": 17,
+   "name": "Held in time",
+   "frames": 1,
+   "times": "hold"
+  }
+ ]
+}

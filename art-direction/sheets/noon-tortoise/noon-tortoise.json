@@ -1,0 +1,146 @@
+{
+ "name": "Noon Tortoise",
+ "cell": [
+  248,
+  160
+ ],
+ "ground_point": [
+  140,
+  21
+ ],
+ "faces": "left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Idle",
+   "detail": "dozes, one hour lit",
+   "frames": [
+    "01_idle_1.png",
+    "01_idle_2.png",
+    "01_idle_3.png",
+    "01_idle_4.png"
+   ],
+   "times": "18 16 18 14"
+  },
+  {
+   "row": 1,
+   "name": "Walk",
+   "detail": "plods",
+   "frames": [
+    "02_walk_1.png",
+    "02_walk_2.png",
+    "02_walk_3.png",
+    "02_walk_4.png"
+   ],
+   "times": "12 10 12 10"
+  },
+  {
+   "row": 2,
+   "name": "Hours climb",
+   "detail": "each turn lights more of the dial",
+   "frames": [
+    "03_hours_climb_1.png",
+    "03_hours_climb_2.png",
+    "03_hours_climb_3.png"
+   ],
+   "times": "hold hold hold"
+  },
+  {
+   "row": 3,
+   "name": "Warning 1",
+   "detail": "draws its neck back",
+   "frames": [
+    "04_warning_1_1.png",
+    "04_warning_1_2.png"
+   ],
+   "times": "12 24"
+  },
+  {
+   "row": 4,
+   "name": "Attack 1",
+   "detail": "snaps the long way",
+   "frames": [
+    "05_attack_1_1.png",
+    "05_attack_1_2.png",
+    "05_attack_1_3.png",
+    "05_attack_1_4.png"
+   ],
+   "times": "4 8 14 12"
+  },
+  {
+   "row": 5,
+   "name": "Warning 2",
+   "detail": "noon: the whole dial lights and it rears",
+   "frames": [
+    "06_warning_2_1.png",
+    "06_warning_2_2.png",
+    "06_warning_2_3.png"
+   ],
+   "times": "14 14 26"
+  },
+  {
+   "row": 6,
+   "name": "Attack 2",
+   "detail": "slams down and flashes",
+   "frames": [
+    "07_attack_2_1.png",
+    "07_attack_2_2.png",
+    "07_attack_2_3.png"
+   ],
+   "times": "6 16 30"
+  },
+  {
+   "row": 7,
+   "name": "Shell",
+   "detail": "pulls in and waits",
+   "frames": [
+    "08_shell_1.png",
+    "08_shell_2.png"
+   ],
+   "times": "10 hold"
+  },
+  {
+   "row": 8,
+   "name": "Hit",
+   "detail": "",
+   "frames": [
+    "09_hit_1.png"
+   ],
+   "times": "28"
+  },
+  {
+   "row": 9,
+   "name": "Held in time",
+   "detail": "",
+   "frames": [
+    "10_held_in_time_1.png"
+   ],
+   "times": "hold"
+  },
+  {
+   "row": 10,
+   "name": "Staggered",
+   "detail": "tipped onto its back",
+   "frames": [
+    "11_staggered_1.png",
+    "11_staggered_2.png"
+   ],
+   "times": "14 14"
+  },
+  {
+   "row": 11,
+   "name": "Defeated",
+   "detail": "goes to sleep inside",
+   "frames": [
+    "12_defeated_1.png",
+    "12_defeated_2.png",
+    "12_defeated_3.png"
+   ],
+   "times": "16 16 hold"
+  }
+ ],
+ "title": "Noon Tortoise",
+ "sub": "Desert foe. Its shell counts the hours, and noon is bad news. # drawings.",
+ "spoiler": null
+}

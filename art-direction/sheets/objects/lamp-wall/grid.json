@@ -1,0 +1,114 @@
+{
+ "name": "Wall lantern",
+ "what": "beside a door or along a passage",
+ "cell": [
+  33,
+  35
+ ],
+ "ground_point": [
+  13,
+  74
+ ],
+ "solid": null,
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Out",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Catching",
+   "frames": 4,
+   "times": "5 4 6 held",
+   "lights": [
+    [
+     [
+      22,
+      22,
+      "c0601a",
+      48
+     ]
+    ],
+    [],
+    [
+     [
+      22,
+      22,
+      "c0601a",
+      48
+     ]
+    ],
+    [
+     [
+      22,
+      22,
+      "ffb450",
+      68
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Burning",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      22,
+      22,
+      "ffb450",
+      68
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Stirred by the wind",
+   "frames": 4,
+   "times": "14 10 14 10",
+   "lights": [
+    [
+     [
+      22,
+      22,
+      "ffb450",
+      68
+     ]
+    ],
+    [
+     [
+      24,
+      22,
+      "ffb450",
+      68
+     ]
+    ],
+    [
+     [
+      22,
+      22,
+      "ffb450",
+      68
+     ]
+    ],
+    [
+     [
+      20,
+      22,
+      "ffb450",
+      68
+     ]
+    ]
+   ]
+  }
+ ]
+}

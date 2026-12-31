@@ -1,0 +1,86 @@
+{
+ "name": "Biscuit tin",
+ "what": "the small one, for kitchens and shelves",
+ "cell": [
+  41,
+  33
+ ],
+ "ground_point": [
+  26,
+  25
+ ],
+ "solid": [
+  22,
+  22
+ ],
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Shut",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      26,
+      7,
+      "ffb450",
+      24
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Opening",
+   "frames": 6,
+   "times": "7 5 5 5 6 held",
+   "lights": [
+    [
+     [
+      25,
+      7,
+      "ffb450",
+      24
+     ]
+    ],
+    [
+     [
+      24,
+      7,
+      "ffb450",
+      24
+     ]
+    ],
+    [
+     [
+      17,
+      6,
+      "ffb450",
+      12
+     ]
+    ],
+    [
+     [
+      10,
+      10,
+      "ffb450",
+      12
+     ]
+    ],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Empty",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "name": "Harbour Cat",
+ "cell": [
+  96,
+  84
+ ],
+ "foot": [
+  48,
+  68
+ ],
+ "coats": [
+  "ginger",
+  "tabby",
+  "black",
+  "calico"
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Stand down",
+   "frames": 3,
+   "times": "40 40 6"
+  },
+  {
+   "row": 1,
+   "name": "Stand side",
+   "frames": 3,
+   "times": "40 40 6"
+  },
+  {
+   "row": 2,
+   "name": "Stand up",
+   "frames": 2,
+   "times": "40 40"
+  },
+  {
+   "row": 3,
+   "name": "Walk down",
+   "frames": 4,
+   "times": "7 7 7 7"
+  },
+  {
+   "row": 4,
+   "name": "Walk side",
+   "frames": 4,
+   "times": "7 7 7 7"
+  },
+  {
+   "row": 5,
+   "name": "Walk up",
+   "frames": 4,
+   "times": "7 7 7 7"
+  },
+  {
+   "row": 6,
+   "name": "Run",
+   "frames": 5,
+   "times": "5 5 5 5 5"
+  },
+  {
+   "row": 7,
+   "name": "Sits",
+   "frames": 4,
+   "times": "60 14 20 40"
+  },
+  {
+   "row": 8,
+   "name": "Sits, facing us",
+   "frames": 3,
+   "times": "60 40 8"
+  },
+  {
+   "row": 9,
+   "name": "Watches the sea",
+   "frames": 3,
+   "times": "70 40 40"
+  },
+  {
+   "row": 10,
+   "name": "Meows",
+   "frames": 2,
+   "times": "6 20"
+  },
+  {
+   "row": 11,
+   "name": "Washes a paw",
+   "frames": 4,
+   "times": "9 9 11 9"
+  },
+  {
+   "row": 12,
+   "name": "Stretches",
+   "frames": 3,
+   "times": "12 26 20"
+  },
+  {
+   "row": 13,
+   "name": "Arches its back",
+   "frames": 2,
+   "times": "7 7"
+  },
+  {
+   "row": 14,
+   "name": "Creeps, then pounces",
+   "frames": 5,
+   "times": "16 16 12 8 18"
+  },
+  {
+   "row": 15,
+   "name": "Bats at something",
+   "frames": 3,
+   "times": "10 6 9"
+  },
+  {
+   "row": 16,
+   "name": "Rubs against you",
+   "frames": 2,
+   "times": "16 16"
+  },
+  {
+   "row": 17,
+   "name": "Eats",
+   "frames": 2,
+   "times": "9 9"
+  },
+  {
+   "row": 18,
+   "name": "Startled",
+   "frames": 2,
+   "times": "5 10"
+  },
+  {
+   "row": 19,
+   "name": "Loafs",
+   "frames": 3,
+   "times": "50 50 60"
+  },
+  {
+   "row": 20,
+   "name": "Belly up",
+   "frames": 2,
+   "times": "18 18"
+  },
+  {
+   "row": 21,
+   "name": "Asleep, tail over nose",
+   "frames": 3,
+   "times": "60 60 8"
+  },
+  {
+   "row": 22,
+   "name": "Held in time",
+   "frames": 1,
+   "times": "hold"
+  }
+ ]
+}

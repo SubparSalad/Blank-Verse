@@ -1,0 +1,120 @@
+{
+ "name": "Chick",
+ "cell": [
+  48,
+  40
+ ],
+ "foot": [
+  22,
+  32
+ ],
+ "coats": [
+  "yellow",
+  "striped",
+  "dusky"
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Stand down",
+   "frames": 3,
+   "times": "36 36 6"
+  },
+  {
+   "row": 1,
+   "name": "Stand side",
+   "frames": 3,
+   "times": "36 36 6"
+  },
+  {
+   "row": 2,
+   "name": "Stand up",
+   "frames": 2,
+   "times": "36 36"
+  },
+  {
+   "row": 3,
+   "name": "Walk down",
+   "frames": 4,
+   "times": "5 5 5 5"
+  },
+  {
+   "row": 4,
+   "name": "Walk side",
+   "frames": 4,
+   "times": "5 5 5 5"
+  },
+  {
+   "row": 5,
+   "name": "Walk up",
+   "frames": 4,
+   "times": "5 5 5 5"
+  },
+  {
+   "row": 6,
+   "name": "Run",
+   "frames": 4,
+   "times": "3 3 3 3"
+  },
+  {
+   "row": 7,
+   "name": "Peeps",
+   "frames": 2,
+   "times": "10 14"
+  },
+  {
+   "row": 8,
+   "name": "Pecks",
+   "frames": 3,
+   "times": "7 5 12"
+  },
+  {
+   "row": 9,
+   "name": "Hops",
+   "frames": 3,
+   "times": "5 7 7"
+  },
+  {
+   "row": 10,
+   "name": "Flaps",
+   "frames": 2,
+   "times": "3 3"
+  },
+  {
+   "row": 11,
+   "name": "Looks up at you",
+   "frames": 3,
+   "times": "30 30 6"
+  },
+  {
+   "row": 12,
+   "name": "Scratches",
+   "frames": 2,
+   "times": "5 5"
+  },
+  {
+   "row": 13,
+   "name": "Sits",
+   "frames": 2,
+   "times": "50 30"
+  },
+  {
+   "row": 14,
+   "name": "Asleep",
+   "frames": 2,
+   "times": "50 50"
+  },
+  {
+   "row": 15,
+   "name": "Startled",
+   "frames": 2,
+   "times": "5 9"
+  },
+  {
+   "row": 16,
+   "name": "Held in time",
+   "frames": 1,
+   "times": "hold"
+  }
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "name": "Snagjaw",
+ "cell": [
+  280,
+  182
+ ],
+ "ground_point": [
+  152,
+  26
+ ],
+ "faces": "left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Idle",
+   "detail": "old, slow and patient",
+   "frames": [
+    "01_idle_1.png",
+    "01_idle_2.png",
+    "01_idle_3.png",
+    "01_idle_4.png"
+   ],
+   "times": "18 14 18 10"
+  },
+  {
+   "row": 1,
+   "name": "Walk",
+   "detail": "a heavy, rolling plod",
+   "frames": [
+    "02_walk_1.png",
+    "02_walk_2.png",
+    "02_walk_3.png",
+    "02_walk_4.png"
+   ],
+   "times": "11 11 11 11"
+  },
+  {
+   "row": 2,
+   "name": "Lure",
+   "detail": "sits like a rock and wriggles its tongue",
+   "frames": [
+    "03_lure_1.png",
+    "03_lure_2.png",
+    "03_lure_3.png"
+   ],
+   "times": "18 12 18"
+  },
+  {
+   "row": 3,
+   "name": "Warning 1",
+   "detail": "draws its head back, jaws open",
+   "frames": [
+    "04_warning_1_1.png",
+    "04_warning_1_2.png",
+    "04_warning_1_3.png"
+   ],
+   "times": "10 8 16"
+  },
+  {
+   "row": 4,
+   "name": "Attack 1",
+   "detail": "the neck shoots out and snaps",
+   "frames": [
+    "05_attack_1_1.png",
+    "05_attack_1_2.png",
+    "05_attack_1_3.png",
+    "05_attack_1_4.png"
+   ],
+   "times": "3 12 8 10"
+  },
+  {
+   "row": 5,
+   "name": "Warning 2",
+   "detail": "hunkers into the mud",
+   "frames": [
+    "06_warning_2_1.png",
+    "06_warning_2_2.png",
+    "06_warning_2_3.png"
+   ],
+   "times": "10 10 16"
+  },
+  {
+   "row": 6,
+   "name": "Attack 2",
+   "detail": "heaves up and crashes down",
+   "frames": [
+    "07_attack_2_1.png",
+    "07_attack_2_2.png",
+    "07_attack_2_3.png",
+    "07_attack_2_4.png"
+   ],
+   "times": "8 6 16 12"
+  },
+  {
+   "row": 7,
+   "name": "Hit",
+   "detail": "",
+   "frames": [
+    "08_hit_1.png"
+   ],
+   "times": "28"
+  },
+  {
+   "row": 8,
+   "name": "Held in time",
+   "detail": "",
+   "frames": [
+    "09_held_in_time_1.png"
+   ],
+   "times": "hold"
+  },
+  {
+   "row": 9,
+   "name": "Staggered",
+   "detail": "over on its back",
+   "frames": [
+    "10_staggered_1.png",
+    "10_staggered_2.png"
+   ],
+   "times": "14 14"
+  },
+  {
+   "row": 10,
+   "name": "Defeated",
+   "detail": "shuts itself in and peeks out",
+   "frames": [
+    "11_defeated_1.png",
+    "11_defeated_2.png",
+    "11_defeated_3.png"
+   ],
+   "times": "10 12 hold"
+  }
+ ],
+ "title": "Snagjaw",
+ "sub": "Swamp foe. Looks like a mossy rock until something comes to see the red thing wriggling. # drawings.",
+ "spoiler": null
+}

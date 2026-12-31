@@ -1,0 +1,129 @@
+{
+ "name": "Lamp Walker",
+ "cell": [
+  144,
+  120
+ ],
+ "ground_point": [
+  76,
+  16
+ ],
+ "faces": "left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Idle",
+   "detail": "",
+   "frames": [
+    "01_idle_1.png",
+    "01_idle_2.png",
+    "01_idle_3.png",
+    "01_idle_4.png"
+   ],
+   "times": "14 14 14 14"
+  },
+  {
+   "row": 1,
+   "name": "Walk",
+   "detail": "one leg at a time",
+   "frames": [
+    "02_walk_1.png",
+    "02_walk_2.png",
+    "02_walk_3.png",
+    "02_walk_4.png",
+    "02_walk_5.png",
+    "02_walk_6.png"
+   ],
+   "times": "8 8 8 8 8 8"
+  },
+  {
+   "row": 2,
+   "name": "Warning 1",
+   "detail": "front leg goes up",
+   "frames": [
+    "03_warning_1_1.png",
+    "03_warning_1_2.png",
+    "03_warning_1_3.png"
+   ],
+   "times": "10 14 20"
+  },
+  {
+   "row": 3,
+   "name": "Attack 1",
+   "detail": "stomp",
+   "frames": [
+    "04_attack_1_1.png",
+    "04_attack_1_2.png",
+    "04_attack_1_3.png",
+    "04_attack_1_4.png"
+   ],
+   "times": "4 18 8 8"
+  },
+  {
+   "row": 4,
+   "name": "Warning 2",
+   "detail": "lens opens, nozzle glows",
+   "frames": [
+    "05_warning_2_1.png",
+    "05_warning_2_2.png",
+    "05_warning_2_3.png"
+   ],
+   "times": "10 14 14"
+  },
+  {
+   "row": 5,
+   "name": "Attack 2",
+   "detail": "light bolt",
+   "frames": [
+    "06_attack_2_1.png",
+    "06_attack_2_2.png",
+    "06_attack_2_3.png",
+    "06_attack_2_4.png"
+   ],
+   "times": "4 8 8 8"
+  },
+  {
+   "row": 6,
+   "name": "Hit",
+   "detail": "",
+   "frames": [
+    "07_hit_1.png"
+   ],
+   "times": "28"
+  },
+  {
+   "row": 7,
+   "name": "Held in time",
+   "detail": "",
+   "frames": [
+    "08_held_in_time_1.png"
+   ],
+   "times": "hold"
+  },
+  {
+   "row": 8,
+   "name": "Staggered",
+   "detail": "lamp stutters",
+   "frames": [
+    "09_staggered_1.png",
+    "09_staggered_2.png"
+   ],
+   "times": "14 14"
+  },
+  {
+   "row": 9,
+   "name": "Defeated",
+   "detail": "folds up and goes out",
+   "frames": [
+    "10_defeated_1.png",
+    "10_defeated_2.png",
+    "10_defeated_3.png"
+   ],
+   "times": "8 10 hold"
+  }
+ ],
+ "title": "Lamp Walker",
+ "sub": "Chapter 1 foe. First pass, free method. # drawings.",
+ "spoiler": null
+}

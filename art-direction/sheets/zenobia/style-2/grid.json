@@ -1,0 +1,78 @@
+{
+ "cell": [
+  192,
+  168
+ ],
+ "foot": [
+  84,
+  148
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Entrance, still reading",
+   "frames": 4,
+   "times": "24 20 12 8"
+  },
+  {
+   "row": 1,
+   "name": "Ready, the lecture",
+   "frames": 4,
+   "times": "16 16 16 16"
+  },
+  {
+   "row": 2,
+   "name": "Waiting, marks your fighting",
+   "frames": 4,
+   "times": "12 14 40 26"
+  },
+  {
+   "row": 3,
+   "name": "Run",
+   "frames": 6,
+   "times": "5 5 5 5 5 5"
+  },
+  {
+   "row": 4,
+   "name": "Attack 1, kicks the staff up",
+   "frames": 5,
+   "times": "5 5 3 18 6*"
+  },
+  {
+   "row": 5,
+   "name": "Attack 2, claps the book",
+   "frames": 5,
+   "times": "6 9 3 18 6*"
+  },
+  {
+   "row": 6,
+   "name": "Attack 3, hooks the ankles",
+   "frames": 5,
+   "times": "9 4 6 20 7*"
+  },
+  {
+   "row": 7,
+   "name": "Air attack, straight down",
+   "frames": 3,
+   "times": "9 4 18*"
+  },
+  {
+   "row": 8,
+   "name": "Guard, and struck",
+   "frames": 2,
+   "times": "held 10"
+  },
+  {
+   "row": 9,
+   "name": "Flourish, a wall of footnotes",
+   "frames": 6,
+   "times": "16 14 8 26 14 26*"
+  },
+  {
+   "row": 10,
+   "name": "Victory, class dismissed",
+   "frames": 4,
+   "times": "22 18 26 40"
+  }
+ ]
+}

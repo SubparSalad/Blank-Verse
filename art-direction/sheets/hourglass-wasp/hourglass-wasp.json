@@ -1,0 +1,158 @@
+{
+ "name": "Hourglass Wasp",
+ "cell": [
+  208,
+  168
+ ],
+ "ground_point": [
+  108,
+  18
+ ],
+ "faces": "left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Idle",
+   "detail": "hovers, sand trickling down",
+   "frames": [
+    "01_idle_1.png",
+    "01_idle_2.png",
+    "01_idle_3.png",
+    "01_idle_4.png"
+   ],
+   "times": "6 6 6 6"
+  },
+  {
+   "row": 1,
+   "name": "Fly",
+   "detail": "leans into it",
+   "frames": [
+    "02_fly_1.png",
+    "02_fly_2.png",
+    "02_fly_3.png",
+    "02_fly_4.png"
+   ],
+   "times": "5 5 5 5"
+  },
+  {
+   "row": 2,
+   "name": "Sand runs out",
+   "detail": "the top glass empties",
+   "frames": [
+    "03_sand_runs_out_1.png",
+    "03_sand_runs_out_2.png",
+    "03_sand_runs_out_3.png"
+   ],
+   "times": "hold hold hold"
+  },
+  {
+   "row": 3,
+   "name": "Warning 1",
+   "detail": "draws up, sting forward",
+   "frames": [
+    "04_warning_1_1.png",
+    "04_warning_1_2.png"
+   ],
+   "times": "10 18"
+  },
+  {
+   "row": 4,
+   "name": "Attack 1",
+   "detail": "dives and stings",
+   "frames": [
+    "05_attack_1_1.png",
+    "05_attack_1_2.png",
+    "05_attack_1_3.png",
+    "05_attack_1_4.png"
+   ],
+   "times": "5 14 10 8"
+  },
+  {
+   "row": 5,
+   "name": "Warning 2",
+   "detail": "opens its legs and rears back",
+   "frames": [
+    "06_warning_2_1.png",
+    "06_warning_2_2.png"
+   ],
+   "times": "10 24"
+  },
+  {
+   "row": 6,
+   "name": "Attack 2",
+   "detail": "pours its sand at you",
+   "frames": [
+    "07_attack_2_1.png",
+    "07_attack_2_2.png",
+    "07_attack_2_3.png",
+    "07_attack_2_4.png"
+   ],
+   "times": "6 10 10 14"
+  },
+  {
+   "row": 7,
+   "name": "Turns over",
+   "detail": "when the top is empty",
+   "frames": [
+    "08_turns_over_1.png",
+    "08_turns_over_2.png",
+    "08_turns_over_3.png"
+   ],
+   "times": "10 10 14"
+  },
+  {
+   "row": 8,
+   "name": "Refilling",
+   "detail": "upside down and helpless",
+   "frames": [
+    "09_refilling_1.png",
+    "09_refilling_2.png",
+    "09_refilling_3.png"
+   ],
+   "times": "30 30 30"
+  },
+  {
+   "row": 9,
+   "name": "Hit",
+   "detail": "",
+   "frames": [
+    "10_hit_1.png"
+   ],
+   "times": "28"
+  },
+  {
+   "row": 10,
+   "name": "Held in time",
+   "detail": "",
+   "frames": [
+    "11_held_in_time_1.png"
+   ],
+   "times": "hold"
+  },
+  {
+   "row": 11,
+   "name": "Staggered",
+   "detail": "stuck upside down",
+   "frames": [
+    "12_staggered_1.png",
+    "12_staggered_2.png"
+   ],
+   "times": "12 12"
+  },
+  {
+   "row": 12,
+   "name": "Defeated",
+   "detail": "runs out and lies down",
+   "frames": [
+    "13_defeated_1.png",
+    "13_defeated_2.png",
+    "13_defeated_3.png"
+   ],
+   "times": "10 10 hold"
+  }
+ ],
+ "title": "Hourglass Wasp",
+ "sub": "Desert foe. When its sand runs out it has to turn itself over. # drawings.",
+ "spoiler": null
+}

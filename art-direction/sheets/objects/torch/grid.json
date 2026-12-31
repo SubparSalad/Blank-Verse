@@ -1,0 +1,105 @@
+{
+ "name": "Torch",
+ "what": "old stone places",
+ "cell": [
+  18,
+  54
+ ],
+ "ground_point": [
+  9,
+  81
+ ],
+ "solid": null,
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Cold",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Catching",
+   "frames": 4,
+   "times": "6 6 6 6",
+   "lights": [
+    [
+     [
+      9,
+      20,
+      "ff9a3c",
+      52
+     ]
+    ],
+    [
+     [
+      9,
+      20,
+      "ff9a3c",
+      52
+     ]
+    ],
+    [
+     [
+      9,
+      20,
+      "ff9a3c",
+      52
+     ]
+    ],
+    [
+     [
+      9,
+      20,
+      "ff9a3c",
+      52
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Burning",
+   "frames": 4,
+   "times": "7 7 7 7",
+   "lights": [
+    [
+     [
+      9,
+      15,
+      "ff9a3c",
+      119
+     ]
+    ],
+    [
+     [
+      9,
+      15,
+      "ff9a3c",
+      119
+     ]
+    ],
+    [
+     [
+      9,
+      15,
+      "ff9a3c",
+      119
+     ]
+    ],
+    [
+     [
+      9,
+      15,
+      "ff9a3c",
+      119
+     ]
+    ]
+   ]
+  }
+ ]
+}

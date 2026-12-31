@@ -1,0 +1,161 @@
+rate 300
+skip 1
+opt control 2
+new
+set ch 4
+set st 47
+set joinzen
+set joinbri
+set joineva
+set jointor
+set dreydone
+set emberin
+set tarrin
+set lastleave
+party caz,sev,zen,tor,bri,eva 34
+room emberspan
+until 20 free
+set pair_glass_zen 1
+set pair_glass_eva 0
+set job_glass
+set err_glass 0
+play err_glass_zen
+until 30 free
+use furnace
+until 60 free
+until 1 err_glass
+print glass zen
+room emberspan
+until 20 free
+set pair_glass_eva 1
+set pair_glass_zen 0
+set job_glass
+set err_glass 0
+play err_glass_eva
+until 30 free
+use furnace
+until 60 free
+until 1 err_glass
+print glass eva
+room emberspan
+until 20 free
+set pair_sing_caz 1
+set pair_sing_sev 0
+set job_sing
+set err_sing 0
+play err_sing_caz
+until 30 free
+use ehand
+until 60 free
+until 1 err_sing
+print sing caz
+room emberspan
+until 20 free
+set pair_sing_sev 1
+set pair_sing_caz 0
+set job_sing
+set err_sing 0
+play err_sing_sev
+until 30 free
+use ehand
+until 60 free
+until 1 err_sing
+print sing sev
+room emberspan
+until 20 free
+set pair_barley_zen 1
+set pair_barley_caz 0
+set job_barley
+set err_barley 0
+play err_barley_zen
+until 30 free
+use dreyn
+until 60 free
+until 1 err_barley
+print barley zen
+room emberspan
+until 20 free
+set pair_barley_caz 1
+set pair_barley_zen 0
+set job_barley
+set err_barley 0
+play err_barley_caz
+until 30 free
+use dreyn
+until 60 free
+until 1 err_barley
+print barley caz
+set st 48
+room tarriance
+until 20 free
+set pair_chairs_bri 1
+set pair_chairs_eva 0
+set job_chairs
+set err_chairs 0
+play err_chairs_bri
+until 30 free
+use told
+until 60 free
+until 1 err_chairs
+print chairs bri
+room tarriance
+until 20 free
+set pair_chairs_eva 1
+set pair_chairs_bri 0
+set job_chairs
+set err_chairs 0
+play err_chairs_eva
+until 30 free
+use told
+until 60 free
+until 1 err_chairs
+print chairs eva
+room tarriance
+until 20 free
+set pair_names_tor 1
+set pair_names_zen 0
+set job_names
+set err_names 0
+play err_names_tor
+until 30 free
+use tpeter
+until 60 free
+until 1 err_names
+print names tor
+room tarriance
+until 20 free
+set pair_names_zen 1
+set pair_names_tor 0
+set job_names
+set err_names 0
+play err_names_zen
+until 30 free
+use tpeter
+until 60 free
+until 1 err_names
+print names zen
+room tarriance
+until 20 free
+set pair_kite_caz 1
+set pair_kite_tor 0
+set job_kite
+set err_kite 0
+play err_kite_caz
+until 30 free
+use tchild
+until 60 free
+until 1 err_kite
+print kite caz
+room tarriance
+until 20 free
+set pair_kite_tor 1
+set pair_kite_caz 0
+set job_kite
+set err_kite 0
+play err_kite_tor
+until 30 free
+use tchild
+until 60 free
+until 1 err_kite
+print kite tor
+quit

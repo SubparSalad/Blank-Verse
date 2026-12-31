@@ -1,0 +1,139 @@
+{
+ "name": "Stray Arch",
+ "cell": [
+  208,
+  176
+ ],
+ "ground_point": [
+  116,
+  24
+ ],
+ "faces": "left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Idle",
+   "detail": "the sapling sways",
+   "frames": [
+    "01_idle_1.png",
+    "01_idle_2.png",
+    "01_idle_3.png",
+    "01_idle_4.png"
+   ],
+   "times": "18 14 18 14"
+  },
+  {
+   "row": 1,
+   "name": "Move",
+   "detail": "heaves one pillar, then the other",
+   "frames": [
+    "02_move_1.png",
+    "02_move_2.png",
+    "02_move_3.png",
+    "02_move_4.png",
+    "02_move_5.png",
+    "02_move_6.png"
+   ],
+   "times": "10 8 8 10 8 8"
+  },
+  {
+   "row": 2,
+   "name": "Guard",
+   "detail": "lets its gate down",
+   "frames": [
+    "03_guard_1.png",
+    "03_guard_2.png"
+   ],
+   "times": "6 hold"
+  },
+  {
+   "row": 3,
+   "name": "Warning 1",
+   "detail": "leans back, gate drawn up",
+   "frames": [
+    "04_warning_1_1.png",
+    "04_warning_1_2.png",
+    "04_warning_1_3.png"
+   ],
+   "times": "10 12 16"
+  },
+  {
+   "row": 4,
+   "name": "Attack 1",
+   "detail": "bites down with the gate",
+   "frames": [
+    "05_attack_1_1.png",
+    "05_attack_1_2.png",
+    "05_attack_1_3.png",
+    "05_attack_1_4.png"
+   ],
+   "times": "4 18 8 10"
+  },
+  {
+   "row": 5,
+   "name": "Warning 2",
+   "detail": "one pillar goes up",
+   "frames": [
+    "06_warning_2_1.png",
+    "06_warning_2_2.png",
+    "06_warning_2_3.png"
+   ],
+   "times": "8 10 16"
+  },
+  {
+   "row": 6,
+   "name": "Attack 2",
+   "detail": "stamps",
+   "frames": [
+    "07_attack_2_1.png",
+    "07_attack_2_2.png",
+    "07_attack_2_3.png",
+    "07_attack_2_4.png"
+   ],
+   "times": "4 18 8 10"
+  },
+  {
+   "row": 7,
+   "name": "Hit",
+   "detail": "",
+   "frames": [
+    "08_hit_1.png"
+   ],
+   "times": "28"
+  },
+  {
+   "row": 8,
+   "name": "Held in time",
+   "detail": "",
+   "frames": [
+    "09_held_in_time_1.png"
+   ],
+   "times": "hold"
+  },
+  {
+   "row": 9,
+   "name": "Staggered",
+   "detail": "joints come loose",
+   "frames": [
+    "10_staggered_1.png",
+    "10_staggered_2.png"
+   ],
+   "times": "16 16"
+  },
+  {
+   "row": 10,
+   "name": "Defeated",
+   "detail": "comes apart, sapling still up",
+   "frames": [
+    "11_defeated_1.png",
+    "11_defeated_2.png",
+    "11_defeated_3.png"
+   ],
+   "times": "10 12 hold"
+  }
+ ],
+ "title": "Stray Arch",
+ "sub": "Ruin foe. First pass, free method. # drawings.",
+ "spoiler": null
+}

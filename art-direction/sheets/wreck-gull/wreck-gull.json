@@ -1,0 +1,105 @@
+{
+ "name": "Wreck Gull",
+ "cell": [
+  176,
+  160
+ ],
+ "ground_point": [
+  92,
+  16
+ ],
+ "faces": "left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Idle",
+   "detail": "hanging in the wind",
+   "frames": [
+    "01_idle_1.png",
+    "01_idle_2.png",
+    "01_idle_3.png",
+    "01_idle_4.png"
+   ],
+   "times": "8 7 8 9"
+  },
+  {
+   "row": 1,
+   "name": "Fly",
+   "detail": "",
+   "frames": [
+    "02_fly_1.png",
+    "02_fly_2.png",
+    "02_fly_3.png",
+    "02_fly_4.png"
+   ],
+   "times": "6 6 6 7"
+  },
+  {
+   "row": 2,
+   "name": "Warning",
+   "detail": "climbs and screams",
+   "frames": [
+    "03_warning_1.png",
+    "03_warning_2.png",
+    "03_warning_3.png"
+   ],
+   "times": "8 10 10"
+  },
+  {
+   "row": 3,
+   "name": "Attack",
+   "detail": "dive",
+   "frames": [
+    "04_attack_1.png",
+    "04_attack_2.png",
+    "04_attack_3.png",
+    "04_attack_4.png",
+    "04_attack_5.png"
+   ],
+   "times": "6 5 14 6 8"
+  },
+  {
+   "row": 4,
+   "name": "Hit",
+   "detail": "drops its bolt",
+   "frames": [
+    "05_hit_1.png"
+   ],
+   "times": "28"
+  },
+  {
+   "row": 5,
+   "name": "Held in time",
+   "detail": "",
+   "frames": [
+    "06_held_in_time_1.png"
+   ],
+   "times": "hold"
+  },
+  {
+   "row": 6,
+   "name": "Staggered",
+   "detail": "",
+   "frames": [
+    "07_staggered_1.png",
+    "07_staggered_2.png"
+   ],
+   "times": "9 9"
+  },
+  {
+   "row": 7,
+   "name": "Defeated",
+   "detail": "sits down in a huff",
+   "frames": [
+    "08_defeated_1.png",
+    "08_defeated_2.png",
+    "08_defeated_3.png"
+   ],
+   "times": "8 10 hold"
+  }
+ ],
+ "title": "Wreck Gull",
+ "sub": "Chapter 1 foe. First pass, free method. # drawings.",
+ "spoiler": null
+}

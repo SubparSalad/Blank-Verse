@@ -1,0 +1,199 @@
+{
+ "name": "White Dove",
+ "cell": [
+  96,
+  76
+ ],
+ "foot": [
+  46,
+  64
+ ],
+ "faces": "right; mirror for left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Stand down",
+   "frames": 2,
+   "times": "36 16",
+   "files": [
+    "01_stand_down_1.png",
+    "01_stand_down_2.png"
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Stand side",
+   "frames": 2,
+   "times": "36 16",
+   "files": [
+    "02_stand_side_1.png",
+    "02_stand_side_2.png"
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Stand up",
+   "frames": 2,
+   "times": "36 16",
+   "files": [
+    "03_stand_up_1.png",
+    "03_stand_up_2.png"
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Struts down",
+   "frames": 4,
+   "times": "6 6 6 6",
+   "files": [
+    "04_struts_down_1.png",
+    "04_struts_down_2.png",
+    "04_struts_down_3.png",
+    "04_struts_down_4.png"
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Struts side",
+   "frames": 4,
+   "times": "6 6 6 6",
+   "files": [
+    "05_struts_side_1.png",
+    "05_struts_side_2.png",
+    "05_struts_side_3.png",
+    "05_struts_side_4.png"
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Struts up",
+   "frames": 4,
+   "times": "6 6 6 6",
+   "files": [
+    "06_struts_up_1.png",
+    "06_struts_up_2.png",
+    "06_struts_up_3.png",
+    "06_struts_up_4.png"
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Pecks at crumbs",
+   "frames": 3,
+   "times": "5 5 16",
+   "files": [
+    "07_pecks_at_crumbs_1.png",
+    "07_pecks_at_crumbs_2.png",
+    "07_pecks_at_crumbs_3.png"
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Bows and coos",
+   "frames": 3,
+   "times": "10 14 10",
+   "files": [
+    "08_bows_and_coos_1.png",
+    "08_bows_and_coos_2.png",
+    "08_bows_and_coos_3.png"
+   ]
+  },
+  {
+   "row": 8,
+   "name": "Notices you",
+   "frames": 2,
+   "times": "16 8",
+   "files": [
+    "09_notices_you_1.png",
+    "09_notices_you_2.png"
+   ]
+  },
+  {
+   "row": 9,
+   "name": "Bursts up",
+   "frames": 3,
+   "times": "4 4 4",
+   "files": [
+    "10_bursts_up_1.png",
+    "10_bursts_up_2.png",
+    "10_bursts_up_3.png"
+   ]
+  },
+  {
+   "row": 10,
+   "name": "Flies side",
+   "frames": 4,
+   "times": "4 4 4 4",
+   "files": [
+    "11_flies_side_1.png",
+    "11_flies_side_2.png",
+    "11_flies_side_3.png",
+    "11_flies_side_4.png"
+   ]
+  },
+  {
+   "row": 11,
+   "name": "Flies down",
+   "frames": 4,
+   "times": "4 4 4 4",
+   "files": [
+    "12_flies_down_1.png",
+    "12_flies_down_2.png",
+    "12_flies_down_3.png",
+    "12_flies_down_4.png"
+   ]
+  },
+  {
+   "row": 12,
+   "name": "Flies up",
+   "frames": 4,
+   "times": "4 4 4 4",
+   "files": [
+    "13_flies_up_1.png",
+    "13_flies_up_2.png",
+    "13_flies_up_3.png",
+    "13_flies_up_4.png"
+   ]
+  },
+  {
+   "row": 13,
+   "name": "Lands",
+   "frames": 2,
+   "times": "6 6",
+   "files": [
+    "14_lands_1.png",
+    "14_lands_2.png"
+   ]
+  },
+  {
+   "row": 14,
+   "name": "Preens",
+   "frames": 2,
+   "times": "10 10",
+   "files": [
+    "15_preens_1.png",
+    "15_preens_2.png"
+   ]
+  },
+  {
+   "row": 15,
+   "name": "Huddles",
+   "frames": 2,
+   "times": "40 60",
+   "files": [
+    "16_huddles_1.png",
+    "16_huddles_2.png"
+   ]
+  },
+  {
+   "row": 16,
+   "name": "Held in time",
+   "frames": 1,
+   "times": "hold",
+   "files": [
+    "17_held_in_time_1.png"
+   ]
+  }
+ ]
+}

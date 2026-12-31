@@ -1,0 +1,155 @@
+{
+ "name": "River Carp",
+ "cell": [
+  64,
+  64
+ ],
+ "foot": [
+  32,
+  48
+ ],
+ "faces": "right; mirror for left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Swims side",
+   "frames": 4,
+   "times": "8 8 8 8",
+   "files": [
+    "01_swims_side_1.png",
+    "01_swims_side_2.png",
+    "01_swims_side_3.png",
+    "01_swims_side_4.png"
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Swims down",
+   "frames": 4,
+   "times": "8 8 8 8",
+   "files": [
+    "02_swims_down_1.png",
+    "02_swims_down_2.png",
+    "02_swims_down_3.png",
+    "02_swims_down_4.png"
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Swims up",
+   "frames": 4,
+   "times": "8 8 8 8",
+   "files": [
+    "03_swims_up_1.png",
+    "03_swims_up_2.png",
+    "03_swims_up_3.png",
+    "03_swims_up_4.png"
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Hangs still",
+   "frames": 2,
+   "times": "20 20",
+   "files": [
+    "04_hangs_still_1.png",
+    "04_hangs_still_2.png"
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Nibbles the bottom",
+   "frames": 2,
+   "times": "8 8",
+   "files": [
+    "05_nibbles_the_bottom_1.png",
+    "05_nibbles_the_bottom_2.png"
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Notices you",
+   "frames": 1,
+   "times": "24",
+   "files": [
+    "06_notices_you_1.png"
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Darts away",
+   "frames": 3,
+   "times": "4 5 5",
+   "files": [
+    "07_darts_away_1.png",
+    "07_darts_away_2.png",
+    "07_darts_away_3.png"
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Leaps out",
+   "frames": 5,
+   "times": "5 6 7 5 5",
+   "files": [
+    "08_leaps_out_1.png",
+    "08_leaps_out_2.png",
+    "08_leaps_out_3.png",
+    "08_leaps_out_4.png",
+    "08_leaps_out_5.png"
+   ]
+  },
+  {
+   "row": 8,
+   "name": "Gulps at the surface",
+   "frames": 2,
+   "times": "10 12",
+   "files": [
+    "09_gulps_at_the_surface_1.png",
+    "09_gulps_at_the_surface_2.png"
+   ]
+  },
+  {
+   "row": 9,
+   "name": "Fin at the surface",
+   "frames": 2,
+   "times": "10 10",
+   "files": [
+    "10_fin_at_the_surface_1.png",
+    "10_fin_at_the_surface_2.png"
+   ]
+  },
+  {
+   "row": 10,
+   "name": "Flaps on the boards",
+   "frames": 4,
+   "times": "5 6 5 16",
+   "files": [
+    "11_flaps_on_the_boards_1.png",
+    "11_flaps_on_the_boards_2.png",
+    "11_flaps_on_the_boards_3.png",
+    "11_flaps_on_the_boards_4.png"
+   ]
+  },
+  {
+   "row": 11,
+   "name": "Hangs from a line",
+   "frames": 2,
+   "times": "7 7",
+   "files": [
+    "12_hangs_from_a_line_1.png",
+    "12_hangs_from_a_line_2.png"
+   ]
+  },
+  {
+   "row": 12,
+   "name": "Held in time",
+   "frames": 1,
+   "times": "hold",
+   "files": [
+    "13_held_in_time_1.png"
+   ]
+  }
+ ]
+}

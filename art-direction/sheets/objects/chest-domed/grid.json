@@ -1,0 +1,204 @@
+{
+ "name": "Domed coffer",
+ "what": "old stone places. The copper cover tips back on its arm",
+ "cell": [
+  48,
+  76
+ ],
+ "ground_point": [
+  24,
+  67
+ ],
+ "solid": [
+  36,
+  36
+ ],
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Shut",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      24,
+      27,
+      "ffb450",
+      46
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Opening",
+   "frames": 6,
+   "times": "7 5 5 5 6 held",
+   "lights": [
+    [
+     [
+      23,
+      27,
+      "ffb450",
+      46
+     ]
+    ],
+    [
+     [
+      24,
+      24,
+      "ffb450",
+      46
+     ]
+    ],
+    [
+     [
+      24,
+      16,
+      "c0601a",
+      32
+     ]
+    ],
+    [
+     [
+      24,
+      12,
+      "c0601a",
+      32
+     ]
+    ],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Empty",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Shut, turned left",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      24,
+      27,
+      "ffb450",
+      46
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Opening, turned left",
+   "frames": 5,
+   "times": "5 5 5 6 held",
+   "lights": [
+    [
+     [
+      25,
+      24,
+      "ffb450",
+      46
+     ]
+    ],
+    [
+     [
+      29,
+      17,
+      "c0601a",
+      32
+     ]
+    ],
+    [
+     [
+      34,
+      13,
+      "c0601a",
+      32
+     ]
+    ],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Empty, turned left",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Shut, turned right",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      24,
+      27,
+      "ffb450",
+      46
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Opening, turned right",
+   "frames": 5,
+   "times": "5 5 5 6 held",
+   "lights": [
+    [
+     [
+      23,
+      24,
+      "ffb450",
+      46
+     ]
+    ],
+    [
+     [
+      19,
+      17,
+      "c0601a",
+      32
+     ]
+    ],
+    [
+     [
+      14,
+      13,
+      "c0601a",
+      32
+     ]
+    ],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 8,
+   "name": "Empty, turned right",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  }
+ ]
+}

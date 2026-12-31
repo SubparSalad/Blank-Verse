@@ -1,0 +1,142 @@
+{
+ "name": "The Toll Keeper",
+ "cell": [
+  320,
+  236
+ ],
+ "ground_point": [
+  170,
+  22
+ ],
+ "faces": "left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Idle",
+   "detail": "the gate is up",
+   "frames": [
+    "01_idle_1.png",
+    "01_idle_2.png",
+    "01_idle_3.png",
+    "01_idle_4.png"
+   ],
+   "times": "16 16 16 16"
+  },
+  {
+   "row": 1,
+   "name": "Run",
+   "detail": "",
+   "frames": [
+    "02_run_1.png",
+    "02_run_2.png",
+    "02_run_3.png",
+    "02_run_4.png",
+    "02_run_5.png",
+    "02_run_6.png"
+   ],
+   "times": "8 8 8 8 8 8"
+  },
+  {
+   "row": 2,
+   "name": "Asks for the fare",
+   "detail": "now and then, before a warning",
+   "frames": [
+    "03_asks_for_the_fare_1.png",
+    "03_asks_for_the_fare_2.png",
+    "03_asks_for_the_fare_3.png"
+   ],
+   "times": "10 14 20"
+  },
+  {
+   "row": 3,
+   "name": "Warning 1",
+   "detail": "swings the gate right round, back to us",
+   "frames": [
+    "04_warning_1_1.png",
+    "04_warning_1_2.png",
+    "04_warning_1_3.png"
+   ],
+   "times": "8 10 16"
+  },
+  {
+   "row": 4,
+   "name": "Attack 1",
+   "detail": "the gate comes round level",
+   "frames": [
+    "05_attack_1_1.png",
+    "05_attack_1_2.png",
+    "05_attack_1_3.png",
+    "05_attack_1_4.png"
+   ],
+   "times": "4 18 8 10"
+  },
+  {
+   "row": 5,
+   "name": "Warning 2",
+   "detail": "the gate goes all the way up",
+   "frames": [
+    "06_warning_2_1.png",
+    "06_warning_2_2.png",
+    "06_warning_2_3.png"
+   ],
+   "times": "8 12 16"
+  },
+  {
+   "row": 6,
+   "name": "Attack 2",
+   "detail": "and comes down",
+   "frames": [
+    "07_attack_2_1.png",
+    "07_attack_2_2.png",
+    "07_attack_2_3.png",
+    "07_attack_2_4.png"
+   ],
+   "times": "4 22 10 12"
+  },
+  {
+   "row": 7,
+   "name": "Hit",
+   "detail": "high and low",
+   "frames": [
+    "08_hit_1.png",
+    "08_hit_2.png"
+   ],
+   "times": "28 28"
+  },
+  {
+   "row": 8,
+   "name": "Held in time",
+   "detail": "",
+   "frames": [
+    "09_held_in_time_1.png"
+   ],
+   "times": "hold"
+  },
+  {
+   "row": 9,
+   "name": "Staggered",
+   "detail": "holds on to the gate",
+   "frames": [
+    "10_staggered_1.png",
+    "10_staggered_2.png"
+   ],
+   "times": "16 16"
+  },
+  {
+   "row": 10,
+   "name": "Defeated",
+   "detail": "lifts the gate and lets you through",
+   "frames": [
+    "11_defeated_1.png",
+    "11_defeated_2.png",
+    "11_defeated_3.png",
+    "11_defeated_4.png"
+   ],
+   "times": "10 14 12 hold"
+  }
+ ],
+ "title": "The Toll Keeper",
+ "sub": "New foe, fits any story. First pass, free method. # drawings.",
+ "spoiler": null
+}

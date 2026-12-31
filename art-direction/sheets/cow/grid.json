@@ -1,0 +1,157 @@
+{
+ "name": "Cow",
+ "cell": [
+  200,
+  144
+ ],
+ "foot": [
+  92,
+  124
+ ],
+ "coats": [
+  "red",
+  "pied",
+  "dun",
+  "black"
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Stand down",
+   "frames": 3,
+   "times": "46 46 6"
+  },
+  {
+   "row": 1,
+   "name": "Stand side",
+   "frames": 3,
+   "times": "46 46 6"
+  },
+  {
+   "row": 2,
+   "name": "Stand up",
+   "frames": 2,
+   "times": "46 46"
+  },
+  {
+   "row": 3,
+   "name": "Walk down",
+   "frames": 4,
+   "times": "9 9 9 9"
+  },
+  {
+   "row": 4,
+   "name": "Walk side",
+   "frames": 4,
+   "times": "9 9 9 9"
+  },
+  {
+   "row": 5,
+   "name": "Walk up",
+   "frames": 4,
+   "times": "9 9 9 9"
+  },
+  {
+   "row": 6,
+   "name": "Run",
+   "frames": 5,
+   "times": "6 6 6 6 6"
+  },
+  {
+   "row": 7,
+   "name": "Trots",
+   "frames": 4,
+   "times": "7 7 7 7"
+  },
+  {
+   "row": 8,
+   "name": "Chews the cud",
+   "frames": 4,
+   "times": "10 10 10 10"
+  },
+  {
+   "row": 9,
+   "name": "Grazes",
+   "frames": 4,
+   "times": "20 9 9 14"
+  },
+  {
+   "row": 10,
+   "name": "Moos",
+   "frames": 4,
+   "times": "8 16 22 10"
+  },
+  {
+   "row": 11,
+   "name": "Licks her nose",
+   "frames": 3,
+   "times": "7 10 8"
+  },
+  {
+   "row": 12,
+   "name": "Swishes at flies",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 13,
+   "name": "Scratches her flank",
+   "frames": 2,
+   "times": "9 9"
+  },
+  {
+   "row": 14,
+   "name": "Turns to look",
+   "frames": 3,
+   "times": "10 60 6"
+  },
+  {
+   "row": 15,
+   "name": "Shakes her bell",
+   "frames": 3,
+   "times": "5 4 5"
+  },
+  {
+   "row": 16,
+   "name": "Stamps",
+   "frames": 2,
+   "times": "12 16"
+  },
+  {
+   "row": 17,
+   "name": "Startled",
+   "frames": 2,
+   "times": "6 20"
+  },
+  {
+   "row": 18,
+   "name": "Lies down",
+   "frames": 3,
+   "times": "56 40 6"
+  },
+  {
+   "row": 19,
+   "name": "Chews, lying",
+   "frames": 3,
+   "times": "11 11 11"
+  },
+  {
+   "row": 20,
+   "name": "Asleep, curled",
+   "frames": 2,
+   "times": "60 60"
+  },
+  {
+   "row": 21,
+   "name": "Gets up, rear first",
+   "frames": 2,
+   "times": "14 10"
+  },
+  {
+   "row": 22,
+   "name": "Held in time",
+   "frames": 1,
+   "times": "hold"
+  }
+ ]
+}

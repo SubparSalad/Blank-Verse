@@ -1,0 +1,220 @@
+{
+ "name": "Grey Heron",
+ "cell": [
+  148,
+  116
+ ],
+ "foot": [
+  68,
+  102
+ ],
+ "faces": "right; mirror for left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Stand down",
+   "frames": 2,
+   "times": "50 30",
+   "files": [
+    "01_stand_down_1.png",
+    "01_stand_down_2.png"
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Stand side",
+   "frames": 3,
+   "times": "50 30 30",
+   "files": [
+    "02_stand_side_1.png",
+    "02_stand_side_2.png",
+    "02_stand_side_3.png"
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Stand up",
+   "frames": 2,
+   "times": "50 30",
+   "files": [
+    "03_stand_up_1.png",
+    "03_stand_up_2.png"
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Stalks down",
+   "frames": 4,
+   "times": "12 12 12 12",
+   "files": [
+    "04_stalks_down_1.png",
+    "04_stalks_down_2.png",
+    "04_stalks_down_3.png",
+    "04_stalks_down_4.png"
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Stalks side",
+   "frames": 4,
+   "times": "12 12 12 12",
+   "files": [
+    "05_stalks_side_1.png",
+    "05_stalks_side_2.png",
+    "05_stalks_side_3.png",
+    "05_stalks_side_4.png"
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Stalks up",
+   "frames": 4,
+   "times": "12 12 12 12",
+   "files": [
+    "06_stalks_up_1.png",
+    "06_stalks_up_2.png",
+    "06_stalks_up_3.png",
+    "06_stalks_up_4.png"
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Fishes",
+   "frames": 6,
+   "times": "60 12 8 16 14 16",
+   "files": [
+    "07_fishes_1.png",
+    "07_fishes_2.png",
+    "07_fishes_3.png",
+    "07_fishes_4.png",
+    "07_fishes_5.png",
+    "07_fishes_6.png"
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Notices you",
+   "frames": 2,
+   "times": "24 24",
+   "files": [
+    "08_notices_you_1.png",
+    "08_notices_you_2.png"
+   ]
+  },
+  {
+   "row": 8,
+   "name": "Croaks",
+   "frames": 1,
+   "times": "18",
+   "files": [
+    "09_croaks_1.png"
+   ]
+  },
+  {
+   "row": 9,
+   "name": "Takes off",
+   "frames": 3,
+   "times": "8 8 8",
+   "files": [
+    "10_takes_off_1.png",
+    "10_takes_off_2.png",
+    "10_takes_off_3.png"
+   ]
+  },
+  {
+   "row": 10,
+   "name": "Flies side",
+   "frames": 4,
+   "times": "10 10 10 10",
+   "files": [
+    "11_flies_side_1.png",
+    "11_flies_side_2.png",
+    "11_flies_side_3.png",
+    "11_flies_side_4.png"
+   ]
+  },
+  {
+   "row": 11,
+   "name": "Flies down",
+   "frames": 4,
+   "times": "10 10 10 10",
+   "files": [
+    "12_flies_down_1.png",
+    "12_flies_down_2.png",
+    "12_flies_down_3.png",
+    "12_flies_down_4.png"
+   ]
+  },
+  {
+   "row": 12,
+   "name": "Flies up",
+   "frames": 4,
+   "times": "10 10 10 10",
+   "files": [
+    "13_flies_up_1.png",
+    "13_flies_up_2.png",
+    "13_flies_up_3.png",
+    "13_flies_up_4.png"
+   ]
+  },
+  {
+   "row": 13,
+   "name": "Glides",
+   "frames": 1,
+   "times": "40",
+   "files": [
+    "14_glides_1.png"
+   ]
+  },
+  {
+   "row": 14,
+   "name": "Lands",
+   "frames": 2,
+   "times": "9 9",
+   "files": [
+    "15_lands_1.png",
+    "15_lands_2.png"
+   ]
+  },
+  {
+   "row": 15,
+   "name": "Stands on one leg",
+   "frames": 2,
+   "times": "60 60",
+   "files": [
+    "16_stands_on_one_leg_1.png",
+    "16_stands_on_one_leg_2.png"
+   ]
+  },
+  {
+   "row": 16,
+   "name": "Dries its wings",
+   "frames": 2,
+   "times": "50 30",
+   "files": [
+    "17_dries_its_wings_1.png",
+    "17_dries_its_wings_2.png"
+   ]
+  },
+  {
+   "row": 17,
+   "name": "Preens",
+   "frames": 2,
+   "times": "14 14",
+   "files": [
+    "18_preens_1.png",
+    "18_preens_2.png"
+   ]
+  },
+  {
+   "row": 18,
+   "name": "Held in time",
+   "frames": 1,
+   "times": "hold",
+   "files": [
+    "19_held_in_time_1.png"
+   ]
+  }
+ ]
+}

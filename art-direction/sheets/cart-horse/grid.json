@@ -1,0 +1,175 @@
+{
+ "name": "Cart horse",
+ "cell": [
+  216,
+  168
+ ],
+ "foot": [
+  98,
+  150
+ ],
+ "coats": [
+  "bay",
+  "chestnut",
+  "dapple",
+  "black"
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Stand down",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 1,
+   "name": "Stand side",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 2,
+   "name": "Stand up",
+   "frames": 2,
+   "times": "44 44"
+  },
+  {
+   "row": 3,
+   "name": "Walk down",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 4,
+   "name": "Walk side",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 5,
+   "name": "Walk up",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 6,
+   "name": "Run",
+   "frames": 5,
+   "times": "5 5 5 5 5"
+  },
+  {
+   "row": 7,
+   "name": "Trot",
+   "frames": 4,
+   "times": "6 6 6 6"
+  },
+  {
+   "row": 8,
+   "name": "Pulls a load",
+   "frames": 4,
+   "times": "11 9 11 9"
+  },
+  {
+   "row": 9,
+   "name": "Grazes",
+   "frames": 4,
+   "times": "20 9 9 14"
+  },
+  {
+   "row": 10,
+   "name": "Drinks",
+   "frames": 2,
+   "times": "14 14"
+  },
+  {
+   "row": 11,
+   "name": "Whinnies",
+   "frames": 4,
+   "times": "7 12 12 9"
+  },
+  {
+   "row": 12,
+   "name": "Tosses its head",
+   "frames": 3,
+   "times": "7 9 8"
+  },
+  {
+   "row": 13,
+   "name": "Paws the ground",
+   "frames": 4,
+   "times": "7 6 6 7"
+  },
+  {
+   "row": 14,
+   "name": "Swishes at flies",
+   "frames": 4,
+   "times": "8 8 8 16"
+  },
+  {
+   "row": 15,
+   "name": "Turns to look",
+   "frames": 3,
+   "times": "10 50 6"
+  },
+  {
+   "row": 16,
+   "name": "Nuzzles",
+   "frames": 3,
+   "times": "14 16 16"
+  },
+  {
+   "row": 17,
+   "name": "Rears",
+   "frames": 4,
+   "times": "7 8 16 7"
+  },
+  {
+   "row": 18,
+   "name": "Startled",
+   "frames": 2,
+   "times": "6 20"
+  },
+  {
+   "row": 19,
+   "name": "Shakes itself",
+   "frames": 2,
+   "times": "5 5"
+  },
+  {
+   "row": 20,
+   "name": "Dozes on its feet",
+   "frames": 3,
+   "times": "60 60 12"
+  },
+  {
+   "row": 21,
+   "name": "Lies down",
+   "frames": 3,
+   "times": "56 40 6"
+  },
+  {
+   "row": 22,
+   "name": "Asleep",
+   "frames": 2,
+   "times": "56 56"
+  },
+  {
+   "row": 23,
+   "name": "Rolls",
+   "frames": 3,
+   "times": "10 10 10"
+  },
+  {
+   "row": 24,
+   "name": "Gets up",
+   "frames": 2,
+   "times": "10 8"
+  },
+  {
+   "row": 25,
+   "name": "Held in time",
+   "frames": 1,
+   "times": "hold"
+  }
+ ]
+}

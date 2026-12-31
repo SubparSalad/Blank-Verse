@@ -1,0 +1,150 @@
+{
+ "name": "Winding wheel",
+ "what": "for gates and water",
+ "cell": [
+  48,
+  74
+ ],
+ "ground_point": [
+  24,
+  66
+ ],
+ "solid": [
+  26,
+  26
+ ],
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Still",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      24,
+      60,
+      "9fe8ee",
+      18
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Turning",
+   "frames": 8,
+   "times": "6 6 6 6 6 6 6 6",
+   "lights": [
+    [
+     [
+      24,
+      60,
+      "9fe8ee",
+      18
+     ]
+    ],
+    [
+     [
+      24,
+      60,
+      "9fe8ee",
+      18
+     ]
+    ],
+    [
+     [
+      24,
+      60,
+      "9fe8ee",
+      18
+     ]
+    ],
+    [
+     [
+      24,
+      60,
+      "9fe8ee",
+      18
+     ]
+    ],
+    [
+     [
+      24,
+      60,
+      "9fe8ee",
+      18
+     ]
+    ],
+    [
+     [
+      24,
+      60,
+      "9fe8ee",
+      18
+     ]
+    ],
+    [
+     [
+      24,
+      60,
+      "9fe8ee",
+      18
+     ]
+    ],
+    [
+     [
+      24,
+      60,
+      "9fe8ee",
+      18
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Jammed",
+   "frames": 3,
+   "times": "4 4 18",
+   "lights": [
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Still, turned left",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      19,
+      59,
+      "9fe8ee",
+      18
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Still, turned right",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      29,
+      59,
+      "9fe8ee",
+      18
+     ]
+    ]
+   ]
+  }
+ ]
+}

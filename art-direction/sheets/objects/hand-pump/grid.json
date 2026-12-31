@@ -1,0 +1,49 @@
+{
+ "name": "Hand pump",
+ "what": "pull the brass knob",
+ "cell": [
+  63,
+  67
+ ],
+ "ground_point": [
+  32,
+  60
+ ],
+ "solid": [
+  40,
+  24
+ ],
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Still",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Pumping",
+   "frames": 4,
+   "times": "8 8 8 8",
+   "lights": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Bucket full",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  }
+ ]
+}

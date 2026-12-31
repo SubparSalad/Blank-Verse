@@ -1,0 +1,125 @@
+{
+ "name": "Stonewake",
+ "cell": [
+  236,
+  176
+ ],
+ "ground_point": [
+  114,
+  22
+ ],
+ "faces": "left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Idle",
+   "detail": "sways, fanning its gills",
+   "frames": [
+    "01_idle_1.png",
+    "01_idle_2.png",
+    "01_idle_3.png",
+    "01_idle_4.png"
+   ],
+   "times": "15 13 15 13"
+  },
+  {
+   "row": 1,
+   "name": "Move",
+   "detail": "swims through the floor in humps",
+   "frames": [
+    "02_move_1.png",
+    "02_move_2.png",
+    "02_move_3.png",
+    "02_move_4.png"
+   ],
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 2,
+   "name": "Warning 1",
+   "detail": "sinks until only a ripple of gill shows",
+   "frames": [
+    "03_warning_1_1.png",
+    "03_warning_1_2.png",
+    "03_warning_1_3.png"
+   ],
+   "times": "7 8 16"
+  },
+  {
+   "row": 3,
+   "name": "Attack 1",
+   "detail": "bursts up from underneath",
+   "frames": [
+    "04_attack_1_1.png",
+    "04_attack_1_2.png",
+    "04_attack_1_3.png",
+    "04_attack_1_4.png"
+   ],
+   "times": "4 16 7 9"
+  },
+  {
+   "row": 4,
+   "name": "Warning 2",
+   "detail": "draws back and fills its throat",
+   "frames": [
+    "05_warning_2_1.png",
+    "05_warning_2_2.png"
+   ],
+   "times": "9 16"
+  },
+  {
+   "row": 5,
+   "name": "Attack 2",
+   "detail": "spits limewater (the spray is a separate effect)",
+   "frames": [
+    "06_attack_2_1.png",
+    "06_attack_2_2.png",
+    "06_attack_2_3.png"
+   ],
+   "times": "4 18 9"
+  },
+  {
+   "row": 6,
+   "name": "Hit",
+   "detail": "",
+   "frames": [
+    "07_hit_1.png"
+   ],
+   "times": "28"
+  },
+  {
+   "row": 7,
+   "name": "Held in time",
+   "detail": "",
+   "frames": [
+    "08_held_in_time_1.png"
+   ],
+   "times": "hold"
+  },
+  {
+   "row": 8,
+   "name": "Staggered",
+   "detail": "flops half out of the floor",
+   "frames": [
+    "09_staggered_1.png",
+    "09_staggered_2.png"
+   ],
+   "times": "14 14"
+  },
+  {
+   "row": 9,
+   "name": "Defeated",
+   "detail": "floats to the top of the floor, belly up, and goes under",
+   "frames": [
+    "10_defeated_1.png",
+    "10_defeated_2.png",
+    "10_defeated_3.png"
+   ],
+   "times": "9 14 hold"
+  }
+ ],
+ "title": "Stonewake",
+ "sub": "Cave foe. Swims through the stone floor, bursts up and spits limewater. # drawings.",
+ "spoiler": null
+}

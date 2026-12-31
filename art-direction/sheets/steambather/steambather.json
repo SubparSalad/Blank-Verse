@@ -1,0 +1,134 @@
+{
+ "name": "Steambather",
+ "cell": [
+  232,
+  168
+ ],
+ "ground_point": [
+  128,
+  20
+ ],
+ "faces": "left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Idle",
+   "detail": "steaming quietly in its tub",
+   "frames": [
+    "01_idle_1.png",
+    "01_idle_2.png",
+    "01_idle_3.png",
+    "01_idle_4.png"
+   ],
+   "times": "16 12 16 12"
+  },
+  {
+   "row": 1,
+   "name": "Walk",
+   "detail": "waddles, tub and all",
+   "frames": [
+    "02_walk_1.png",
+    "02_walk_2.png",
+    "02_walk_3.png",
+    "02_walk_4.png"
+   ],
+   "times": "9 9 9 9"
+  },
+  {
+   "row": 2,
+   "name": "Warning 1",
+   "detail": "scoops and winds up the ladle",
+   "frames": [
+    "03_warning_1_1.png",
+    "03_warning_1_2.png",
+    "03_warning_1_3.png"
+   ],
+   "times": "10 10 24"
+  },
+  {
+   "row": 3,
+   "name": "Attack 1",
+   "detail": "flings scalding water",
+   "frames": [
+    "04_attack_1_1.png",
+    "04_attack_1_2.png",
+    "04_attack_1_3.png"
+   ],
+   "times": "4 8 18"
+  },
+  {
+   "row": 4,
+   "name": "Warning 2",
+   "detail": "crouches with its cheeks full",
+   "frames": [
+    "05_warning_2_1.png",
+    "05_warning_2_2.png"
+   ],
+   "times": "12 26"
+  },
+  {
+   "row": 5,
+   "name": "Attack 2",
+   "detail": "hops and drops the tub on you",
+   "frames": [
+    "06_attack_2_1.png",
+    "06_attack_2_2.png",
+    "06_attack_2_3.png"
+   ],
+   "times": "10 8 24"
+  },
+  {
+   "row": 6,
+   "name": "Ducks",
+   "detail": "hides in the water, guarding",
+   "frames": [
+    "07_ducks_1.png",
+    "07_ducks_2.png"
+   ],
+   "times": "8 hold"
+  },
+  {
+   "row": 7,
+   "name": "Hit",
+   "detail": "",
+   "frames": [
+    "08_hit_1.png"
+   ],
+   "times": "28"
+  },
+  {
+   "row": 8,
+   "name": "Held in time",
+   "detail": "",
+   "frames": [
+    "09_held_in_time_1.png"
+   ],
+   "times": "hold"
+  },
+  {
+   "row": 9,
+   "name": "Staggered",
+   "detail": "water spilled, shivering",
+   "frames": [
+    "10_staggered_1.png",
+    "10_staggered_2.png"
+   ],
+   "times": "6 6"
+  },
+  {
+   "row": 10,
+   "name": "Defeated",
+   "detail": "gives up and has a soak",
+   "frames": [
+    "11_defeated_1.png",
+    "11_defeated_2.png",
+    "11_defeated_3.png"
+   ],
+   "times": "30 20 hold"
+  }
+ ],
+ "title": "Steambather",
+ "sub": "Snow foe. A monkey that found the only warm tub on the mountain and now wears it. # drawings.",
+ "spoiler": null
+}

@@ -1,0 +1,392 @@
+// TURF WAR EASTER EGG: DRAFT, PAUSED 2026-12-31 09:12 UTC ("Stop all work except research/study and art.")
+// Not in the game's scripts or the design document. The person has not read or approved it.
+//
+// WHERE THIS STOPPED
+// Done: the picked scene, first draft, in our script format (below), its clues, later townspeople lines, one Aside, and the room spots it needs.
+// Checked: only that the script loads in a private copy of the game. The scene has not been played through yet.
+// The text checker lists some "not on stage" warnings in the branches after the bun choice; not looked into yet.
+// Not written up yet: the pitches, how the factions return, the drawing list. Working notes for those are here:
+//   Pitch 1 (my pick), Tor Kessel: the Lates (people Caz freed from Rests) against the Minders (people who stayed and kept things going), over the
+//     one warm corner of the square. Grown from the two held bakers in 2.3 and the Baker's "They say our buns have gone downhill. I've hired them."
+//   Pitch 2, Solanterre: "when the sky was falling" against "when the lamp was kindled", fishermen against the terraces. Risk: hints at the 3.7 twist early.
+//   Pitch 3, Underfoot: the heel side of the market against the toe side. Cheapest, but the factions go nowhere later.
+//   Return, small: a few townspeople lines in chapter 4 and a pair of seats at the long supper. No reputation meter, joining, faction quests or playable brawl.
+//   Drawings: everyone fights with their ordinary job action, so normal sheets do most of it. Likely extras: Hepsie with a too-short broom, a bun,
+//     a flour cloud, a chalk line, a chessboard. Flour on people is a colour change, not a drawing.
+//   One new script command, @flour, whitens a figure (one line of code, tried in the private copy only).
+//
+// ================= room spots for Tor Kessel (rooms2.txt, "@@ kessel")
+// spot ts1 at=16,9.4
+// spot ts2 at=17.3,9.4
+// spot ts3 at=18.7,9.4
+// spot ts4 at=20,9.4
+// spot tk1 at=13.6,9.6
+// spot tk2 at=14.6,8.8
+// spot tk3 at=21.6,8.6
+// spot tline at=17,12.6
+// spot tm1 at=13.8,12.8
+// spot tm2 at=14.8,13.8
+// spot tm3 at=13.4,14.8
+// spot tl1 at=20.2,12.8
+// spot tl2 at=19.2,13.8
+// spot tl3 at=20.6,14.8
+// spot tc1 at=16.1,12
+// spot tc2 at=17.9,12
+// spot tsa at=16.2,13.8
+// spot tsb at=17.8,13.8
+// spot tbroom at=12,12.9
+// spot tcorner at=14.4,12.9
+// spot tbeside at=13.1,12.9
+// obj chalk at=17,12.4 if st>=28
+// trig turf_lid at=14.5,11,5,3.5 if st=29 daysleave !turf
+
+// ================= 2.8 easter egg: the Lates and the Minders
+// ---- the clues, in Tor Kessel, from the evening after the king's council
+== chalk
+> A chalk line runs across the cobbles, from the fountain to the gate. On one side, somebody has written MINDERS. On the other, in much older handwriting, somebody has written LATES.
+== chalk:29
+@if turf -> chalk_after
+> There’s a notice weighted down with a bun. “A DISAGREEMENT will be held on this line at six o’clock. Bring your own buns. No bread shovels above the shoulder. Both sides to sweep up.”
+@choice Stay and see what happens at six->turf|Leave them to it->end
+== chalk_after
+> The chalk line has been swept up. You can still just see where it was, if somebody tells you.
+== turf_lid
+@sfx lid
+> Pottle’s lid rattles. It only does that before a fight, and there aren’t any fights in towns.
+== t_baker:29
+@if job_goat !goatbun -> goat_bun
+@if turf -> t_baker_two
+Baker=mer: I’m shutting at six. There’s a disagreement. It’s only about where I’m standing.
+== t_baker_two
+Hepsie=mer: He’s shown me the salt.
+Thrupp=old: She’s shown me the east gate. I’ve told her not to change a thing. That’s holding up a road.
+== t_kid2:29
+@if turf -> t_kid2_two
+Boy=boy: You can’t stand there, that’s Lates. You can’t stand there either, that’s Minders. You can stand on the fountain.
+== t_kid2_two
+Boy=boy: I was a Late, and then I had to go in for my tea.
+
+// ---- the scene
+== turf if st=29 !turf
+@fadeout
+@room kessel :ts2 0
+@tint 1 .8 .62
+@hide sevj
+@put sev :ts1 0
+@put zen :ts3 0
+@put bri :ts4 0
+@put kid1 :tk1 0
+@put kid2 :tk2 0
+@put kid3 :tk3 0
+@put baker :tm1 2
+@put smithk :tm2 2
+@put ladder :tm3 2
+@put thrupp :tl1 6 old
+@put garrick :tl2 6 man
+@put aldith :tl3 6 wom
+@put chessa :tc1 2 old
+@put chessb :tc2 6 old
+@pose me sit
+@pose sev sit
+@pose zen sit
+@pose bri sit
+@pose chessa think
+@pose chessb sit
+@music -
+@fadein
+@wait .6
+> Six o’clock. You get the last seat on the fountain. The other three were already here, and none of them will say why.
+CAZ: What is it? Is it a riot?
+SEVERINE: It is not a riot. They have filled in a form. It is a Disagreement, Category Two.
+CAZ: What’s Category One?
+SEVERINE: Choirs.
+ZENOBIA: Quite right.
+@wait .5
+@cam :tline .8
+@pose thrupp point
+Thrupp=old: That’s MY corner! It’s the only warm bit of floor in this square! It’s over the flue!
+Hepsie=mer: I LIGHT the flue! I’m up at three every morning, lighting it!
+Thrupp=old: I only popped out for a loaf!
+@pose thrupp -
+@pose baker shout
+Hepsie=mer: You popped out thirty-three YEARS ago!
+@pose baker -
+@cam -
+@wait .5
+BRISKA: Who’s who?
+SEVERINE: Those on the right came out of the Rests that we opened. People call them the Lates. Those on the left stayed here. They are the Minders.
+@pose me cheer
+CAZ/smile: Oh, that’s OUR lot! That’s the smith, off the anvil! Hello!
+@wait .4
+Uncle Garrick=man: Where’s my HORSE?
+@wait 1
+@pose me sit
+CAZ: ...Hello.
+@wait .6
+FENNIMORE: Am I a Late?
+ZENOBIA: Three hundred and twelve years? You’re the latest there is.
+FENNIMORE: Good. I’ve never been in a gang.
+@wait .5
+@cam :tline .8
+Smith=man: Come indoors, Uncle Garrick. You’ll do your back in.
+@pose garrick shout
+Uncle Garrick=man: I’m twenty-six! YOU’LL do your back in! I held you at your naming day!
+@pose garrick -
+Aldith=wom: And you! You’ve put a line through my name!
+Ladder man=man: That’s the GOOD one! It means you’re BACK!
+Aldith=wom: It looks like a BILL!
+@wait .5
+Chess player=old: Do you mind? It’s my move.
+Other chess player=old: It’s been his move for eleven years.
+Chess player=old: I was HELD.
+Other chess player=old: You were slow before that.
+@cam -
+OTTOLINE: Look at that, darling. A proper Battle Line. In chalk. Sit up, Severine, this is history.
+@wait .4
+@sfx drum
+@wait .4
+@sfx drum
+@wait .4
+@sfx drum
+GALLIARD: There! Drums! You must all hear the drums!
+BRISKA: That’s a man hitting a bucket with a horseshoe.
+@wait .4
+GALLIARD: ...It’s a very familiar bucket.
+@card The Disagreement|Bring your own buns
+@music battle1
+> Nobody on either side knows how to fight. They know how to bake, and shoe horses, and hold a ladder. So that’s how they fight.
+@cam :tline .6
+Hepsie=mer: MINDERS! BUNS!
+@hop baker
+@hop smithk
+@hop ladder
+@sfx swish
+@dir me 6
+@dir sev 6
+@dir zen 6
+@dir bri 6
+@wait .4
+@dir me 2
+@dir sev 2
+@dir zen 2
+@dir bri 2
+@wait .4
+@sfx clank
+@shake 3
+@hop thrupp
+> One of them hits the town pump. The pump groans.
+Thrupp=old: DOWNHILL! I SAID they’d gone downhill! You could shoe a horse with that!
+Uncle Garrick=man: Has somebody GOT a horse?
+@wait .4
+Thrupp=old: LATES! Send them BACK!
+@hop thrupp
+@hop garrick
+@hop aldith
+@sfx swish
+@dir me 6
+@dir sev 6
+@dir zen 6
+@dir bri 6
+@wait .5
+@sfx bell 1.5
+@emo guard !
+Guard=grd: No running in the square.
+> He hasn’t opened his eyes.
+@cam -
+PELL: I’m for the Lates!
+MELL: I’m for the Minders.
+BRISKA: You’re for staying in my belt.
+@dir me 0
+@dir sev 0
+@dir zen 0
+@dir bri 0
+@wait .4
+@sfx push
+> A bun rolls out of the battle, all the way across the cobbles, and stops against Caz’s boot. Both sides look at the bun. Then they look at him.
+SEVERINE: You are a bystander, Hallowmast.
+@wait .5
+SEVERINE: It is, however, your bun.
+@choice Throw it to the Lates->turf_l|Throw it to the Minders->turf_m|Eat it->turf_e
+== turf_l
+@set turfside 1
+@pose me -
+@hop me
+@sfx swish
+CAZ: Sorry! I know this lot!
+@wait .4
+@sfx hit
+@hop garrick
+Uncle Garrick=man: He’s got an ARM on him! Can we have him? Is he late for anything?
+SEVERINE: Frequently.
+@goto turf_sack
+== turf_m
+@set turfside 2
+@pose me -
+@hop me
+@sfx swish
+CAZ: Here! You dropped one!
+@wait .4
+@hop baker
+@sfx hit
+> Hepsie meets it with the flat of her broom. It goes back over the Lates, over the pump, and over the wall.
+@wait .8
+CAZ/open: That’s three hundred yards. With a BROOM.
+@goto turf_sack
+== turf_e
+@set turfside 3
+@music -
+@sfx stone
+@wait 1.2
+Hepsie=mer: ...He’s eating it.
+Thrupp=old: He’s eating it DRY.
+@wait 1
+> Nobody throws anything. Eleven people and a goat on the library roof wait for him to finish.
+@sfx stone
+@wait 1.2
+Hepsie=mer: Well?
+CAZ: Pound and a quarter. Lovely and square. You could hang a door off that.
+@pose baker cheer
+Hepsie=mer: THANK you!
+Thrupp=old: That’s not a COMPLIMENT!
+@pose baker -
+@music battle1
+@goto turf_sack
+== turf_sack
+@pose me sit
+@cam :tline .6
+@run smithk :tsa &
+@run garrick :tsb
+> Round two’s about a sack of flour. The smith’s got one end of it. His uncle’s got the other.
+Smith=man: Let go, Uncle!
+Uncle Garrick=man: YOU let go!
+@wait .3
+GALLIARD: I could do that for them. I’m only saying.
+CAZ: It’s flour, Galliard.
+@mel 0
+@wait .8
+> They both let go.
+@music -
+@sfx smoke
+@shake 6
+@flash
+@flour baker
+@flour smithk
+@flour ladder
+@flour thrupp
+@flour garrick
+@flour aldith
+@flour chessa
+@flour chessb
+@mel 1
+@wait 2
+> It takes a while to come down. When it has, there are six white people standing in a white square, and there’s no telling which of them is late.
+@wait .8
+Smith=man: ...Uncle?
+@wait 1
+Uncle Garrick=man: You look just like my brother.
+Smith=man: Everybody says that.
+@wait 1.2
+@walk baker :tbroom
+@dir baker 0
+@sfx step
+@wait .5
+@sfx step
+@wait .5
+@sfx step
+> Somebody’s sweeping up. It’s Hepsie. She’s behind the stall, white to the eyebrows, with a broom that’s a good deal too short for her.
+@cam :tbroom 1
+@walk thrupp :tcorner
+@dir thrupp 6
+@wait 1
+Thrupp=old: That’s my broom.
+Hepsie=mer: You gave it to me.
+@wait 1.2
+Thrupp=old: I gave it to a little girl. She’d got flour on her nose. I said, “Mind my corner. I’ll only be a minute.”
+@wait 2.4
+Hepsie=mer: You were a bit longer than that.
+@wait 2
+Thrupp=old: She was seven.
+Hepsie=mer: Nobody came to say I could stop. So I didn’t like to.
+@wait 2
+@cam me 1.2
+@wait 1
+GALLIARD: Caz? You’ve gone quiet.
+CAZ: I was seven.
+@wait 1.8
+BRISKA: The other sixty. What happened to them, after?
+SEVERINE: I do not know. I counted them out. I did not count any further.
+@wait 1.8
+CAZ: I’m taller than my mum. She’s going to come out shouting for somebody THIS high, and there’ll be this great big lad there, in her boy’s boots.
+@wait 1.4
+GALLIARD: Then we’ll wave from a long way off. So that she gets used to you as you come.
+@wait 2
+@cam :tbroom 1
+Thrupp=old: ...About these buns.
+@pose baker shout
+Hepsie=mer: I’d only WATCHED you do it! I had to GUESS!
+@pose baker -
+@wait .6
+Thrupp=old: How much salt?
+@wait 1.4
+Hepsie=mer: There’s SALT?
+@wait 1.4
+> Thirty-three years of Kessel buns go past behind her eyes. So does the east gate.
+@wait .8
+@sfx bell .8
+> Seven o’clock, by the guild bell. That’s when tomorrow’s dough goes on, whoever’s late.
+@wait .6
+Thrupp=old: Shift over, then.
+Hepsie=mer: It’s my corner.
+@wait 1.2
+Hepsie=mer: ...There’s room for two, if you breathe in.
+@walk thrupp :tbeside
+@dir thrupp 0
+@music inn
+@cam -
+@wait .8
+> Both sides sweep up. It’s in the rules.
+Aldith=wom: That loaf WAS underdone, though.
+Thrupp=old: It was PERFECT!
+Ladder man=man: Oh, here we go.
+@wait .8
+Chess player=old: There. I’ve moved.
+@wait 1
+> It’s a terrible move.
+@wait .8
+OTTOLINE: I’ve been in longer wars, darling. I don’t believe I’ve been in a better one.
+SEVERINE: I shall recommend it to General Drey. With a broom.
+@if turfside=1 -> turf_giftl
+@if turfside=2 -> turf_giftm
+> Aldith comes over with half a loaf. It’s thirty-three years old, and it’s still warm.
+Aldith=wom: For the lad who ate one. You’ll be wanting something soft.
+@goto turf_end
+== turf_giftl
+> Thrupp sends over half a loaf. It’s thirty-three years old, and it’s still warm.
+Uncle Garrick=man: For services to the Lates. If you see a horse, you’ll say?
+@goto turf_end
+== turf_giftm
+> Hepsie sends over half a loaf. It’s thirty-three years old, and it’s still warm.
+Hepsie=mer: For the Minders’ reserve. It’s one of HIS. Don’t tell him it’s good.
+@goto turf_end
+== turf_end
+@give bread 3
+@bond caz 6
+@bond sev 4
+@bond bri 4
+@bond zen 4
+@set turf
+@wait .4
+@fadeout
+@pose me -
+@room kessel :gate 0
+@fadein
+
+// ---- one Aside, for the road south
+== aside_2wave if turf st>=29 st<34
+CAZ: Is this far enough?
+GALLIARD: Further back. She’ll want time to get used to the shoulders.
+@pose me cheer
+CAZ: What about now?
+GALLIARD: Now you look like a man who’s missed a boat.
+@pose me -
+CAZ: ...I’ll practise.

@@ -1,0 +1,44 @@
+{
+ "name": "Water wheel",
+ "what": "it turns a mill, or a machine behind the wall",
+ "cell": [
+  104,
+  102
+ ],
+ "ground_point": [
+  50,
+  87
+ ],
+ "solid": [
+  84,
+  34
+ ],
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Turning",
+   "frames": 8,
+   "times": "7 7 7 7 7 7 7 7",
+   "lights": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Jammed with a beam",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  }
+ ]
+}

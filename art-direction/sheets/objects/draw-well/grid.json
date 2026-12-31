@@ -1,0 +1,79 @@
+{
+ "name": "Drawing well",
+ "what": "turn the brass handle",
+ "cell": [
+  72,
+  79
+ ],
+ "ground_point": [
+  36,
+  69
+ ],
+ "solid": [
+  42,
+  42
+ ],
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Waiting",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Letting down",
+   "frames": 4,
+   "times": "8 8 8 held",
+   "lights": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Winding up",
+   "frames": 4,
+   "times": "10 10 10 held",
+   "lights": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Full bucket",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Waiting, turned left",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Waiting, turned right",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  }
+ ]
+}

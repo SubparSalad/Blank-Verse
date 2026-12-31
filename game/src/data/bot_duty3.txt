@@ -1,0 +1,86 @@
+rate 300
+skip 1
+opt control 2
+new
+set ch 3
+set st 35
+set fest
+set joinzen
+set joinbri
+set joineva
+party caz,sev,zen,bri,eva 20
+room solanterre
+until 20 free
+room sinn
+until 20 free
+set pair_bag_sev 1
+set pair_bag_bri 0
+set job_bag
+set err_bag 0
+play err_bag_sev
+until 30 free
+use sinnk
+until 60 free
+until 1 err_bag
+print bag sev
+room sinn
+until 20 free
+set pair_bag_sev 0
+set pair_bag_bri 1
+set job_bag
+set err_bag 0
+play err_bag_bri
+until 30 free
+use sinnk
+until 60 free
+until 1 err_bag
+print bag bri
+room solanterre
+until 20 free
+set pair_hand_bri 1
+set pair_hand_zen 0
+set job_hand
+set err_hand 0
+play err_hand_bri
+until 30 free
+use ferryman2
+until 60 free
+until 1 err_hand
+print hand bri
+room solanterre
+until 20 free
+set pair_hand_bri 0
+set pair_hand_zen 1
+set job_hand
+set err_hand 0
+play err_hand_zen
+until 30 free
+use ferryman2
+until 60 free
+until 1 err_hand
+print hand zen
+room solanterre
+until 20 free
+set pair_judge_eva 1
+set pair_judge_caz 0
+set job_judge
+set err_judge 0
+play err_judge_eva
+until 30 free
+use steach
+until 60 free
+until 1 err_judge
+print judge eva
+room solanterre
+until 20 free
+set pair_judge_eva 0
+set pair_judge_caz 1
+set job_judge
+set err_judge 0
+play err_judge_caz
+until 30 free
+use steach
+until 60 free
+until 1 err_judge
+print judge caz
+quit

@@ -1,0 +1,156 @@
+{
+ "cell": [
+  80,
+  80
+ ],
+ "foot": [
+  38,
+  66
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Stand down",
+   "frames": 2,
+   "times": "30 30"
+  },
+  {
+   "row": 1,
+   "name": "Stand side",
+   "frames": 2,
+   "times": "30 30"
+  },
+  {
+   "row": 2,
+   "name": "Stand up",
+   "frames": 2,
+   "times": "30 30"
+  },
+  {
+   "row": 3,
+   "name": "Walk down",
+   "frames": 4,
+   "times": "7 7 7 7"
+  },
+  {
+   "row": 4,
+   "name": "Walk side",
+   "frames": 4,
+   "times": "7 7 7 7"
+  },
+  {
+   "row": 5,
+   "name": "Walk up",
+   "frames": 4,
+   "times": "7 7 7 7"
+  },
+  {
+   "row": 6,
+   "name": "Run",
+   "frames": 4,
+   "times": "5 5 5 5"
+  },
+  {
+   "row": 7,
+   "name": "A skip, suddenly to one side",
+   "frames": 3,
+   "times": "4 4 4"
+  },
+  {
+   "row": 8,
+   "name": "Lid rattles, trouble near",
+   "frames": 4,
+   "times": "4 4 4 4"
+  },
+  {
+   "row": 9,
+   "name": "Happy hop",
+   "frames": 4,
+   "times": "5 8 8 6"
+  },
+  {
+   "row": 10,
+   "name": "Wags its ladle",
+   "frames": 2,
+   "times": "6 6"
+  },
+  {
+   "row": 11,
+   "name": "Curious",
+   "frames": 2,
+   "times": "24 30"
+  },
+  {
+   "row": 12,
+   "name": "Sniffs the ground",
+   "frames": 2,
+   "times": "10 10"
+  },
+  {
+   "row": 13,
+   "name": "Frightened, hides",
+   "frames": 3,
+   "times": "5 4 4"
+  },
+  {
+   "row": 14,
+   "name": "Sad",
+   "frames": 2,
+   "times": "40 40"
+  },
+  {
+   "row": 15,
+   "name": "Cross, stamps a foot",
+   "frames": 2,
+   "times": "8 8"
+  },
+  {
+   "row": 16,
+   "name": "Shakes itself",
+   "frames": 2,
+   "times": "4 4"
+  },
+  {
+   "row": 17,
+   "name": "Falls on its back",
+   "frames": 3,
+   "times": "6 8 8"
+  },
+  {
+   "row": 18,
+   "name": "Sit",
+   "frames": 2,
+   "times": "30 30"
+  },
+  {
+   "row": 19,
+   "name": "Sleep",
+   "frames": 2,
+   "times": "40 40"
+  },
+  {
+   "row": 20,
+   "name": "Cooking",
+   "frames": 4,
+   "times": "9 9 9 9"
+  },
+  {
+   "row": 21,
+   "name": "Dinner is ready",
+   "frames": 2,
+   "times": "10 10"
+  },
+  {
+   "row": 22,
+   "name": "Lid tied down",
+   "frames": 2,
+   "times": "30 30"
+  },
+  {
+   "row": 23,
+   "name": "Held in time",
+   "frames": 1,
+   "times": "hold"
+  }
+ ]
+}

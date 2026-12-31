@@ -1,0 +1,367 @@
+{
+ "name": "Things that fly",
+ "cell": [
+  221,
+  195
+ ],
+ "anchor": [
+  71,
+  103
+ ],
+ "anchor_is": "the point or the middle of the thing",
+ "unit": "times in 1/60 second",
+ "faces": "right",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Arrow, level",
+   "times": "3 3 3",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Torquil, attacks 1 to 3. The point is the anchor",
+   "frames": [
+    "01_arrow_level_1.png",
+    "01_arrow_level_2.png",
+    "01_arrow_level_3.png"
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Arrow, slightly down",
+   "times": "3 3 3",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Torquil, Pin",
+   "frames": [
+    "02_arrow_slightly_down_1.png",
+    "02_arrow_slightly_down_2.png",
+    "02_arrow_slightly_down_3.png"
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Arrow, down",
+   "times": "3 3 3",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Torquil, air attack",
+   "frames": [
+    "03_arrow_down_1.png",
+    "03_arrow_down_2.png",
+    "03_arrow_down_3.png"
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Arrow, up",
+   "times": "3 3 3",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Torquil, Forgive the Arrow",
+   "frames": [
+    "04_arrow_up_1.png",
+    "04_arrow_up_2.png",
+    "04_arrow_up_3.png"
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Arrow, straight down",
+   "times": "3 3 3",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Arrows coming back down",
+   "frames": [
+    "05_arrow_straight_down_1.png",
+    "05_arrow_straight_down_2.png",
+    "05_arrow_straight_down_3.png"
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Arrow into the ground",
+   "times": "3 3 3 4 5 60",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "The shaft shivers and stops. Hold the last one, then let it blink out",
+   "frames": [
+    "06_arrow_into_the_ground_1.png",
+    "06_arrow_into_the_ground_2.png",
+    "06_arrow_into_the_ground_3.png",
+    "06_arrow_into_the_ground_4.png",
+    "06_arrow_into_the_ground_5.png",
+    "06_arrow_into_the_ground_6.png"
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Arrow into a foe",
+   "times": "3 3 4 5 40",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Anchor on the spot that was hit, and move it with the foe",
+   "frames": [
+    "07_arrow_into_a_foe_1.png",
+    "07_arrow_into_a_foe_2.png",
+    "07_arrow_into_a_foe_3.png",
+    "07_arrow_into_a_foe_4.png",
+    "07_arrow_into_a_foe_5.png"
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Arrow knocked aside",
+   "times": "3 3 4 4 4 4",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Off a shield or a guard. It turns end over end",
+   "frames": [
+    "08_arrow_knocked_aside_1.png",
+    "08_arrow_knocked_aside_2.png",
+    "08_arrow_knocked_aside_3.png",
+    "08_arrow_knocked_aside_4.png",
+    "08_arrow_knocked_aside_5.png",
+    "08_arrow_knocked_aside_6.png"
+   ]
+  },
+  {
+   "row": 8,
+   "name": "Harbour arrow, level",
+   "times": "3 3 3",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Harbour Archer. Shorter, red feathers, three lines",
+   "frames": [
+    "09_harbour_arrow_level_1.png",
+    "09_harbour_arrow_level_2.png",
+    "09_harbour_arrow_level_3.png"
+   ]
+  },
+  {
+   "row": 9,
+   "name": "Harbour arrow, down",
+   "times": "3 3 3",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Harbour Archer. Shorter, red feathers, three lines",
+   "frames": [
+    "10_harbour_arrow_down_1.png",
+    "10_harbour_arrow_down_2.png",
+    "10_harbour_arrow_down_3.png"
+   ]
+  },
+  {
+   "row": 10,
+   "name": "Lamp bolt",
+   "times": "3 3 3 3",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Lamp Walker and Old Sentry. Three bars, like light through a slatted lamp",
+   "frames": [
+    "11_lamp_bolt_1.png",
+    "11_lamp_bolt_2.png",
+    "11_lamp_bolt_3.png",
+    "11_lamp_bolt_4.png"
+   ]
+  },
+  {
+   "row": 11,
+   "name": "Lamp bolt lands",
+   "times": "3 4 4 4 4",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "The bars break into panes",
+   "frames": [
+    "12_lamp_bolt_lands_1.png",
+    "12_lamp_bolt_lands_2.png",
+    "12_lamp_bolt_lands_3.png",
+    "12_lamp_bolt_lands_4.png",
+    "12_lamp_bolt_lands_5.png"
+   ]
+  },
+  {
+   "row": 12,
+   "name": "Discus",
+   "times": "4 4 4 4",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Upper Half. The studs travel round the rim",
+   "frames": [
+    "13_discus_1.png",
+    "13_discus_2.png",
+    "13_discus_3.png",
+    "13_discus_4.png"
+   ]
+  },
+  {
+   "row": 13,
+   "name": "Nine tiles in a fan",
+   "times": "3 4 4 4 4",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Tile Peacock, attack 1",
+   "frames": [
+    "14_nine_tiles_in_a_fan_1.png",
+    "14_nine_tiles_in_a_fan_2.png",
+    "14_nine_tiles_in_a_fan_3.png",
+    "14_nine_tiles_in_a_fan_4.png",
+    "14_nine_tiles_in_a_fan_5.png"
+   ]
+  },
+  {
+   "row": 14,
+   "name": "Tiles knocked loose",
+   "times": "3 4 5 5 8",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Tile Peacock when hit",
+   "frames": [
+    "15_tiles_knocked_loose_1.png",
+    "15_tiles_knocked_loose_2.png",
+    "15_tiles_knocked_loose_3.png",
+    "15_tiles_knocked_loose_4.png",
+    "15_tiles_knocked_loose_5.png"
+   ]
+  },
+  {
+   "row": 15,
+   "name": "Scattered coals",
+   "times": "3 4 5 5 5 8",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Furnace Hand. Red at the heart, dark at the edge",
+   "frames": [
+    "16_scattered_coals_1.png",
+    "16_scattered_coals_2.png",
+    "16_scattered_coals_3.png",
+    "16_scattered_coals_4.png",
+    "16_scattered_coals_5.png",
+    "16_scattered_coals_6.png"
+   ]
+  },
+  {
+   "row": 16,
+   "name": "Thrown stone",
+   "times": "4 4 4 4",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Anyone who picks up a rock",
+   "frames": [
+    "17_thrown_stone_1.png",
+    "17_thrown_stone_2.png",
+    "17_thrown_stone_3.png",
+    "17_thrown_stone_4.png"
+   ]
+  },
+  {
+   "row": 17,
+   "name": "Pebbles fall",
+   "times": "4 4 4 4 8",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Stray Arch, old walls and ceilings",
+   "frames": [
+    "18_pebbles_fall_1.png",
+    "18_pebbles_fall_2.png",
+    "18_pebbles_fall_3.png",
+    "18_pebbles_fall_4.png",
+    "18_pebbles_fall_5.png"
+   ]
+  },
+  {
+   "row": 18,
+   "name": "Petals shaken loose",
+   "times": "3 5 6 7 8",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Lower Half and any foe with flowers",
+   "frames": [
+    "19_petals_shaken_loose_1.png",
+    "19_petals_shaken_loose_2.png",
+    "19_petals_shaken_loose_3.png",
+    "19_petals_shaken_loose_4.png",
+    "19_petals_shaken_loose_5.png"
+   ]
+  },
+  {
+   "row": 19,
+   "name": "Jelly drop",
+   "times": "4 4 4 4",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Glass Jelly and Slow Jelly. It swims in the air",
+   "frames": [
+    "20_jelly_drop_1.png",
+    "20_jelly_drop_2.png",
+    "20_jelly_drop_3.png",
+    "20_jelly_drop_4.png"
+   ]
+  },
+  {
+   "row": 20,
+   "name": "Jelly drop lands",
+   "times": "3 4 5 5 5",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "",
+   "frames": [
+    "21_jelly_drop_lands_1.png",
+    "21_jelly_drop_lands_2.png",
+    "21_jelly_drop_lands_3.png",
+    "21_jelly_drop_lands_4.png",
+    "21_jelly_drop_lands_5.png"
+   ]
+  },
+  {
+   "row": 21,
+   "name": "Bird flies off",
+   "times": "4 4 4 4",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Old Sentry’s lodger. Fly it up and away while it plays",
+   "frames": [
+    "22_bird_flies_off_1.png",
+    "22_bird_flies_off_2.png",
+    "22_bird_flies_off_3.png",
+    "22_bird_flies_off_4.png"
+   ]
+  },
+  {
+   "row": 22,
+   "name": "Cork pops",
+   "times": "3 4 4 5",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Sour Vintage, warning 2",
+   "frames": [
+    "23_cork_pops_1.png",
+    "23_cork_pops_2.png",
+    "23_cork_pops_3.png",
+    "23_cork_pops_4.png"
+   ]
+  }
+ ]
+}

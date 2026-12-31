@@ -1,0 +1,133 @@
+// The duty list in Underfoot. Signing a line starts it; the people named finish it.
+== duty
+@if st>=17 -> duty_u
+@if errpie -> duty_pie
+> “THE BIG TOE. Beds ten marks. Mind the toe.”
+== duty_pie
+> “Hallowmast: fetch one pie.” It is signed, dated, and underlined twice.
+== duty_u
+@list under
+== err_bolt_caz
+SEVERINE: Item one. A bolt over the pie stall, third on the left. A member of the public reported it as loose.
+CAZ: That was me.
+SEVERINE: You are not the public. You are in custody.
+OTTOLINE: He’s the nicest custody we’ve had.
+SEVERINE: We will need a spanner. The smith will have one.
+@goal Duty: ask Hollis the smith for a spanner, then see to the bolt over the pie stall.
+== bolt_smith
+CAZ: Have you got a spanner? About so big. Square head.
+Hollis=man: Square? Nobody’s asked for a square one since my grandfather. It came with the shop.
+@set bolt_sp
+@sfx chest
+> A spanner as long as an arm. It has never been used.
+SEVERINE: Sign for it.
+CAZ: He’s giving it to us.
+SEVERINE: Then sign for that.
+== bolt_done
+Hob the Younger=mer: You’re not going up there. You’re not. He’s going up there.
+@pose me reach
+CAZ: Pass me the... thank you. How did you know I wanted that one?
+SEVERINE: You have been looking at it for some time.
+@sfx lever
+@wait .8
+CAZ: You try. It’s only a quarter turn. It’ll tell you when to stop.
+SEVERINE: A bolt will tell me.
+CAZ/smile: Put your hand on it.
+@wait 1
+@sfx lever
+@wait .8
+SEVERINE/open: ...Oh.
+@pose me -
+CAZ: See?
+SEVERINE: It is only a bolt.
+@wait .5
+SEVERINE: Are there others?
+@set job_bolt 0
+@set err_bolt
+@bond caz 8
+@bond sev 8
+@sfx good
+@toast Duty done: the bolt
+@goto duty_goal
+== err_swing_caz
+SEVERINE: Item two. One swing, public, attached to a war machine. The machine has moved. The swing is now two hands too low.
+CAZ: Can he not just bend his knees?
+SEVERINE: He says he is not a frog. It is in the complaint.
+OTTOLINE: Mags will have some line to spare. She’s got nothing but line.
+@goal Duty: ask Mags for some washing line, then see the boy by the swing.
+== swing_mags
+Mags=wom: Line? Take the blue. It’s held up my mother’s sheets through two weddings and a flood.
+CAZ: How did you have a flood? You’ve got a roof.
+Mags=wom: Her bath.
+@set swing_ln
+@sfx chest
+> A coil of blue washing line.
+== swing_done
+Boy=boy: It scrapes! Look! My bottom scrapes!
+SEVERINE: That has been noted.
+CAZ: Who’s going to test it when it’s up?
+Boy=boy: Not me. I’m the only one allowed, and I say she does it.
+SEVERINE: I am on duty.
+OTTOLINE: Darling, it IS your duty. It’s on the list. It’s your handwriting.
+@wait 1
+@sfx push
+> She sits on the swing as if it were a chair in somebody’s office.
+CAZ: You have to push off.
+SEVERINE: I am aware of the principle.
+@wait 1
+@sfx letgo
+> She goes very high.
+@wait 1
+SEVERINE: It is sound.
+CAZ: You did that four times.
+SEVERINE: It needed to be sure.
+@set job_swing 0
+@set err_swing
+@bond caz 8
+@bond sev 8
+@sfx good
+@toast Duty done: the swing
+@goto duty_goal
+== err_saying_caz
+SEVERINE: Item three. The committee for a new saying is unable to agree. They request a disinterested party.
+CAZ: I’m interested.
+SEVERINE: Then you may take the minutes.
+@goal Duty: help Hob the Elder’s committee choose a new saying.
+== saying_hob
+Hob the Elder=old: “It hasn’t come down yet.” Two hundred years that lasted. Now it’s come down a bit. We can’t go telling lies to visitors.
+SEVERINE: What has been proposed?
+Hob the Elder=old: Ivy wants “Mind your cheeses.” Rolf wants something with turnips.
+@choice “It hasn’t come down all the way.”->say_a|“It’s stopped, for now.”->say_b|“Look up.”->say_c
+== say_a
+@set saying 1
+CAZ: It hasn’t come down all the way.
+Hob the Elder=old: Oh, that’s good. That’s got worry in it. You can lean on a gate and say that.
+@goto say_end
+== say_b
+@set saying 2
+CAZ: It’s stopped, for now.
+Hob the Elder=old: Hm. Short. A bit hopeful. We’ll say it slowly, and that’ll take the hope out.
+@goto say_end
+== say_c
+@set saying 3
+CAZ: Look up.
+Hob the Elder=old: That’s not a saying, that’s an instruction.
+@wait .6
+Hob the Elder=old: ...Best one we’ve had, mind.
+@goto say_end
+== say_end
+SEVERINE: All in favour? Carried. I have written it down.
+CAZ: Why are you smiling?
+SEVERINE: It is a well-run committee.
+@set job_saying 0
+@set err_saying
+@bond caz 8
+@bond sev 8
+@sfx good
+@toast Duty done: the saying
+@goto duty_goal
+== duty_goal
+@if st>=20 -> duty_goal2
+@goal Meet Warden Lull at the small Rest, up the road to the east.
+== duty_goal2
+@goal Follow the road east to Tor Kessel, the capital.

@@ -1,0 +1,72 @@
+{
+ "name": "Pressure plate",
+ "what": "stand on it, or push a block onto it",
+ "cell": [
+  72,
+  34
+ ],
+ "ground_point": [
+  36,
+  21
+ ],
+ "solid": null,
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Up",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Stepped on",
+   "frames": 4,
+   "times": "4 4 4 held",
+   "lights": [
+    [],
+    [],
+    [],
+    [
+     [
+      36,
+      23,
+      "9fe8ee",
+      40
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Held down",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    [
+     [
+      36,
+      23,
+      "9fe8ee",
+      40
+     ]
+    ]
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Comes back up",
+   "frames": 4,
+   "times": "5 5 5 held",
+   "lights": [
+    [],
+    [],
+    [],
+    []
+   ]
+  }
+ ]
+}

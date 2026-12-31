@@ -1,0 +1,145 @@
+{
+ "name": "Hen",
+ "cell": [
+  80,
+  72
+ ],
+ "foot": [
+  38,
+  60
+ ],
+ "coats": [
+  "russet",
+  "white",
+  "speckled",
+  "black"
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Stand down",
+   "frames": 3,
+   "times": "40 40 6"
+  },
+  {
+   "row": 1,
+   "name": "Stand side",
+   "frames": 3,
+   "times": "40 40 6"
+  },
+  {
+   "row": 2,
+   "name": "Stand up",
+   "frames": 2,
+   "times": "40 40"
+  },
+  {
+   "row": 3,
+   "name": "Walk down",
+   "frames": 4,
+   "times": "7 7 7 7"
+  },
+  {
+   "row": 4,
+   "name": "Walk side",
+   "frames": 4,
+   "times": "7 7 7 7"
+  },
+  {
+   "row": 5,
+   "name": "Walk up",
+   "frames": 4,
+   "times": "7 7 7 7"
+  },
+  {
+   "row": 6,
+   "name": "Run",
+   "frames": 4,
+   "times": "4 4 4 4"
+  },
+  {
+   "row": 7,
+   "name": "Pecks",
+   "frames": 4,
+   "times": "8 5 5 10"
+  },
+  {
+   "row": 8,
+   "name": "Scratches the dirt",
+   "frames": 4,
+   "times": "7 4 5 14"
+  },
+  {
+   "row": 9,
+   "name": "Clucks",
+   "frames": 3,
+   "times": "8 8 12"
+  },
+  {
+   "row": 10,
+   "name": "Flaps her wings",
+   "frames": 4,
+   "times": "4 4 4 6"
+  },
+  {
+   "row": 11,
+   "name": "Preens",
+   "frames": 3,
+   "times": "10 12 10"
+  },
+  {
+   "row": 12,
+   "name": "Tilts her head at you",
+   "frames": 3,
+   "times": "24 24 6"
+  },
+  {
+   "row": 13,
+   "name": "Drinks",
+   "frames": 3,
+   "times": "10 14 8"
+  },
+  {
+   "row": 14,
+   "name": "Stands on one leg",
+   "frames": 2,
+   "times": "40 24"
+  },
+  {
+   "row": 15,
+   "name": "Startled",
+   "frames": 3,
+   "times": "5 6 6"
+  },
+  {
+   "row": 16,
+   "name": "Dust bath",
+   "frames": 3,
+   "times": "10 10 10"
+  },
+  {
+   "row": 17,
+   "name": "Sits on her eggs",
+   "frames": 3,
+   "times": "60 40 30"
+  },
+  {
+   "row": 18,
+   "name": "Shows the egg",
+   "frames": 2,
+   "times": "20 24"
+  },
+  {
+   "row": 19,
+   "name": "Roosts, asleep",
+   "frames": 2,
+   "times": "56 56"
+  },
+  {
+   "row": 20,
+   "name": "Held in time",
+   "frames": 1,
+   "times": "hold"
+  }
+ ]
+}

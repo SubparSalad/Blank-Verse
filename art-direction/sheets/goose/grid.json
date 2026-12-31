@@ -1,0 +1,138 @@
+{
+ "name": "Goose",
+ "cell": [
+  112,
+  96
+ ],
+ "foot": [
+  52,
+  82
+ ],
+ "coats": [
+  "white",
+  "grey",
+  "pied"
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Stand down",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 1,
+   "name": "Stand side",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 2,
+   "name": "Stand up",
+   "frames": 2,
+   "times": "44 44"
+  },
+  {
+   "row": 3,
+   "name": "Walk down",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 4,
+   "name": "Walk side",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 5,
+   "name": "Walk up",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 6,
+   "name": "Run",
+   "frames": 4,
+   "times": "4 4 4 4"
+  },
+  {
+   "row": 7,
+   "name": "Honks",
+   "frames": 4,
+   "times": "7 12 7 16"
+  },
+  {
+   "row": 8,
+   "name": "Hisses, wings half open",
+   "frames": 3,
+   "times": "10 12 10"
+  },
+  {
+   "row": 9,
+   "name": "Rears up and flaps",
+   "frames": 4,
+   "times": "5 5 6 6"
+  },
+  {
+   "row": 10,
+   "name": "Grazes",
+   "frames": 3,
+   "times": "14 8 10"
+  },
+  {
+   "row": 11,
+   "name": "Nips at the air",
+   "frames": 2,
+   "times": "8 6"
+  },
+  {
+   "row": 12,
+   "name": "Preens",
+   "frames": 3,
+   "times": "10 12 10"
+  },
+  {
+   "row": 13,
+   "name": "Wags its tail",
+   "frames": 3,
+   "times": "4 4 4"
+  },
+  {
+   "row": 14,
+   "name": "Turns to look",
+   "frames": 3,
+   "times": "12 50 6"
+  },
+  {
+   "row": 15,
+   "name": "Settles down",
+   "frames": 2,
+   "times": "50 30"
+  },
+  {
+   "row": 16,
+   "name": "Asleep, head tucked",
+   "frames": 2,
+   "times": "56 56"
+  },
+  {
+   "row": 17,
+   "name": "Swims",
+   "frames": 3,
+   "times": "18 18 18"
+  },
+  {
+   "row": 18,
+   "name": "Dips its head, swimming",
+   "frames": 3,
+   "times": "10 24 14"
+  },
+  {
+   "row": 19,
+   "name": "Held in time",
+   "frames": 1,
+   "times": "hold"
+  }
+ ]
+}

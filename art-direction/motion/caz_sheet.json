@@ -1,0 +1,33 @@
+{
+ "cell": [
+  285,
+  187
+ ],
+ "foot_anchor": [
+  110,
+  175
+ ],
+ "tick": "1/60 s",
+ "run": {
+  "row": 0,
+  "frames": 8,
+  "ticks_each": 5,
+  "speed_px_per_tick": 4.6
+ },
+ "chop": {
+  "row": 1,
+  "frames": 8,
+  "ticks": [
+   0,
+   6,
+   8,
+   3,
+   3,
+   17,
+   7,
+   6
+  ],
+  "hit_frame": 5,
+  "step_forward_px": 25
+ }
+}

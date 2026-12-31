@@ -1,0 +1,132 @@
+{
+ "name": "Sheep",
+ "cell": [
+  120,
+  96
+ ],
+ "foot": [
+  58,
+  80
+ ],
+ "coats": [
+  "cream",
+  "black",
+  "shorn"
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Stand down",
+   "frames": 3,
+   "times": "40 40 6"
+  },
+  {
+   "row": 1,
+   "name": "Stand side",
+   "frames": 3,
+   "times": "40 40 6"
+  },
+  {
+   "row": 2,
+   "name": "Stand up",
+   "frames": 2,
+   "times": "40 40"
+  },
+  {
+   "row": 3,
+   "name": "Walk down",
+   "frames": 4,
+   "times": "7 7 7 7"
+  },
+  {
+   "row": 4,
+   "name": "Walk side",
+   "frames": 4,
+   "times": "7 7 7 7"
+  },
+  {
+   "row": 5,
+   "name": "Walk up",
+   "frames": 4,
+   "times": "7 7 7 7"
+  },
+  {
+   "row": 6,
+   "name": "Run",
+   "frames": 5,
+   "times": "5 5 5 5 5"
+  },
+  {
+   "row": 7,
+   "name": "Chews",
+   "frames": 3,
+   "times": "9 9 9"
+  },
+  {
+   "row": 8,
+   "name": "Grazes",
+   "frames": 4,
+   "times": "10 8 10 8"
+  },
+  {
+   "row": 9,
+   "name": "Bleats",
+   "frames": 3,
+   "times": "6 14 8"
+  },
+  {
+   "row": 10,
+   "name": "Turns to look",
+   "frames": 3,
+   "times": "50 6 6"
+  },
+  {
+   "row": 11,
+   "name": "Stamps a foot",
+   "frames": 2,
+   "times": "14 18"
+  },
+  {
+   "row": 12,
+   "name": "Leaps",
+   "frames": 4,
+   "times": "7 8 8 9"
+  },
+  {
+   "row": 13,
+   "name": "Shakes its wool",
+   "frames": 2,
+   "times": "4 4"
+  },
+  {
+   "row": 14,
+   "name": "Scratches",
+   "frames": 2,
+   "times": "5 5"
+  },
+  {
+   "row": 15,
+   "name": "Startled",
+   "frames": 2,
+   "times": "6 10"
+  },
+  {
+   "row": 16,
+   "name": "Lies down",
+   "frames": 4,
+   "times": "9 9 9 40"
+  },
+  {
+   "row": 17,
+   "name": "Asleep",
+   "frames": 3,
+   "times": "56 56 6"
+  },
+  {
+   "row": 18,
+   "name": "Held in time",
+   "frames": 1,
+   "times": "hold"
+  }
+ ]
+}

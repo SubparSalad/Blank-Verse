@@ -1,0 +1,150 @@
+{
+ "name": "Bellows Toad",
+ "cell": [
+  256,
+  124
+ ],
+ "ground_point": [
+  152,
+  20
+ ],
+ "faces": "left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Idle",
+   "detail": "the bellows breathe",
+   "frames": [
+    "01_idle_1.png",
+    "01_idle_2.png",
+    "01_idle_3.png",
+    "01_idle_4.png"
+   ],
+   "times": "12 12 14 12"
+  },
+  {
+   "row": 1,
+   "name": "Hop",
+   "detail": "",
+   "frames": [
+    "02_hop_1.png",
+    "02_hop_2.png",
+    "02_hop_3.png",
+    "02_hop_4.png",
+    "02_hop_5.png"
+   ],
+   "times": "6 4 7 5 8"
+  },
+  {
+   "row": 2,
+   "name": "Warning 1",
+   "detail": "swallows and leans back",
+   "frames": [
+    "03_warning_1_1.png",
+    "03_warning_1_2.png",
+    "03_warning_1_3.png"
+   ],
+   "times": "6 8 12"
+  },
+  {
+   "row": 3,
+   "name": "Attack 1",
+   "detail": "tongue, very long reach",
+   "frames": [
+    "04_attack_1_1.png",
+    "04_attack_1_2.png",
+    "04_attack_1_3.png",
+    "04_attack_1_4.png",
+    "04_attack_1_5.png"
+   ],
+   "times": "3 10 8 5 10"
+  },
+  {
+   "row": 4,
+   "name": "Warning 2",
+   "detail": "pumps the bellows full",
+   "frames": [
+    "05_warning_2_1.png",
+    "05_warning_2_2.png",
+    "05_warning_2_3.png"
+   ],
+   "times": "10 10 16"
+  },
+  {
+   "row": 5,
+   "name": "Attack 2",
+   "detail": "one enormous croak (rings are separate)",
+   "frames": [
+    "06_attack_2_1.png",
+    "06_attack_2_2.png",
+    "06_attack_2_3.png"
+   ],
+   "times": "8 18 8"
+  },
+  {
+   "row": 6,
+   "name": "Warning 3",
+   "detail": "squats",
+   "frames": [
+    "07_warning_3_1.png",
+    "07_warning_3_2.png"
+   ],
+   "times": "8 12"
+  },
+  {
+   "row": 7,
+   "name": "Attack 3",
+   "detail": "belly flop",
+   "frames": [
+    "08_attack_3_1.png",
+    "08_attack_3_2.png",
+    "08_attack_3_3.png",
+    "08_attack_3_4.png"
+   ],
+   "times": "6 8 18 8"
+  },
+  {
+   "row": 8,
+   "name": "Hit",
+   "detail": "",
+   "frames": [
+    "09_hit_1.png"
+   ],
+   "times": "28"
+  },
+  {
+   "row": 9,
+   "name": "Held in time",
+   "detail": "",
+   "frames": [
+    "10_held_in_time_1.png"
+   ],
+   "times": "hold"
+  },
+  {
+   "row": 10,
+   "name": "Staggered",
+   "detail": "forgets its tongue",
+   "frames": [
+    "11_staggered_1.png",
+    "11_staggered_2.png"
+   ],
+   "times": "14 14"
+  },
+  {
+   "row": 11,
+   "name": "Defeated",
+   "detail": "lets all the air out and goes flat",
+   "frames": [
+    "12_defeated_1.png",
+    "12_defeated_2.png",
+    "12_defeated_3.png"
+   ],
+   "times": "8 10 hold"
+  }
+ ],
+ "title": "Bellows Toad",
+ "sub": "Swamp foe. Pulls you in with its tongue, blows you back with its croak. # drawings.",
+ "spoiler": null
+}

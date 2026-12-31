@@ -1,0 +1,107 @@
+{
+ "name": "Crate",
+ "what": "planks everywhere",
+ "cell": [
+  85,
+  51
+ ],
+ "ground_point": [
+  48,
+  36
+ ],
+ "solid": [
+  28,
+  28
+ ],
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Standing",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Bumped",
+   "frames": 4,
+   "times": "4 4 4 held",
+   "lights": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Breaking",
+   "frames": 6,
+   "times": "5 4 4 5 5 6",
+   "lights": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 3,
+   "name": "In pieces",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Standing, with something inside",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Bumped, with something inside",
+   "frames": 4,
+   "times": "4 4 4 held",
+   "lights": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Breaking, with something inside",
+   "frames": 6,
+   "times": "5 4 4 5 5 6",
+   "lights": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 7,
+   "name": "In pieces, with something inside",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  }
+ ]
+}

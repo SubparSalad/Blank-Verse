@@ -1,0 +1,595 @@
+// Chapter 1 from Underfoot to the milkmaid (scenes 1.5 to 1.8)
+== arrest
+@set ch1arrest
+@music underfoot
+@cam 13,6 1.6 4
+@wait 1.2
+CAZ/open: Galliard. Galliard, look at it. It’s standing up.
+GALLIARD: I see it.
+CAZ: Fourteen toe plates. Eighty tons a toe. Look at the ankle! Nobody’s seen an ankle like that with the rivets still in!
+GALLIARD: There is a town under it, Caz.
+CAZ: I know! They’ve hung washing on it!
+@cam - 
+@wait .3
+@put sev 13,13.2 4
+@walk sev 13,11.4
+SEVERINE: You. With the axe.
+@dir me 0
+CAZ/smile: Hello! Is this your foot?
+SEVERINE/angry: That is an unregistered Graver. Carrying one without papers is an offence under the Treaty of Vaults, article nine.
+CAZ: He’s not unregistered. He’s Galliard.
+GALLIARD: Galliard Vane, hero of the Amberwold. You may gasp.
+@wait .6
+SEVERINE: I do not gasp.
+OTTOLINE: I do, darling! Hello! Oh, it talks as much as I do. Severine, look, he’s got sand in his ears. Arrest him gently.
+SEVERINE: Name.
+CAZ: Caz Hallowmast. You’ve got one too! Yours is a spear! What does she weigh?
+SEVERINE: Caz Hallowmast, you are detained until the Warden arrives. I have one table, no cell, and a great deal of paperwork.
+OTTOLINE: She means sit with us.
+SEVERINE: I mean sit where I can see you.
+@walk sev 6.2,8.6 &
+@walk me 5,7.4
+@rm sev
+@st 14
+@fadeout
+@goto toe1
+== toe1
+@room toe 10,5.4 2
+@pose me sit
+@pose sevin sit
+@fadein
+> The Big Toe is an inn. There is a bill of fare, a duty list, and a crack in the ceiling that nobody mentions.
+SEVERINE: Age.
+CAZ: Seventeen.
+SEVERINE: Occupation.
+CAZ: Breaker. Licensed.
+@wait .4
+SEVERINE: This says the licence was withdrawn on Tuesday.
+CAZ: Different crane.
+OTTOLINE: Put down “charming”, darling.
+SEVERINE: There is no box for charming.
+@wait .5
+SEVERINE: I have a report to finish, a market to patrol, and a prisoner nobody will relieve me of. It is past noon and I have not eaten.
+CAZ: I could get you something.
+SEVERINE: You are under arrest.
+CAZ: I’d come back. There’s a pie stall. I can smell it from here. That’s a good pie.
+@wait .8
+@sfx push
+> She writes on the duty list and pins it to the door. It has one line on it. “Hallowmast: fetch one pie.”
+SEVERINE/angry: If you run, I will be very disappointed.
+OTTOLINE: She will, you know. It’s awful. Off you go.
+@pose me -
+@pose sevin -
+@set errpie
+@goal Buy one pie at the stall by the east wall. Bring it to The Big Toe.
+@next under
+@autosave
+== t_sevout
+SEVERINE: You have an errand.
+OTTOLINE: And we have an appetite.
+== t_sevout:14 if errpie
+@if haspie -> pieback
+SEVERINE: That is a boy without a pie.
+== pieback
+@set haspie 0
+@set err_pie
+@give pie -1
+@pose me sit
+CAZ: One pie. I got him down to forty.
+SEVERINE: It says fifty on the stall.
+CAZ/smile: I know!
+@wait .5
+SEVERINE: ...You came back.
+CAZ: You’d have been disappointed.
+@wait .6
+SEVERINE: This is a very good pie.
+OTTOLINE: Write that down, darling. In the box marked “remarks”.
+@bond sev 8
+@bond caz 8
+@walk me 8,6 
+@put lull 8,8.6 4
+@music lull
+@walk lull 9.6,6.4
+@emo sevin !
+SEVERINE: Sir!
+LULL/smile: Sit, sit. The world has waited three hundred years. It can wait for lunch. Is that one of Hob’s? He puts a bay leaf in, you know. Won’t admit to it.
+SEVERINE: Sir, this is an unregistered...
+LULL: This is a young man who hasn’t had any of his own pie. Four more, please, Dora, and whatever you’re having. How’s the hip?
+Dora=wom: Better, Warden, thank you.
+@dir lull 6
+LULL: Ambrosius Lull. I look after the Rests for the king. Badly. There are more every year.
+CAZ: Caz.
+LULL: From Sennet Strand. That’s the sand. I’ve been there. There’s a woman on the last hulk, calling somebody. Rosalva.
+@wait 1
+CAZ/open: You know her name?
+LULL: I know all of them. It seemed the least one could do.
+@wait .7
+LULL: What was she shouting? If you don’t mind an old man asking.
+@wait 1
+CAZ: I don’t know. I was seven. I was round the other side of the hulk. I just heard the start.
+@wait 1
+LULL: My girl was in one, too. It doesn’t get smaller, does it? One gets larger round it. Eat your pie.
+@wait .8
+> He keeps one hand on the grey sword at his belt. Now and then he bends his head to it, as if it had said something.
+CAZ: Is yours a Graver as well?
+LULL: Isaveth. She’s shy with strangers.
+GALLIARD: Isaveth never met a stranger in her life. ...Did she? I must be thinking of someone else.
+@wait .5
+LULL: I’m measuring the edge of a small Rest up the road this afternoon. Bring the axe, when you’ve finished. I’d like to see what he does.
+@set ch1lunch
+@set lullsq
+@set errpie 0
+@goal Go out into the square. Something is making the washing move.
+@music inn
+@rm lull
+@pose me -
+== drop
+@music -
+@st 15
+@cam 12,10 1 1
+@wait .4
+> The washing on the lines begins to sway. There is no wind.
+@put mags 9.4,12.6 4
+@emo mags ?
+Mags=wom: ...It’s never done that.
+@wait .8
+@shake 5
+@sfx stomp
+@cam 13,6 .6 3
+@wait .7
+@shake 0
+@emo skip1 !
+@emo skip2 !
+@music tense
+> The foot has dropped by the width of a hand.
+Hob=old: It hasn’t come down yet. It hasn’t come down yet.
+@cam -
+@put sev 9,10.6 2
+@put lull 14.6,10.8 6
+SEVERINE: Sir! It is finishing the step!
+LULL: Three hundred and twelve years in the air, and it picks a market day. Well. I’ll need everybody out, please. Slowly. Leave the pies. Not you, Hob, you can bring one.
+CAZ: It’s a walker. If the ankle’s let go, something’s letting it. There’s a hatch behind the heel, there’s always a hatch. I’ve taken nine of these to bits!
+SEVERINE: Standing up?
+CAZ: ...Lying down. It’s the same but sideways!
+@wait .4
+LULL: Sev. Go with him.
+SEVERINE: Sir, he is under arrest.
+LULL: Then you had better not let him out of your sight.
+@wait .3
+OTTOLINE: Up a leg with a boy! I was younger than you, darling, but only just.
+SEVERINE: Not one word.
+@join sev
+@toast Severine joins you.
+@rm sev
+@goal Climb the rope ladder under the foot, into the leg.
+@heal
+@autosave
+== ladder
+CAZ: Hatch. Told you.
+GALLIARD: Is it high? It looks high. Tell me when it stops being high.
+CAZ/smile: It’s a leg, Galliard. It’s all high.
+@sfx door
+@fadeout
+@room ankle :e 4
+@fadein
+@autosave
+== notyet_u
+@walk me 13,12
+SEVERINE: Where do you think you are going?
+CAZ: ...Nowhere?
+SEVERINE: Correct.
+== hold_lesson
+@set ch1hold
+@put sev 11,9.2 4
+@wait .3
+> Deep in the leg, something takes a breath. The pistons are moving.
+SEVERINE: Lamp machines. They will have woken with the rest of it. Stay behind me.
+CAZ: I can fight!
+SEVERINE: You hit things. There is a difference. Watch.
+OTTOLINE: Oh, are we teaching? I love teaching. Boy! Any Graver can ask a thing to stop. Just for a moment. You ask, and you mean it.
+GALLIARD: I knew that.
+OTTOLINE: Did you, darling?
+GALLIARD: I knew it generally.
+SEVERINE: Stand Fast. Once it is held, strike it as often as you can. The blows wait. When it wakes, it feels them all.
+CAZ: And how do you wake it?
+SEVERINE: You do not. It wakes when it wakes.
+@set canhold
+@learn
+GALLIARD: Caz, lad. When I’ve got hold of a thing, I can feel the other end. I think I could let go.
+SEVERINE: Nobody can let go. It is not a thing that Gravers do.
+GALLIARD: Well, I don’t like to boast.
+@emo me !
+@battle walker,moth bg=leg music=battle1
+SEVERINE/open: ...You let go.
+GALLIARD/smile: I let go!
+OTTOLINE: In three hundred years I have never seen anybody do that.
+@wait .4
+OTTOLINE: What did you say your name was, dear?
+GALLIARD: Galliard Vane! Hero of the Amberwold!
+@wait .7
+OTTOLINE: ...No. I’d have remembered.
+@rm sev
+@goal Go up the leg. Pistons can be stopped, and let go again.
+> Touch a piston to stop it. Touch it again to let it go, and ride.
+== shin_in
+@set ch1shin
+CAZ: Two-stroke, and a dead spot in the middle. We want that ledge, halfway. So we stop it halfway.
+SEVERINE: You are enjoying this.
+CAZ/smile: It’s the best day of my life! Isn’t it yours?
+@wait .5
+SEVERINE: There is a town under us, Hallowmast.
+CAZ: That’s why I’m going fast.
+== mess_in
+@set ch1mess
+@put sev 1.8,7 2
+@cam 11,5.6 1.4
+@wait .8
+> Eleven people at breakfast. One of them is laughing.
+@wait .8
+CAZ: ...
+SEVERINE: Why are you whispering?
+CAZ: I didn’t say anything.
+SEVERINE: No. Neither did I.
+@wait .8
+CAZ: They’ve got jam.
+@wait .8
+OTTOLINE: They all had jam, darling. That was rather the trouble.
+@rm sev
+== crew
+> He is reaching for the butter. The knife is in the air, just off his fingers.
+== crewl
+> She is laughing at something the man across from her has said. He looks very pleased with himself.
+== crewp
+> The cook is catching a falling plate. He is going to manage it.
+== loft_in
+@set ch1loft
+@shake 6
+@sfx stomp
+@wait .6
+@shake 0
+CAZ: Another hand’s width. This whole floor moves when she does. There’ll be a lever.
+SEVERINE: How do you know?
+CAZ: Because if I’d built it, I’d want one.
+@goal Find the lever that opens the gate, then climb to the Knee.
+== loft_jolt
+@shake 4
+@sfx gate
+@wait .5
+@shake 0
+CAZ/smile: There’s always a lever.
+== brask1
+@music -
+@walk me 10,7.4
+@dir me 4
+@put sev 8.4,7.6 4
+@cam 11,4 1.2 .6
+@wait .5
+> A window full of sky. Far below there are awnings, very small. A man in a cracked brass harness is pulling at a lever with both hands.
+BRASK: Left leg, report! Left leg! Why does nobody report?
+SEVERINE: Step away from the controls. In the king’s name.
+@dir brask 0
+@wait .5
+BRASK: Which king?
+@wait .7
+BRASK/angry: Karstholm blue. On my bridge. You’ll not have her. She’s to put her foot down on that field before the tide turns, and by the lamp, she will!
+CAZ/open: There’s people under it!
+BRASK: There’s nothing under it but barley and Bells! I looked this morning!
+@heal
+@autosave
+@battle brask bg=knee music=boss
+@set ch1brask
+@music -
+@goto whowon
+== whowon
+@put brask 12,5 6
+@pose brask kneel
+@put sev 8.4,6.4 2
+@walk me 10,6.4
+@dir me 2
+@cam 11.4,4.8 .8 .6
+@wait .8
+BRASK: Get it over with. I’ve a crew down there. Let them walk home.
+CAZ: Nobody’s getting anything over with. Look, will you? Just look down.
+@wait .6
+@dir brask 4
+@pose brask -
+@wait 1.4
+> Awnings. Smoke from a pie stall. A child on a swing that is tied to his machine’s toe.
+BRASK: There’s no town here. We checked the maps this morning.
+SEVERINE: Captain. It has been three hundred and twelve years.
+@pose brask laugh
+@wait 1.2
+@pose brask -
+@wait 1
+@music sad
+@dir brask 0
+BRASK: ...Who won?
+@wait 1.4
+SEVERINE/open: ...
+@wait 1
+BRASK: It’s a simple question, officer. Who won?
+@walk me 11,5.4
+@dir me 0
+@pose me sit
+@wait .8
+CAZ: They do a good pie down there. You hungry?
+@wait 2
+@fadeout
+@goto after_brask
+== after_brask
+@st 17
+@set grandsafe
+@inn
+@room underfoot 13,11.4 0
+@music underfoot
+@put sev 14.4,11.2 0
+@put lull 12,12.8 4
+@put brask 16,12 6
+@set lullsq 0
+@rm lullout
+@rm braskt
+@fadein
+@wait .4
+> The foot is chocked with four carts, two anvils and a wardrobe. It hasn’t come down yet.
+LULL: Eleven more upstairs, Captain. All alive. I’ve seen the jam. We’ll find a way to them.
+BRASK: They’ll want paying. Three hundred and twelve years of back pay. I shall have to... I don’t know what I shall have to do.
+LULL: Can you sell a turnip?
+BRASK: I can take a ridge under fire.
+LULL: It’s the same but noisier. Stay a while.
+@wait .5
+@dir lull 2
+LULL: You let one go, Sev tells me. Held it and let it go. Would you show me something, Caz? It’s only up the road. It won’t take a moment. It hasn’t, so far.
+@goal Meet Warden Lull at the small Rest, up the road to the east.
+@next milk
+@rm lull
+@put brask 16,12 0
+@rm sev
+@autosave
+== milk_in
+@music lull
+@walk me 8.6,6
+@dir me 2
+@put sev 7.4,7.4 2
+@cam 12,5.6 1.2
+@wait .6
+LULL: There you are. Mind the edge. It’s a small one. A field, a bucket, and Miss Tansy Orr.
+LULL: She was nineteen. Her sister comes on Sundays. Her sister is thirty-one, now, and tells her who’s got married.
+@wait .8
+CAZ: What do I do?
+LULL: I haven’t the least idea. I’ve had professors at it. I had a man with a very long spoon.
+@wait .5
+GALLIARD: I can feel the other end of it. It’s only a little one. It’s tired, Caz. It’s been holding that bucket for twelve years.
+CAZ: So let go.
+@walk me 11.6,5.6
+@pose me hips
+@wait .8
+@mel 0
+@sfx hold
+@wait 1
+@pose me -
+@hop me
+@flash
+@sfx letgo
+@rest -
+@set ch1milk
+@burst 14.4,5
+@held milkm off
+@mel 1
+@wait 1
+> The milk finishes falling into the bucket.
+@wait .8
+MILKMAID/open: —and I said to her, if he wants the red cow, he can... oh.
+@dir milkm 6
+MILKMAID: Hello. Were you there before?
+@wait .8
+LULL: Miss Orr. Tansy. My name’s Ambrosius. Would you like to sit down? You’ve a sister who’d very much like to see you, and I’m afraid she’s got rather ahead.
+@wait 1
+@dir sev 4
+@wait .6
+SEVERINE: He is crying.
+CAZ: Who?
+SEVERINE: The Warden. I have never seen that.
+@wait 1
+@music hope
+@walk lull1 10.6,5.6
+@dir lull1 2
+LULL: Four thousand, one hundred and eighteen people went on one morning, Caz. Your mother. Sev’s mother and father. My Mirabel. I’ve spent ten years walking round the edge with a tape measure.
+@wait .7
+LULL: There are Gravers shut up in vaults all over this country. If they can hold, and yours can let go... I should like to try. I can’t do it without you. I’d pay you, of course. I’m told you’ve no licence.
+@wait .5
+CAZ/smile: When do we start?
+GALLIARD: He asks the right questions, this boy.
+SEVERINE: He is still under arrest, sir.
+LULL: Is he? Oh dear. Well, bring him along.
+@bond caz 15
+@bond sev 10
+@set r_karst
+@st 18
+@goal Follow the road east to Tor Kessel, the capital.
+@next kessel
+@fadeout
+@goto ch1end
+== ch1end
+@card Chapter One|Good Morning
+@set ch 2
+@st 20
+@room milkrest 10,6 2
+@fadein
+> This is where the chapter one test build ends. You can still walk about, and Underfoot is still there. Tor Kessel comes in a later build.
+@autosave
+
+// ---- people of Underfoot
+== t_innk
+Dora=wom: Beds are ten marks. The crack’s been there since my grandmother. It hasn’t come down yet.
+@choice Stay the night (10 marks)->inn_under|Not now->end
+== inn_under
+@if gold<10 -> inn_poor
+@gold -10
+@fadeout
+@inn
+@sfx save
+@wait .6
+@fadein
+@morning gm
+@autosave
+== inn_poor
+Dora=wom: You’re short. Sit by the stove a while, love. The stove’s free.
+== end
+@end
+== t_guest
+Traveller=mer: I’ve been to Tor Kessel. There’s a wall there with every name on it. I found my aunt.
+== t_guest:17
+Traveller=mer: I slept through it. The whole thing! They carried me out in the bed.
+== t_smith
+Hollis=man: Edges, grips and leather. You can’t buy a new Graver, but you can treat the one you’ve got.
+GALLIARD: I like him.
+== t_smith:17
+@if job_bolt !bolt_sp -> bolt_smith
+Hollis=man: Anything for the boy who stopped the foot. Not free. But I’ll say it warmly.
+== t_pieman
+@if errpie -> haggle
+Hob the Younger=mer: Pies! Hot pies! Made in the shade!
+== haggle
+@if haspie -> piehas
+Hob the Younger=mer: Fifty marks. Best pie under any foot in Karstholm.
+CAZ: How many feet are there?
+Hob the Younger=mer: That’s fifty-five, for the remark.
+@choice Offer thirty->hag1|It leans to the left->hag2|Pay fifty->hag3
+== hag1
+Hob the Younger=mer: Thirty! I’ve children! Well, I’ve a nephew.
+CAZ: Thirty-five, and I’ll tell you which bolt over your stall is loose.
+@wait .4
+@dir pieman 4
+Hob the Younger=mer: ...Forty.
+@goto piebuy40
+== hag2
+Hob the Younger=mer: It leans because it is generous.
+GALLIARD: The boy is a professional, sir. He has condemned bridges for less.
+Hob the Younger=mer: Forty, and he stops looking at it.
+@goto piebuy40
+== hag3
+Hob the Younger=mer: Fifty! No, wait. You’re meant to argue. That’s half the pie.
+CAZ: Oh. Er. Forty?
+Hob the Younger=mer: Robbery! Done!
+@goto piebuy40
+== piebuy40
+@if gold<40 -> pieowe
+@gold -40
+@give pie
+@set haspie
+@goal Take the pie to Severine at The Big Toe.
+Hob the Younger=mer: And the bolt?
+CAZ: Third on the left. It’s fine. It’s only loose.
+== piehas
+Hob the Younger=mer: Eat it while it’s hot! Or give it to that officer. She’s looked at my stall four times.
+== t_pieman:17
+@if job_bolt bolt_sp -> bolt_done
+Hob the Younger=mer: Free pie for the boy! ...Half a pie. ...You can smell it.
+== t_rolf
+Rolf=mer: Turnips. Before you ask, yes, just turnips.
+== t_rolf:17
+Rolf=mer: New fellow’s asked to share my stall. Very upright. He salutes the turnips.
+== t_ivy
+Ivy=wom: This awning’s never been wet. Three hundred years of dry. You can’t get that in a town with a sky.
+== t_ivy:15
+Ivy=wom: I’m not leaving my cheeses. ...All right. I’m leaving the small ones.
+== t_ivy:17
+Ivy=wom: They want to move the market. Move it where? Out there? It rains out there!
+== t_skip1
+Skipping girl=gir: Seven went down, and one stayed high! Gilly, Gilly, up in the sky!
+GALLIARD: They have that one here, too.
+== t_skip2
+Boy=boy: My swing’s tied to its toe. I’m the only one allowed.
+== t_skip2:17
+@if job_swing swing_ln -> swing_done
+Boy=boy: It moved when I was on it! It was brilliant! Don’t tell my mum.
+== t_hob
+Hob the Elder=old: My father said it, and his father. It hasn’t come down yet.
+== t_hob:17
+@if job_saying -> saying_hob
+@if saying=1 -> hob_1
+@if saying=2 -> hob_2
+@if saying=3 -> hob_3
+Hob the Elder=old: It came down a bit. We’re changing the saying. We’ve formed a committee.
+== t_mags
+Mags=wom: Washing’s never fresher than under a giant. Something about the oil.
+== t_mags:17
+@if job_swing !swing_ln -> swing_mags
+Mags=wom: I told them the washing moved. I told them. Nobody listens to washing.
+== t_lull
+LULL: Do you know, that little one skips four hundred without stopping. I counted. I ought to have been working.
+== t_lull:15
+LULL: This way, everybody. No, take your time, Mrs Pell. It’s been very patient so far.
+== t_braskt
+BRASK: Turnips! Form an orderly line! You, sir! Will you or will you not take this turnip?
+Rolf=mer: You have to let them want it, Captain.
+BRASK: They’ve had time enough to want it!
+== t_braskt:20
+BRASK: Eleven turnips! At the double! ...Is that how one sells them?
+== t_milk
+MILKMAID: My sister’s got children. Three! She’s older than me, now. She kept telling me to sit up straight.
+@wait .3
+MILKMAID: I’m glad it was only twelve years. Isn’t that a funny thing to be glad about?
+== t_sevm
+SEVERINE: Do not touch anything amber.
+== milkheld
+> The milk hangs between the pail and the bucket like a white rope.
+
+// ---- good mornings, chapter 1
+== gm_g_caz_1
+GALLIARD: Good morning! I practised that. I had all night.
+CAZ/smile: Good morning, Galliard.
+GALLIARD: ...Say it again.
+== gm_caz
+CAZ: Good morning, me. Big day. Don’t fall off anything.
+== gm_g_caz
+CAZ: Good morning, Galliard.
+GALLIARD: Good morning, Caz! Did you dream? I’ve been wondering what they’re like now.
+CAZ: I dreamt I was a door.
+GALLIARD: Still like that, then.
+== gm_g_caz_2
+CAZ: Good morning, Galliard.
+GALLIARD: You snore in three notes. By the third hour I had written words for it.
+CAZ: Are they rude?
+GALLIARD: They are heroic. They are also rude.
+== gm_sev
+CAZ: Good morning, Severine!
+SEVERINE: It is six minutes past. Morning began at six.
+CAZ: Good morning for six minutes ago, then.
+SEVERINE: ...Good morning, Hallowmast.
+== gm_sev_2
+CAZ: Good morning, Severine. Your hair’s stuck up at the back.
+SEVERINE: It is regulation.
+CAZ: Is it?
+SEVERINE: It is now.
+== gm_g_sev
+CAZ: Good morning, Dame Ottoline.
+OTTOLINE: Darling! She talks in her sleep. She recites the Treaty. I add bits.
+== gm_g_sev_2
+CAZ: Good morning, Dame Ottoline.
+OTTOLINE: Good morning, my dear. Is that a clean shirt? Is it for anybody?
+CAZ: It’s for me. The other one fell in the soup.
+== pieowe
+Hob the Younger=mer: That’s all you’ve got? ...Take it. Bring me the rest when you’re famous.
+@give pie
+@set haspie
+@goal Take the pie to Severine at The Big Toe.
+
+== hob_1
+Hob the Elder=old: It hasn’t come down all the way. ...See? Lovely.
+== hob_2
+Hob the Elder=old: It’s stopped. For now.
+== hob_3
+Hob the Elder=old: Look up! ...I say it to everybody. They all do it.
+== gm_g_caz_3
+CAZ: Good morning, Galliard.
+GALLIARD: Is it? I’ve been awake since it was still last night. It took ever so long to arrive.
+CAZ: You could count sheep.
+GALLIARD: I did. One of them was a goat. I had to start again.
+== gm_sev_3
+SEVERINE: Good morning, Hallowmast.
+CAZ/open: You said it first!
+SEVERINE: I was early.
+== gm_g_sev_3
+CAZ: Good morning, Dame Ottoline.
+OTTOLINE: Good morning, dear. She practised saying it to you. I’m not supposed to tell.

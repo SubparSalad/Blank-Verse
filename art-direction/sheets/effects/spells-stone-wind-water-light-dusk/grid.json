@@ -1,0 +1,259 @@
+{
+ "name": "Spells: stone, wind, water, light and dusk",
+ "cell": [
+  292,
+  241
+ ],
+ "anchor": [
+  148,
+  208
+ ],
+ "anchor_is": "the head of a flying spell, the caster’s hand, or the floor under the target",
+ "unit": "times in 1/60 second",
+ "faces": "right",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Stone shot, in flight",
+   "times": "4 4 4 4",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Small stone spell. Flies right",
+   "frames": [
+    "01_stone_shot_in_flight_1.png",
+    "01_stone_shot_in_flight_2.png",
+    "01_stone_shot_in_flight_3.png",
+    "01_stone_shot_in_flight_4.png"
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Stone teeth",
+   "times": "4 3 4 8 6 4 5",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Middle stone spell, up through the floor",
+   "frames": [
+    "02_stone_teeth_1.png",
+    "02_stone_teeth_2.png",
+    "02_stone_teeth_3.png",
+    "02_stone_teeth_4.png",
+    "02_stone_teeth_5.png",
+    "02_stone_teeth_6.png",
+    "02_stone_teeth_7.png"
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Boulder",
+   "times": "5 4 3 6 4 5 6 8",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Great stone spell. Shake the view on the fourth drawing",
+   "frames": [
+    "03_boulder_1.png",
+    "03_boulder_2.png",
+    "03_boulder_3.png",
+    "03_boulder_4.png",
+    "03_boulder_5.png",
+    "03_boulder_6.png",
+    "03_boulder_7.png",
+    "03_boulder_8.png"
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Cutting wind, in flight",
+   "times": "3 3 3 3",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Small wind spell. Flies right",
+   "frames": [
+    "04_cutting_wind_in_flight_1.png",
+    "04_cutting_wind_in_flight_2.png",
+    "04_cutting_wind_in_flight_3.png",
+    "04_cutting_wind_in_flight_4.png"
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Whirlwind",
+   "times": "4 4 4 4 4 4",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Middle wind spell. Holds a foe up while it goes round",
+   "frames": [
+    "05_whirlwind_1.png",
+    "05_whirlwind_2.png",
+    "05_whirlwind_3.png",
+    "05_whirlwind_4.png",
+    "05_whirlwind_5.png",
+    "05_whirlwind_6.png"
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Gale",
+   "times": "3 3 3 3 3 4 5",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Great wind spell. Crosses the whole foe side, pushing back",
+   "frames": [
+    "06_gale_1.png",
+    "06_gale_2.png",
+    "06_gale_3.png",
+    "06_gale_4.png",
+    "06_gale_5.png",
+    "06_gale_6.png",
+    "06_gale_7.png"
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Water lash",
+   "times": "3 3 3 4 4 5",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Small water spell. Anchor at the caster’s hand",
+   "frames": [
+    "07_water_lash_1.png",
+    "07_water_lash_2.png",
+    "07_water_lash_3.png",
+    "07_water_lash_4.png",
+    "07_water_lash_5.png",
+    "07_water_lash_6.png"
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Bubble hold",
+   "times": "6 6 6 6",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Middle water spell. A foe hangs inside and cannot act",
+   "frames": [
+    "08_bubble_hold_1.png",
+    "08_bubble_hold_2.png",
+    "08_bubble_hold_3.png",
+    "08_bubble_hold_4.png"
+   ]
+  },
+  {
+   "row": 8,
+   "name": "Downpour",
+   "times": "5 4 3 4 6 4 5 7",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Great water spell. Falls on one spot",
+   "frames": [
+    "09_downpour_1.png",
+    "09_downpour_2.png",
+    "09_downpour_3.png",
+    "09_downpour_4.png",
+    "09_downpour_5.png",
+    "09_downpour_6.png",
+    "09_downpour_7.png",
+    "09_downpour_8.png"
+   ]
+  },
+  {
+   "row": 9,
+   "name": "Light lance, in flight",
+   "times": "3 3 3 3",
+   "loop": true,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Small light spell. Flies right",
+   "frames": [
+    "10_light_lance_in_flight_1.png",
+    "10_light_lance_in_flight_2.png",
+    "10_light_lance_in_flight_3.png",
+    "10_light_lance_in_flight_4.png"
+   ]
+  },
+  {
+   "row": 10,
+   "name": "Sunburst",
+   "times": "4 3 3 4 4 4 5",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Middle light spell. Anchor on the floor under the foe",
+   "frames": [
+    "11_sunburst_1.png",
+    "11_sunburst_2.png",
+    "11_sunburst_3.png",
+    "11_sunburst_4.png",
+    "11_sunburst_5.png",
+    "11_sunburst_6.png",
+    "11_sunburst_7.png"
+   ]
+  },
+  {
+   "row": 11,
+   "name": "Falling stars",
+   "times": "4 4 4 4 4 4 4 5 6",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Great light spell. They land one after another",
+   "frames": [
+    "12_falling_stars_1.png",
+    "12_falling_stars_2.png",
+    "12_falling_stars_3.png",
+    "12_falling_stars_4.png",
+    "12_falling_stars_5.png",
+    "12_falling_stars_6.png",
+    "12_falling_stars_7.png",
+    "12_falling_stars_8.png",
+    "12_falling_stars_9.png"
+   ]
+  },
+  {
+   "row": 12,
+   "name": "Ink thorns",
+   "times": "4 3 3 6 6 4 5",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Small and middle dusk spell. Black thorns, no purple",
+   "frames": [
+    "13_ink_thorns_1.png",
+    "13_ink_thorns_2.png",
+    "13_ink_thorns_3.png",
+    "13_ink_thorns_4.png",
+    "13_ink_thorns_5.png",
+    "13_ink_thorns_6.png",
+    "13_ink_thorns_7.png"
+   ]
+  },
+  {
+   "row": 13,
+   "name": "Grasping dark",
+   "times": "4 4 4 4 6 6 4 5",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Great dusk spell. Hands come up and close along the foe side",
+   "frames": [
+    "14_grasping_dark_1.png",
+    "14_grasping_dark_2.png",
+    "14_grasping_dark_3.png",
+    "14_grasping_dark_4.png",
+    "14_grasping_dark_5.png",
+    "14_grasping_dark_6.png",
+    "14_grasping_dark_7.png",
+    "14_grasping_dark_8.png"
+   ]
+  }
+ ]
+}

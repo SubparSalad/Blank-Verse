@@ -1,0 +1,138 @@
+{
+ "name": "Scree Lynx",
+ "cell": [
+  264,
+  200
+ ],
+ "ground_point": [
+  142,
+  24
+ ],
+ "faces": "left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Idle",
+   "detail": "watches, tufts twitching",
+   "frames": [
+    "01_idle_1.png",
+    "01_idle_2.png",
+    "01_idle_3.png",
+    "01_idle_4.png"
+   ],
+   "times": "18 14 18 10"
+  },
+  {
+   "row": 1,
+   "name": "Walk",
+   "detail": "soft, long paces",
+   "frames": [
+    "02_walk_1.png",
+    "02_walk_2.png",
+    "02_walk_3.png",
+    "02_walk_4.png"
+   ],
+   "times": "9 9 9 9"
+  },
+  {
+   "row": 2,
+   "name": "Stalk",
+   "detail": "flat to the ground, one paw at a time",
+   "frames": [
+    "03_stalk_1.png",
+    "03_stalk_2.png",
+    "03_stalk_3.png"
+   ],
+   "times": "20 14 22"
+  },
+  {
+   "row": 3,
+   "name": "Warning 1",
+   "detail": "wiggles its haunches",
+   "frames": [
+    "04_warning_1_1.png",
+    "04_warning_1_2.png",
+    "04_warning_1_3.png"
+   ],
+   "times": "8 8 16"
+  },
+  {
+   "row": 4,
+   "name": "Attack 1",
+   "detail": "pounces",
+   "frames": [
+    "05_attack_1_1.png",
+    "05_attack_1_2.png",
+    "05_attack_1_3.png",
+    "05_attack_1_4.png"
+   ],
+   "times": "5 8 10 12"
+  },
+  {
+   "row": 5,
+   "name": "Warning 2",
+   "detail": "rears with claws out",
+   "frames": [
+    "06_warning_2_1.png",
+    "06_warning_2_2.png",
+    "06_warning_2_3.png"
+   ],
+   "times": "8 8 14"
+  },
+  {
+   "row": 6,
+   "name": "Attack 2",
+   "detail": "two quick swipes",
+   "frames": [
+    "07_attack_2_1.png",
+    "07_attack_2_2.png",
+    "07_attack_2_3.png",
+    "07_attack_2_4.png"
+   ],
+   "times": "6 7 10 12"
+  },
+  {
+   "row": 7,
+   "name": "Hit",
+   "detail": "",
+   "frames": [
+    "08_hit_1.png"
+   ],
+   "times": "28"
+  },
+  {
+   "row": 8,
+   "name": "Held in time",
+   "detail": "",
+   "frames": [
+    "09_held_in_time_1.png"
+   ],
+   "times": "hold"
+  },
+  {
+   "row": 9,
+   "name": "Staggered",
+   "detail": "",
+   "frames": [
+    "10_staggered_1.png",
+    "10_staggered_2.png"
+   ],
+   "times": "14 14"
+  },
+  {
+   "row": 10,
+   "name": "Defeated",
+   "detail": "sits and washes, as if nothing happened",
+   "frames": [
+    "11_defeated_1.png",
+    "11_defeated_2.png",
+    "11_defeated_3.png"
+   ],
+   "times": "12 18 hold"
+  }
+ ],
+ "title": "Scree Lynx",
+ "sub": "Mountain foe. The colour of broken rock until it wiggles, and then it is on you. # drawings.",
+ "spoiler": null
+}

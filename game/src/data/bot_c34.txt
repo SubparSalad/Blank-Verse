@@ -1,0 +1,19 @@
+rate 300
+skip 1
+opt control 2
+new
+set ch 3
+set st 38
+set canhold
+set ch1hold
+set joinzen
+set joinbri
+set joineva
+party caz,sev,zen,bri,eva 23
+room wickfoot
+until 20 free
+play ch3end
+until 90 homed
+until 90 free
+print home
+quit

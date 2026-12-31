@@ -1,0 +1,70 @@
+{
+ "name": "Banner on a pole",
+ "what": "red, green or plum",
+ "cell": [
+  55,
+  104
+ ],
+ "ground_point": [
+  26,
+  98
+ ],
+ "solid": [
+  14,
+  14
+ ],
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Hanging",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Stirring",
+   "frames": 4,
+   "times": "14 14 14 14",
+   "lights": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Flying",
+   "frames": 4,
+   "times": "10 10 10 10",
+   "lights": [
+    [],
+    [],
+    [],
+    []
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Green",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Plum",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  }
+ ]
+}

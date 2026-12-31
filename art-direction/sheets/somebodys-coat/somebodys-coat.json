@@ -1,0 +1,131 @@
+{
+ "name": "Somebody's Coat",
+ "cell": [
+  210,
+  170
+ ],
+ "ground_point": [
+  116,
+  20
+ ],
+ "faces": "left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Idle",
+   "detail": "hangs as if from a peg",
+   "frames": [
+    "01_idle_1.png",
+    "01_idle_2.png",
+    "01_idle_3.png",
+    "01_idle_4.png"
+   ],
+   "times": "14 12 14 12"
+  },
+  {
+   "row": 1,
+   "name": "Move",
+   "detail": "toes drag",
+   "frames": [
+    "02_move_1.png",
+    "02_move_2.png",
+    "02_move_3.png",
+    "02_move_4.png"
+   ],
+   "times": "7 7 7 7"
+  },
+  {
+   "row": 2,
+   "name": "Skip step",
+   "detail": "the missing moments",
+   "frames": [
+    "03_skip_step_1.png",
+    "03_skip_step_2.png",
+    "03_skip_step_3.png"
+   ],
+   "times": "4 4 4"
+  },
+  {
+   "row": 3,
+   "name": "Warning 1",
+   "detail": "sleeves wind back",
+   "frames": [
+    "04_warning_1_1.png",
+    "04_warning_1_2.png",
+    "04_warning_1_3.png"
+   ],
+   "times": "8 10 14"
+  },
+  {
+   "row": 4,
+   "name": "Attack 1",
+   "detail": "flails",
+   "frames": [
+    "05_attack_1_1.png",
+    "05_attack_1_2.png",
+    "05_attack_1_3.png",
+    "05_attack_1_4.png",
+    "05_attack_1_5.png"
+   ],
+   "times": "4 6 6 12 8"
+  },
+  {
+   "row": 5,
+   "name": "Attack 2",
+   "detail": "lies down like lost washing, then jumps",
+   "frames": [
+    "06_attack_2_1.png",
+    "06_attack_2_2.png",
+    "06_attack_2_3.png",
+    "06_attack_2_4.png",
+    "06_attack_2_5.png",
+    "06_attack_2_6.png",
+    "06_attack_2_7.png"
+   ],
+   "times": "6 6 40 6 5 14 8"
+  },
+  {
+   "row": 6,
+   "name": "Hit",
+   "detail": "",
+   "frames": [
+    "07_hit_1.png"
+   ],
+   "times": "28"
+  },
+  {
+   "row": 7,
+   "name": "Held in time",
+   "detail": "",
+   "frames": [
+    "08_held_in_time_1.png"
+   ],
+   "times": "hold"
+  },
+  {
+   "row": 8,
+   "name": "Staggered",
+   "detail": "",
+   "frames": [
+    "09_staggered_1.png",
+    "09_staggered_2.png"
+   ],
+   "times": "16 16"
+  },
+  {
+   "row": 9,
+   "name": "Defeated",
+   "detail": "just clothes again, folded",
+   "frames": [
+    "10_defeated_1.png",
+    "10_defeated_2.png",
+    "10_defeated_3.png"
+   ],
+   "times": "8 16 hold"
+  }
+ ],
+ "title": "Somebody's Coat",
+ "sub": "Chapter 2 foe. First pass, free method. # drawings.",
+ "spoiler": null
+}

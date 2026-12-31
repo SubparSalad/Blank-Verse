@@ -1,0 +1,65 @@
+{
+ "name": "Candle",
+ "what": "tables and sills",
+ "cell": [
+  29,
+  38
+ ],
+ "ground_point": [
+  12,
+  32
+ ],
+ "solid": null,
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Out",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Burning",
+   "frames": 4,
+   "times": "7 7 7 7",
+   "lights": [
+    [
+     [
+      12,
+      7,
+      "ffb450",
+      34
+     ]
+    ],
+    [
+     [
+      12,
+      7,
+      "ffb450",
+      34
+     ]
+    ],
+    [
+     [
+      12,
+      7,
+      "ffb450",
+      34
+     ]
+    ],
+    [
+     [
+      12,
+      7,
+      "ffb450",
+      34
+     ]
+    ]
+   ]
+  }
+ ]
+}

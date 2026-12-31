@@ -1,0 +1,330 @@
+{
+ "cell": [
+  192,
+  168
+ ],
+ "foot": [
+  84,
+  148
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Entrance: the colours are planted",
+   "frames": 5,
+   "times": "10 10 20 22 12"
+  },
+  {
+   "row": 1,
+   "name": "Ready",
+   "frames": 4,
+   "times": "16 14 16 14"
+  },
+  {
+   "row": 2,
+   "name": "Waiting habit: asks the sword",
+   "frames": 6,
+   "times": "22 26 22 16 20 30"
+  },
+  {
+   "row": 3,
+   "name": "Run",
+   "frames": 6,
+   "times": "7 7 7 7 7 7"
+  },
+  {
+   "row": 4,
+   "name": "Dash",
+   "frames": 2,
+   "times": "6 10"
+  },
+  {
+   "row": 5,
+   "name": "Jump and land",
+   "frames": 5,
+   "times": "5 6 10 6 8"
+  },
+  {
+   "row": 6,
+   "name": "Attack 1: Colours forward",
+   "frames": 4,
+   "times": "10 4 18* 10"
+  },
+  {
+   "row": 7,
+   "name": "Attack 2: Sweeping bar",
+   "frames": 5,
+   "times": "10 5 16* 8 10"
+  },
+  {
+   "row": 8,
+   "name": "Attack 3: Raise and fall",
+   "frames": 5,
+   "times": "10 5 12 5 22"
+  },
+  {
+   "row": 9,
+   "name": "Air attack",
+   "frames": 3,
+   "times": "8 4 16"
+  },
+  {
+   "row": 10,
+   "name": "Flourish: Rally the line",
+   "frames": 5,
+   "times": "16 8 24 24 12"
+  },
+  {
+   "row": 11,
+   "name": "Stronger flourish: Last colours",
+   "frames": 9,
+   "times": "18 20 10 5 10 5 8 22 30"
+  },
+  {
+   "row": 12,
+   "name": "Hold a foe: wound in the banner",
+   "frames": 3,
+   "times": "10 8 26"
+  },
+  {
+   "row": 13,
+   "name": "Standing firm",
+   "frames": 3,
+   "times": "10 14 26"
+  },
+  {
+   "row": 14,
+   "name": "Line Break",
+   "frames": 3,
+   "times": "6 8 8"
+  },
+  {
+   "row": 15,
+   "name": "Guard and struck",
+   "frames": 2,
+   "times": "20 10"
+  },
+  {
+   "row": 16,
+   "name": "Use an item",
+   "frames": 3,
+   "times": "12 16 20"
+  },
+  {
+   "row": 17,
+   "name": "Hit, high and low",
+   "frames": 2,
+   "times": "12 14"
+  },
+  {
+   "row": 18,
+   "name": "Knocked down",
+   "frames": 3,
+   "times": "6 8 30"
+  },
+  {
+   "row": 19,
+   "name": "Getting up",
+   "frames": 3,
+   "times": "14 10 8"
+  },
+  {
+   "row": 20,
+   "name": "Low health",
+   "frames": 2,
+   "times": "30 26"
+  },
+  {
+   "row": 21,
+   "name": "Dizzy",
+   "frames": 2,
+   "times": "16 16"
+  },
+  {
+   "row": 22,
+   "name": "Fallen",
+   "frames": 2,
+   "times": "40 40"
+  },
+  {
+   "row": 23,
+   "name": "Victory: the colours stand",
+   "frames": 5,
+   "times": "10 12 26 26 40"
+  },
+  {
+   "row": 24,
+   "name": "Stand down",
+   "frames": 3,
+   "times": "40 40 6"
+  },
+  {
+   "row": 25,
+   "name": "Stand, half turned",
+   "frames": 3,
+   "times": "40 40 6"
+  },
+  {
+   "row": 26,
+   "name": "Stand side",
+   "frames": 3,
+   "times": "40 40 6"
+  },
+  {
+   "row": 27,
+   "name": "Stand, half away",
+   "frames": 2,
+   "times": "40 40"
+  },
+  {
+   "row": 28,
+   "name": "Stand up",
+   "frames": 2,
+   "times": "40 40"
+  },
+  {
+   "row": 29,
+   "name": "Walk down",
+   "frames": 6,
+   "times": "8 8 8 8 8 8"
+  },
+  {
+   "row": 30,
+   "name": "Walk, half turned",
+   "frames": 6,
+   "times": "8 8 8 8 8 8"
+  },
+  {
+   "row": 31,
+   "name": "Walk side",
+   "frames": 6,
+   "times": "8 8 8 8 8 8"
+  },
+  {
+   "row": 32,
+   "name": "Walk, half away",
+   "frames": 6,
+   "times": "8 8 8 8 8 8"
+  },
+  {
+   "row": 33,
+   "name": "Walk up",
+   "frames": 6,
+   "times": "8 8 8 8 8 8"
+  },
+  {
+   "row": 34,
+   "name": "Talk",
+   "frames": 4,
+   "times": "12 12 14 20"
+  },
+  {
+   "row": 35,
+   "name": "Surprise",
+   "frames": 2,
+   "times": "10 44"
+  },
+  {
+   "row": 36,
+   "name": "Laugh",
+   "frames": 3,
+   "times": "9 9 24"
+  },
+  {
+   "row": 37,
+   "name": "Sad",
+   "frames": 2,
+   "times": "50 44"
+  },
+  {
+   "row": 38,
+   "name": "Angry",
+   "frames": 3,
+   "times": "30 8 20"
+  },
+  {
+   "row": 39,
+   "name": "Think",
+   "frames": 2,
+   "times": "60 40"
+  },
+  {
+   "row": 40,
+   "name": "Nod",
+   "frames": 3,
+   "times": "8 14 16"
+  },
+  {
+   "row": 41,
+   "name": "Sit",
+   "frames": 2,
+   "times": "70 8"
+  },
+  {
+   "row": 42,
+   "name": "Sleep",
+   "frames": 2,
+   "times": "60 60"
+  },
+  {
+   "row": 43,
+   "name": "Talks with the sword",
+   "frames": 3,
+   "times": "26 30 40"
+  },
+  {
+   "row": 44,
+   "name": "Polishes the eye",
+   "frames": 3,
+   "times": "14 14 30"
+  },
+  {
+   "row": 45,
+   "name": "Salute",
+   "frames": 2,
+   "times": "12 40"
+  },
+  {
+   "row": 46,
+   "name": "Winds up the colours",
+   "frames": 2,
+   "times": "24 40"
+  },
+  {
+   "row": 47,
+   "name": "No weapon, stand down",
+   "frames": 3,
+   "times": "40 40 6"
+  },
+  {
+   "row": 48,
+   "name": "No weapon, stand side",
+   "frames": 2,
+   "times": "40 40"
+  },
+  {
+   "row": 49,
+   "name": "No weapon, stand up",
+   "frames": 2,
+   "times": "40 40"
+  },
+  {
+   "row": 50,
+   "name": "No weapon, walk down",
+   "frames": 6,
+   "times": "8 8 8 8 8 8"
+  },
+  {
+   "row": 51,
+   "name": "No weapon, walk side",
+   "frames": 6,
+   "times": "8 8 8 8 8 8"
+  },
+  {
+   "row": 52,
+   "name": "No weapon, walk up",
+   "frames": 6,
+   "times": "8 8 8 8 8 8"
+  }
+ ]
+}

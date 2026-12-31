@@ -1,0 +1,392 @@
+// The opening, Sennet Strand (scenes 1.1 to 1.4), and labels the engine calls
+== nothing
+> Nothing much.
+== start
+@black
+@set pottle
+@set noaxe
+@st 11
+@goal The loose plate is halfway down the beach. Cut it free.
+@next strand
+@music -
+@room strand 31,6.9 2
+@pose me sit
+@wait .8
+CAZ: Good morning, Mum.
+@music strand
+@fadein .012
+@wait 1.4
+CAZ: I can’t stop long. Gran wants that loose plate in before the tide.
+CAZ/smile: Save my seat.
+@pose me -
+@hop me
+@wait .4
+@walk me 27,7.6
+@card Sennet Strand|A beach where the old war machines come to be taken apart
+@autosave
+== plate
+CAZ: Two tons of best enamel, and one bolt holding it up. Hello, bolt.
+@pose me hips
+@wait .5
+@pose me -
+@sfx clank
+@hop me
+@wait .35
+@sfx clank
+@hop me
+@wait .35
+@sfx clash
+@shake 3
+@wait .2
+@shake 0
+CAZ: Going down!
+@set ch1plate
+@sfx push
+@run me 23.4,10.6
+@sfx hitbig
+@shake 4
+@wait .3
+@shake 0
+@pose me lie
+@wait .5
+@pose me -
+CAZ/smile: Perfect. Nobody saw that.
+@emo me !
+> Something under the plate is annoyed.
+CAZ: Skip Crabs! In my plate! That’s my plate!
+@heal
+@battle crab,crab bg=beach music=battle1
+@set lastcrab
+CAZ: And stay out. It’s a good plate, that.
+CAZ: Right. Bread, seat, Mum. In that order.
+@goal Go and sit with your mother at the far end of the beach.
+@autosave
+== mum
+> She is leaning out over the bow, one hand cupped to her mouth. She has been about to finish that word for ten years.
+== mum:12
+> The amber has moved a yard down the sand. She has not moved at all.
+== not_yet
+@run me 2.6,4.4
+CAZ: Work first. The road’s not going anywhere. It never does.
+== not_bye
+@run me 2.6,4.4
+CAZ: ...I haven’t said goodbye.
+== plate_done
+@walk me 31,6.9
+@dir me 2
+@pose me sit
+@cam 33.4,5.4 1.2 .6
+@wait .6
+CAZ: So. I lost the licence again. It was the crane’s fault.
+CAZ: Gran says you’d say that’s what I said last time. I said you’d say it nicer.
+@wait 1.6
+CAZ/smile: Anyway, I cut a whole knee joint yesterday. By myself. Two tons. You should’ve seen it come down.
+@wait .8
+CAZ: You’ll get there. Whatever it is. I’m not in a hurry.
+@wait .8
+@sfx hold
+@mel 0
+@rest grow 0 4.5
+@put pottle 31.8,6 2
+@held pottle
+@pose me jump
+@shake 2
+@wait .5
+@shake 0
+@walk me 29.6,7.4
+@dir me 2
+@pose me -
+@emo me !
+CAZ/angry: No. No, no. Give it back.
+@walk me 30.6,6.8
+@pose me reach
+@wait .7
+> His sleeve slows. His hand slows. His fingers close on the nearest thing, which is a handle.
+VOICE: Finally. Pull, boy.
+CAZ/open: ...
+VOICE: Not the kettle. Me! Pull ME!
+@flash
+@sfx letgo
+@mel 1
+@burst 30.8,6.4
+@held pottle off
+@walk me 28,8 &
+@wait .3
+@pose me lie
+@put pottle 28.8,7.6 6
+@wait 1
+CAZ: ...The axe said something.
+GALLIARD: The axe has a name! You have the honour of holding Galliard Vane, hero of the Amberwold! You may gasp.
+CAZ: Who?
+GALLIARD: Who. He says who. Ten years I listen to this boy, and he says who.
+@pose me -
+@dir me 0
+@wait .6
+CAZ: Ten years?
+GALLIARD: Every blessed morning. The licence. The crane. The time you were sick in Gran’s hat. The crane again.
+@wait .5
+GALLIARD: ...You did a very good one about a tooth, once. I’ve thought about it a lot.
+@dir me 2
+@wait 1
+CAZ/sad: Does she hear me?
+@wait 1.2
+GALLIARD: No, lad. But I did.
+@wait .8
+@set noaxe 0
+@set ch1axe
+@emo me !
+GALLIARD: Now then. Don’t turn round quickly, but we have company, and I have not been swung in three hundred years.
+CAZ: How do I...
+GALLIARD: Exactly as you did the crab. But with style!
+@heal
+@battle crab,dog,crab bg=beach music=battle1
+CAZ/smile: You’re heavy.
+GALLIARD: I am substantial.
+@goto crane1
+== crane1
+@music tense
+@cam 21,6 1
+@shake 5
+@sfx stomp
+@wait .5
+@shake 0
+@wait .5
+@shake 5
+@sfx stomp
+@wait .4
+@shake 0
+@cam -
+CAZ/open: That’s Number Nine. That’s my crane.
+GALLIARD: The one that cost you the licence?
+CAZ/angry: Twice!
+> The crane jerks round to look at them. It does not have a face. It manages to look guilty.
+GALLIARD: Then, as your friend of four minutes, may I suggest we hit it?
+@heal
+@autosave
+@battle crane bg=beach music=boss
+@music strand
+@shake 6
+@sfx fell
+@wait .6
+@shake 0
+CAZ: Gran! It wasn’t me this time! I’ve got a witness!
+GALLIARD: I saw everything, madam! It was mostly him!
+@st 12
+@fadeout
+@goto supper
+== supper
+@music -
+@room strandn 21,9.4 4
+@tint .82 .86 1
+@rm gran
+@rm lars
+@rm tam
+@rm nan
+@rm wyn
+@rm old
+@rm store
+@put gran 24.4,5.9 0
+@put lars 18.4,5.9 0 man
+@put wyn 20.2,5.9 0 wom
+@put old 22.4,5.9 0 old
+@put s1 26.2,5.9 0 sai
+@put s2 18.2,9.2 4 mer
+@put s3 26,9.2 4 man
+@put tam 23.6,9.3 4 boy
+@put nan 25,9.4 4 gir
+@pose lars laugh
+@pose tam cheer
+@music supper
+@fadein
+@wait 1
+> Low tide. The whole yard has come down to eat at a table made from a hatch. Somebody starts to stamp.
+GALLIARD: Oh, they’re doing the song! Hold me up. Higher. Which verse am I, do you think? I would open with me.
+YARD: Seven went down when the sky was falling, down where the barley had burned to the bone...
+YARD: Isaveth led them, the grey sword calling, and none of the seven went down alone.
+GALLIARD: Isaveth. Naturally. Very fair.
+@wait .4
+@pose wyn cheer
+YARD: Ottoline followed, her long spear swinging, broke every rule that the captains had known...
+YARD: Then came Dagmara with hammer and leather, square as a doorway and steady as stone...
+YARD: Pell and her brother came quarrelling, running, two little knives and a row fully grown...
+GALLIARD: They’re building up to it.
+@pose s1 cheer
+YARD: Celandine came with the longbow unbending, never a word but the string’s low tone...
+YARD: Last came young Fen with a staff he had borrowed, small for his boots, and the boots not his own.
+GALLIARD: Saving the best for last. That’s stagecraft. Shh. Here we go.
+@pose lars -
+@pose wyn -
+@pose tam -
+@pose s1 -
+@mel 0
+@wait 1
+> The words stop. Eighty people hum eight bars, looking at the table. A baby joins in.
+@wait 2.6
+@mel 1
+@pose lars cheer
+@pose nan cheer
+@pose s3 cheer
+@wait .8
+CAZ: ...That’s the end. It goes six names, seven people, and then the hum.
+GALLIARD: What’s the hum for?
+CAZ: Nobody knows. It’s just always been empty.
+@pose lars -
+@wait 1.8
+GALLIARD: Well. It’s a very nice tune.
+@song strand
+@wait .5
+GRAN: Soup! And you, the axe. Do you want a bowl for the look of the thing?
+GALLIARD: Madam, I would be honoured.
+@fadeout
+@goto night
+== night
+@music camp
+@room gran bed 0
+@rm granin
+@hide pottle
+@tint .42 .46 .75
+@pose me lie
+@fadein
+@wait .8
+GALLIARD: Are you asleep?
+CAZ: Yes.
+GALLIARD: I’m not. I don’t, it turns out. Three hundred years, and nobody mentions the evenings.
+@wait .7
+CAZ: You cut the Rest. When I pulled you out. Pottle was stuck, and then he wasn’t.
+GALLIARD: I did, didn’t I? One small kettle. I felt it go. Like letting go of a breath.
+@pose me sit
+CAZ: Could you do a hulk?
+@wait 1
+GALLIARD: That one? No. I tried, lad, just now, while you were busy with your face in the sand. It’s all one piece. It’s bigger than the beach.
+CAZ: But somebody might know how. Somewhere.
+GALLIARD: There are people in capitals who do nothing but know things.
+@wait .8
+CAZ: I’ve never been past the end of the road.
+GALLIARD: I’ve never been past the end of a beam. Goodnight, Caz.
+@wait .6
+CAZ: ...Tomorrow, then.
+@fadeout
+@goto packing
+== packing
+@inn
+@st 13
+@music strand
+@room gran bed 0
+@tint 1 1 1
+@put gran 7,3.2 0
+@fadein
+@wait .4
+GRAN: You’re going, then.
+CAZ/open: I haven’t said anything yet!
+GRAN: You said it to the ceiling. Thin walls. Here.
+@walk gran 5,3.4
+@give bread 3
+@give tea 2
+@gold 80
+GRAN: Bread. Tea. Eighty marks. And a clean handkerchief, which I want back clean.
+CAZ: Gran...
+GRAN: Going away? Good. More soup.
+@dir gran 4
+@wait 1.4
+GALLIARD: Madam, are you quite...
+GRAN: Onions.
+CAZ: There aren’t any onions.
+GRAN: Then it’s about time somebody bought some.
+@wait .5
+@walk gran 7,3.2
+GRAN: Tell the well how you are. Every place has a well. I like to think it gets back to me somehow.
+CAZ/smile: It’s a hole with water in it, Gran.
+GRAN: So’s your head. Go and say goodbye to your mother.
+@morning gm
+@goal Lean over the well, then say goodbye to your mother.
+@autosave
+== bye
+@walk me 31,6.9
+@dir me 2
+@pose me sit
+@cam 33.4,5.4 1.2 .6
+@wait .8
+CAZ: Good morning, Mum.
+@wait 1.2
+CAZ: I’ve got a different sort of one today.
+CAZ: I’m going up the road. There’s an axe who can open these. Little ones. He says somebody might know how to do big ones.
+GALLIARD: I said there are people who know things. I said nothing about the size of them.
+CAZ: He’s been listening the whole time, Mum. All of it. The hat, even.
+@wait 1.2
+CAZ/sad: So I’ll miss a few mornings. I haven’t ever, so I don’t know how it goes. Somebody’ll sit with you. Gran’s made a list.
+@wait 1
+CAZ: I’ll be back before you’ve finished shouting.
+@wait 1.6
+@pose me -
+@set left1
+@goal Take the road east to Underfoot.
+@next under
+@cam -
+GALLIARD: That was a good one, lad.
+CAZ: Come on. Before I sit down again.
+@autosave
+
+// ---- the well and being caught, everywhere
+== well
+@save
+== caught
+@emo me !
+@sfx alarm
+@fadeout
+@call caught_room
+@room quiet
+@fadein
+
+== caught_room
+> You’re shown to the door, quite politely.
+
+// ---- the yard
+== t_gran
+GRAN: Eat something.
+== t_gran:12
+GRAN: Sleep. The beach will still be broken in the morning.
+== t_gran:13
+GRAN: Your boots are by the door. No, the other door. We’ve only the one door. Go on.
+== t_gran:18
+GRAN: You again! Did you bring onions?
+CAZ: I brought news. I opened a Rest, Gran. A real one. With a person in it.
+GRAN: Well, now. Sit down. Eat that. Then say it again, slower.
+== t_lars
+LARS: Mind the plate on Forty-One, Caz. It’s hanging by a bolt and a prayer.
+== t_lars:12
+LARS: I’ll say it was the crane. If anybody asks. It’s only fair.
+== t_lars:14
+LARS: Number Nine’s sulking. Won’t lift a thing since you left.
+== t_wyn
+Wyn=wom: Your mum shouted us in every night. Come in, the tide’s turning. You could hear it at Underfoot.
+== t_wyn:12
+Wyn=wom: I took a turn sitting with her. I told her about my knees. I hope that’s all right.
+== t_wyn:14
+Wyn=wom: She’s had four of us today. She must be tired of my knees.
+== t_tam
+Tam=boy: I’m a Skip Crab! I’m over here! Now I’m over here!
+== t_tam:12
+Tam=boy: Is it true the axe talks? Make it say something rude.
+GALLIARD: Buttocks.
+Tam=boy: It’s the best axe in the world.
+== t_tam:14
+Tam=boy: I’m a crane! I’m walking about! Nobody told me to!
+== t_nan
+Nan=gir: Seven went down, and one stayed high. Gilly, Gilly, up in the sky!
+CAZ: How does the rest go?
+Nan=gir: That’s it. Then you skip.
+== t_nan:13
+Nan=gir: Seven went down, and one stayed high...
+GALLIARD: What a funny little rhyme. Has it always gone like that?
+CAZ: Since I was small. Why?
+GALLIARD: No reason. No reason at all.
+== t_old
+Old Perrin=old: I was here the morning it came. Eleven towns, they said after. Half our beach. No noise at all. That’s what I can’t forgive it.
+== t_old:12
+Old Perrin=old: An axe that sings its own praises. My wife’s brother was like that.
+== t_old:14
+Old Perrin=old: You came back. Good. People don’t, always. Your father didn’t.
+== t_store
+Marl=mer: Bread, tea and sticking plaster. If you need more than that, you’re doing it wrong.
+== t_store:14
+Marl=mer: Bread, tea and sticking plaster. I hear in Underfoot they have cheese. I hear a lot of things.

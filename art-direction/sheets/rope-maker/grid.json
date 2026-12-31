@@ -1,0 +1,103 @@
+{
+ "name": "Rope maker",
+ "cell": [
+  160,
+  152
+ ],
+ "foot": [
+  70,
+  136
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Stand down",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 1,
+   "name": "Stand side",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 2,
+   "name": "Stand up",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 3,
+   "name": "Walk down",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 4,
+   "name": "Walk side",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 5,
+   "name": "Walk up",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 6,
+   "name": "Talk",
+   "frames": 3,
+   "times": "10 8 10"
+  },
+  {
+   "row": 7,
+   "name": "Twists the strands",
+   "frames": 3,
+   "times": "10 10 10"
+  },
+  {
+   "row": 8,
+   "name": "Pulls it tight",
+   "frames": 2,
+   "times": "24 34"
+  },
+  {
+   "row": 9,
+   "name": "Ties a knot",
+   "frames": 3,
+   "times": "16 16 40"
+  },
+  {
+   "row": 10,
+   "name": "Coils it up",
+   "frames": 3,
+   "times": "14 14 20"
+  },
+  {
+   "row": 11,
+   "name": "Skips with the end",
+   "frames": 2,
+   "times": "14 14"
+  },
+  {
+   "row": 12,
+   "name": "Laugh",
+   "frames": 2,
+   "times": "8 8"
+  },
+  {
+   "row": 13,
+   "name": "Surprise",
+   "frames": 1,
+   "times": "40"
+  },
+  {
+   "row": 14,
+   "name": "Sad",
+   "frames": 1,
+   "times": "60"
+  }
+ ]
+}

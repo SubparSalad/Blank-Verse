@@ -1,0 +1,211 @@
+{
+ "name": "River Otter",
+ "cell": [
+  108,
+  72
+ ],
+ "foot": [
+  56,
+  58
+ ],
+ "faces": "right; mirror for left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Stand down",
+   "frames": 2,
+   "times": "36 20",
+   "files": [
+    "01_stand_down_1.png",
+    "01_stand_down_2.png"
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Stand side",
+   "frames": 2,
+   "times": "36 12",
+   "files": [
+    "02_stand_side_1.png",
+    "02_stand_side_2.png"
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Stand up",
+   "frames": 2,
+   "times": "36 12",
+   "files": [
+    "03_stand_up_1.png",
+    "03_stand_up_2.png"
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Lopes down",
+   "frames": 4,
+   "times": "5 5 6 5",
+   "files": [
+    "04_lopes_down_1.png",
+    "04_lopes_down_2.png",
+    "04_lopes_down_3.png",
+    "04_lopes_down_4.png"
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Lopes side",
+   "frames": 4,
+   "times": "5 5 6 5",
+   "files": [
+    "05_lopes_side_1.png",
+    "05_lopes_side_2.png",
+    "05_lopes_side_3.png",
+    "05_lopes_side_4.png"
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Lopes up",
+   "frames": 4,
+   "times": "5 5 6 5",
+   "files": [
+    "06_lopes_up_1.png",
+    "06_lopes_up_2.png",
+    "06_lopes_up_3.png",
+    "06_lopes_up_4.png"
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Notices you",
+   "frames": 2,
+   "times": "30 20",
+   "files": [
+    "07_notices_you_1.png",
+    "07_notices_you_2.png"
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Slides on its belly",
+   "frames": 2,
+   "times": "10 10",
+   "files": [
+    "08_slides_on_its_belly_1.png",
+    "08_slides_on_its_belly_2.png"
+   ]
+  },
+  {
+   "row": 8,
+   "name": "Shakes off water",
+   "frames": 2,
+   "times": "4 4",
+   "files": [
+    "09_shakes_off_water_1.png",
+    "09_shakes_off_water_2.png"
+   ]
+  },
+  {
+   "row": 9,
+   "name": "Rolls in the grass",
+   "frames": 2,
+   "times": "10 10",
+   "files": [
+    "10_rolls_in_the_grass_1.png",
+    "10_rolls_in_the_grass_2.png"
+   ]
+  },
+  {
+   "row": 10,
+   "name": "Swims side",
+   "frames": 2,
+   "times": "10 10",
+   "files": [
+    "11_swims_side_1.png",
+    "11_swims_side_2.png"
+   ]
+  },
+  {
+   "row": 11,
+   "name": "Swims down",
+   "frames": 2,
+   "times": "10 10",
+   "files": [
+    "12_swims_down_1.png",
+    "12_swims_down_2.png"
+   ]
+  },
+  {
+   "row": 12,
+   "name": "Swims up",
+   "frames": 2,
+   "times": "10 10",
+   "files": [
+    "13_swims_up_1.png",
+    "13_swims_up_2.png"
+   ]
+  },
+  {
+   "row": 13,
+   "name": "Dives",
+   "frames": 3,
+   "times": "6 6 7",
+   "files": [
+    "14_dives_1.png",
+    "14_dives_2.png",
+    "14_dives_3.png"
+   ]
+  },
+  {
+   "row": 14,
+   "name": "Floats on its back",
+   "frames": 2,
+   "times": "26 26",
+   "files": [
+    "15_floats_on_its_back_1.png",
+    "15_floats_on_its_back_2.png"
+   ]
+  },
+  {
+   "row": 15,
+   "name": "Cracks a clam",
+   "frames": 2,
+   "times": "7 7",
+   "files": [
+    "16_cracks_a_clam_1.png",
+    "16_cracks_a_clam_2.png"
+   ]
+  },
+  {
+   "row": 16,
+   "name": "Eats a fish",
+   "frames": 2,
+   "times": "9 9",
+   "files": [
+    "17_eats_a_fish_1.png",
+    "17_eats_a_fish_2.png"
+   ]
+  },
+  {
+   "row": 17,
+   "name": "Sleep",
+   "frames": 2,
+   "times": "46 46",
+   "files": [
+    "18_sleep_1.png",
+    "18_sleep_2.png"
+   ]
+  },
+  {
+   "row": 18,
+   "name": "Held in time",
+   "frames": 1,
+   "times": "hold",
+   "files": [
+    "19_held_in_time_1.png"
+   ]
+  }
+ ]
+}

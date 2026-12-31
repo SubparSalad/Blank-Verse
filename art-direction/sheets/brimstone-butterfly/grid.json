@@ -1,0 +1,103 @@
+{
+ "name": "Brimstone Butterfly",
+ "cell": [
+  56,
+  56
+ ],
+ "foot": [
+  28,
+  46
+ ],
+ "faces": "right; mirror for left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Flutters side",
+   "frames": 4,
+   "times": "4 3 4 3",
+   "files": [
+    "01_flutters_side_1.png",
+    "01_flutters_side_2.png",
+    "01_flutters_side_3.png",
+    "01_flutters_side_4.png"
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Flutters down",
+   "frames": 4,
+   "times": "4 3 4 3",
+   "files": [
+    "02_flutters_down_1.png",
+    "02_flutters_down_2.png",
+    "02_flutters_down_3.png",
+    "02_flutters_down_4.png"
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Flutters up",
+   "frames": 4,
+   "times": "4 3 4 3",
+   "files": [
+    "03_flutters_up_1.png",
+    "03_flutters_up_2.png",
+    "03_flutters_up_3.png",
+    "03_flutters_up_4.png"
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Dances about",
+   "frames": 4,
+   "times": "5 5 5 5",
+   "files": [
+    "04_dances_about_1.png",
+    "04_dances_about_2.png",
+    "04_dances_about_3.png",
+    "04_dances_about_4.png"
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Settles on a flower",
+   "frames": 2,
+   "times": "7 7",
+   "files": [
+    "05_settles_on_a_flower_1.png",
+    "05_settles_on_a_flower_2.png"
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Opens and closes at rest",
+   "frames": 3,
+   "times": "26 8 20",
+   "files": [
+    "06_opens_and_closes_at_rest_1.png",
+    "06_opens_and_closes_at_rest_2.png",
+    "06_opens_and_closes_at_rest_3.png"
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Sleeps, wings shut",
+   "frames": 2,
+   "times": "60 60",
+   "files": [
+    "07_sleeps_wings_shut_1.png",
+    "07_sleeps_wings_shut_2.png"
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Held in time",
+   "frames": 1,
+   "times": "hold",
+   "files": [
+    "08_held_in_time_1.png"
+   ]
+  }
+ ]
+}

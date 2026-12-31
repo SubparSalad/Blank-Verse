@@ -1,0 +1,35 @@
+{
+ "name": "Weather vane",
+ "what": "a brass fish shows the wind",
+ "cell": [
+  58,
+  100
+ ],
+ "ground_point": [
+  29,
+  92
+ ],
+ "solid": [
+  26,
+  26
+ ],
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Turning",
+   "frames": 8,
+   "times": "14 14 14 14 14 14 14 14",
+   "lights": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    []
+   ]
+  }
+ ]
+}

@@ -1,0 +1,139 @@
+{
+ "name": "Kitetail",
+ "cell": [
+  262,
+  200
+ ],
+ "ground_point": [
+  134,
+  22
+ ],
+ "faces": "left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Idle",
+   "detail": "hangs on the wind like a kite",
+   "frames": [
+    "01_idle_1.png",
+    "01_idle_2.png",
+    "01_idle_3.png",
+    "01_idle_4.png"
+   ],
+   "times": "12 10 12 10"
+  },
+  {
+   "row": 1,
+   "name": "Perched",
+   "detail": "grey as rock, then springs up",
+   "frames": [
+    "02_perched_1.png",
+    "02_perched_2.png",
+    "02_perched_3.png"
+   ],
+   "times": "30 30 8"
+  },
+  {
+   "row": 2,
+   "name": "Fly",
+   "detail": "long, lazy wingbeats",
+   "frames": [
+    "03_fly_1.png",
+    "03_fly_2.png",
+    "03_fly_3.png",
+    "03_fly_4.png"
+   ],
+   "times": "8 8 10 8"
+  },
+  {
+   "row": 3,
+   "name": "Warning 1",
+   "detail": "tips back and cups the wind",
+   "frames": [
+    "04_warning_1_1.png",
+    "04_warning_1_2.png",
+    "04_warning_1_3.png"
+   ],
+   "times": "8 8 14"
+  },
+  {
+   "row": 4,
+   "name": "Attack 1",
+   "detail": "swoops low, and comes up behind",
+   "frames": [
+    "05_attack_1_1.png",
+    "05_attack_1_2.png",
+    "05_attack_1_3.png",
+    "05_attack_1_4.png",
+    "05_attack_1_5.png"
+   ],
+   "times": "4 6 12 12 10"
+  },
+  {
+   "row": 5,
+   "name": "Warning 2",
+   "detail": "winds up its tail",
+   "frames": [
+    "06_warning_2_1.png",
+    "06_warning_2_2.png",
+    "06_warning_2_3.png"
+   ],
+   "times": "8 8 14"
+  },
+  {
+   "row": 6,
+   "name": "Attack 2",
+   "detail": "turns away and lashes with the tail",
+   "frames": [
+    "07_attack_2_1.png",
+    "07_attack_2_2.png",
+    "07_attack_2_3.png",
+    "07_attack_2_4.png"
+   ],
+   "times": "4 14 8 8"
+  },
+  {
+   "row": 7,
+   "name": "Hit",
+   "detail": "",
+   "frames": [
+    "08_hit_1.png"
+   ],
+   "times": "28"
+  },
+  {
+   "row": 8,
+   "name": "Held in time",
+   "detail": "",
+   "frames": [
+    "09_held_in_time_1.png"
+   ],
+   "times": "hold"
+  },
+  {
+   "row": 9,
+   "name": "Staggered",
+   "detail": "sits under its own slack skin",
+   "frames": [
+    "10_staggered_1.png",
+    "10_staggered_2.png"
+   ],
+   "times": "14 14"
+  },
+  {
+   "row": 10,
+   "name": "Defeated",
+   "detail": "folds up and hides in its own skin",
+   "frames": [
+    "11_defeated_1.png",
+    "11_defeated_2.png",
+    "11_defeated_3.png"
+   ],
+   "times": "8 10 hold"
+  }
+ ],
+ "title": "Kitetail",
+ "sub": "Mountain foe. Hangs out of reach, swoops low, and lashes behind it. # drawings.",
+ "spoiler": null
+}

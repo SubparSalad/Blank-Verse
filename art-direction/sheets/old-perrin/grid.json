@@ -1,0 +1,85 @@
+{
+ "name": "Old Perrin",
+ "cell": [
+  160,
+  152
+ ],
+ "foot": [
+  70,
+  136
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Stand down",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 1,
+   "name": "Stand side",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 2,
+   "name": "Stand up",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 3,
+   "name": "Walk down",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 4,
+   "name": "Walk side",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 5,
+   "name": "Walk up",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 6,
+   "name": "Talk",
+   "frames": 3,
+   "times": "10 8 10"
+  },
+  {
+   "row": 7,
+   "name": "Has an opinion",
+   "frames": 2,
+   "times": "10 10"
+  },
+  {
+   "row": 8,
+   "name": "Points with the cane",
+   "frames": 1,
+   "times": "40"
+  },
+  {
+   "row": 9,
+   "name": "That morning",
+   "frames": 1,
+   "times": "70"
+  },
+  {
+   "row": 10,
+   "name": "Laugh",
+   "frames": 2,
+   "times": "8 8"
+  },
+  {
+   "row": 11,
+   "name": "Glad you came back",
+   "frames": 1,
+   "times": "60"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "cell": [
+  196,
+  152
+ ],
+ "foot": [
+  84,
+  136
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Entrance, spear across her shoulders",
+   "frames": 4,
+   "times": "10 10 12 8"
+  },
+  {
+   "row": 1,
+   "name": "Ready, high guard",
+   "frames": 4,
+   "times": "12 12 12 12"
+  },
+  {
+   "row": 2,
+   "name": "Waiting, stretches her back",
+   "frames": 4,
+   "times": "30 24 24 20"
+  },
+  {
+   "row": 3,
+   "name": "Run",
+   "frames": 6,
+   "times": "6 6 6 6 6 6"
+  },
+  {
+   "row": 4,
+   "name": "Attack 1, falling cut",
+   "frames": 5,
+   "times": "7 4 20 5* 6"
+  },
+  {
+   "row": 5,
+   "name": "Attack 2, butt of the spear",
+   "frames": 4,
+   "times": "6 4 16* 5"
+  },
+  {
+   "row": 6,
+   "name": "Attack 3, takes the legs",
+   "frames": 6,
+   "times": "5 5 4 20 6* 6"
+  },
+  {
+   "row": 7,
+   "name": "Air attack, rides it down",
+   "frames": 3,
+   "times": "8 4 18*"
+  },
+  {
+   "row": 8,
+   "name": "Chin Up",
+   "frames": 6,
+   "times": "10 5 4 28 8* 6"
+  },
+  {
+   "row": 9,
+   "name": "Guard, and struck",
+   "frames": 2,
+   "times": "held 10"
+  },
+  {
+   "row": 10,
+   "name": "Victory, a proper bow",
+   "frames": 4,
+   "times": "8 14 24 40"
+  }
+ ]
+}

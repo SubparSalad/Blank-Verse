@@ -1,0 +1,228 @@
+{
+ "name": "Pack donkey",
+ "cell": [
+  256,
+  184
+ ],
+ "ground": [
+  108,
+  150
+ ],
+ "layers": [
+  "front",
+  "horse",
+  "rider"
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Walk side",
+   "frames": 4,
+   "times": [
+    9,
+    9,
+    9,
+    9
+   ],
+   "on": "ground",
+   "points": [
+    {},
+    {},
+    {},
+    {}
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Walk down",
+   "frames": 4,
+   "times": [
+    9,
+    9,
+    9,
+    9
+   ],
+   "on": "ground",
+   "points": [
+    {},
+    {},
+    {},
+    {}
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Walk up",
+   "frames": 4,
+   "times": [
+    9,
+    9,
+    9,
+    9
+   ],
+   "on": "ground",
+   "points": [
+    {},
+    {},
+    {},
+    {}
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Led, walk side",
+   "frames": 4,
+   "times": [
+    9,
+    9,
+    9,
+    9
+   ],
+   "on": "ground",
+   "points": [
+    {},
+    {},
+    {},
+    {}
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Led, walk down",
+   "frames": 4,
+   "times": [
+    9,
+    9,
+    9,
+    9
+   ],
+   "on": "ground",
+   "points": [
+    {},
+    {},
+    {},
+    {}
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Led, walk up",
+   "frames": 4,
+   "times": [
+    9,
+    9,
+    9,
+    9
+   ],
+   "on": "ground",
+   "points": [
+    {},
+    {},
+    {},
+    {}
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Will not move",
+   "frames": 3,
+   "times": [
+    14,
+    12,
+    40
+   ],
+   "on": "ground",
+   "points": [
+    {},
+    {},
+    {}
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Waiting",
+   "frames": 5,
+   "times": [
+    40,
+    20,
+    10,
+    10,
+    40
+   ],
+   "on": "ground",
+   "points": [
+    {},
+    {},
+    {},
+    {},
+    {}
+   ]
+  },
+  {
+   "row": 8,
+   "name": "Brays",
+   "frames": 4,
+   "times": [
+    10,
+    14,
+    10,
+    20
+   ],
+   "on": "ground",
+   "points": [
+    {},
+    {},
+    {},
+    {}
+   ]
+  },
+  {
+   "row": 9,
+   "name": "Grazes",
+   "frames": 3,
+   "times": [
+    20,
+    9,
+    9
+   ],
+   "on": "ground",
+   "points": [
+    {},
+    {},
+    {}
+   ]
+  },
+  {
+   "row": 10,
+   "name": "Unloading",
+   "frames": 4,
+   "times": [
+    30,
+    24,
+    24,
+    40
+   ],
+   "on": "ground",
+   "points": [
+    {},
+    {},
+    {},
+    {}
+   ]
+  },
+  {
+   "row": 11,
+   "name": "Standing, down and up",
+   "frames": 2,
+   "times": [
+    40,
+    40
+   ],
+   "on": "ground",
+   "points": [
+    {},
+    {}
+   ]
+  }
+ ]
+}

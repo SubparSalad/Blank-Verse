@@ -1,0 +1,178 @@
+{
+ "name": "Casting marks",
+ "cell": [
+  76,
+  82
+ ],
+ "anchor": [
+  37,
+  41
+ ],
+ "anchor_is": "the middle of the mark, a little in front of the caster’s hand",
+ "unit": "times in 1/60 second",
+ "faces": "right",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Fire mark",
+   "times": "3 4 4 6 4 3 4",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Cut into the air before a fire spell. Hold the fourth while the caster speaks",
+   "frames": [
+    "01_fire_mark_1.png",
+    "01_fire_mark_2.png",
+    "01_fire_mark_3.png",
+    "01_fire_mark_4.png",
+    "01_fire_mark_5.png",
+    "01_fire_mark_6.png",
+    "01_fire_mark_7.png"
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Frost mark",
+   "times": "3 4 4 6 4 3 4",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Cut into the air before a frost spell. Hold the fourth while the caster speaks",
+   "frames": [
+    "02_frost_mark_1.png",
+    "02_frost_mark_2.png",
+    "02_frost_mark_3.png",
+    "02_frost_mark_4.png",
+    "02_frost_mark_5.png",
+    "02_frost_mark_6.png",
+    "02_frost_mark_7.png"
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Storm mark",
+   "times": "3 4 4 6 4 3 4",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Cut into the air before a storm spell. Hold the fourth while the caster speaks",
+   "frames": [
+    "03_storm_mark_1.png",
+    "03_storm_mark_2.png",
+    "03_storm_mark_3.png",
+    "03_storm_mark_4.png",
+    "03_storm_mark_5.png",
+    "03_storm_mark_6.png",
+    "03_storm_mark_7.png"
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Stone mark",
+   "times": "3 4 4 6 4 3 4",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Cut into the air before a stone spell. Hold the fourth while the caster speaks",
+   "frames": [
+    "04_stone_mark_1.png",
+    "04_stone_mark_2.png",
+    "04_stone_mark_3.png",
+    "04_stone_mark_4.png",
+    "04_stone_mark_5.png",
+    "04_stone_mark_6.png",
+    "04_stone_mark_7.png"
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Wind mark",
+   "times": "3 4 4 6 4 3 4",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Cut into the air before a wind spell. Hold the fourth while the caster speaks",
+   "frames": [
+    "05_wind_mark_1.png",
+    "05_wind_mark_2.png",
+    "05_wind_mark_3.png",
+    "05_wind_mark_4.png",
+    "05_wind_mark_5.png",
+    "05_wind_mark_6.png",
+    "05_wind_mark_7.png"
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Water mark",
+   "times": "3 4 4 6 4 3 4",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Cut into the air before a water spell. Hold the fourth while the caster speaks",
+   "frames": [
+    "06_water_mark_1.png",
+    "06_water_mark_2.png",
+    "06_water_mark_3.png",
+    "06_water_mark_4.png",
+    "06_water_mark_5.png",
+    "06_water_mark_6.png",
+    "06_water_mark_7.png"
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Light mark",
+   "times": "3 4 4 6 4 3 4",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Cut into the air before a light spell. Hold the fourth while the caster speaks",
+   "frames": [
+    "07_light_mark_1.png",
+    "07_light_mark_2.png",
+    "07_light_mark_3.png",
+    "07_light_mark_4.png",
+    "07_light_mark_5.png",
+    "07_light_mark_6.png",
+    "07_light_mark_7.png"
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Dusk mark",
+   "times": "3 4 4 6 4 3 4",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Cut into the air before a dusk spell. Hold the fourth while the caster speaks",
+   "frames": [
+    "08_dusk_mark_1.png",
+    "08_dusk_mark_2.png",
+    "08_dusk_mark_3.png",
+    "08_dusk_mark_4.png",
+    "08_dusk_mark_5.png",
+    "08_dusk_mark_6.png",
+    "08_dusk_mark_7.png"
+   ]
+  },
+  {
+   "row": 8,
+   "name": "Mending mark",
+   "times": "3 4 4 6 4 3 4",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Cut into the air before a mending spell. Hold the fourth while the caster speaks",
+   "frames": [
+    "09_mending_mark_1.png",
+    "09_mending_mark_2.png",
+    "09_mending_mark_3.png",
+    "09_mending_mark_4.png",
+    "09_mending_mark_5.png",
+    "09_mending_mark_6.png",
+    "09_mending_mark_7.png"
+   ]
+  }
+ ]
+}

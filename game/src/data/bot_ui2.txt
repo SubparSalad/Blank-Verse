@@ -1,0 +1,29 @@
+opt control 2
+skip 1
+rate 1
+new
+room underfoot
+set canhold
+set ch1hold
+party caz,sev 5
+fight crane
+wait 6
+shot u_crane
+wait 2
+shot u_crane2
+room underfoot
+party caz,sev,zen,bri 9 120
+fight sentry,sentry,moth field
+wait 3
+shot u_four
+wait 2
+shot u_four2
+tap men
+wait .3
+shot u_bmenu
+tap men
+rate 10
+wait 1
+until 200 win
+shot u_win
+quit

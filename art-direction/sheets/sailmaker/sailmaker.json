@@ -1,0 +1,131 @@
+{
+ "name": "Sailmaker",
+ "cell": [
+  236,
+  184
+ ],
+ "ground_point": [
+  128,
+  24
+ ],
+ "faces": "left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Idle",
+   "detail": "leans on the needle",
+   "frames": [
+    "01_idle_1.png",
+    "01_idle_2.png",
+    "01_idle_3.png",
+    "01_idle_4.png"
+   ],
+   "times": "15 15 15 15"
+  },
+  {
+   "row": 1,
+   "name": "Move",
+   "detail": "",
+   "frames": [
+    "02_move_1.png",
+    "02_move_2.png",
+    "02_move_3.png",
+    "02_move_4.png",
+    "02_move_5.png",
+    "02_move_6.png"
+   ],
+   "times": "6 6 6 6 6 6"
+  },
+  {
+   "row": 2,
+   "name": "Warning 1",
+   "detail": "draws the needle back",
+   "frames": [
+    "03_warning_1_1.png",
+    "03_warning_1_2.png",
+    "03_warning_1_3.png"
+   ],
+   "times": "6 8 14"
+  },
+  {
+   "row": 3,
+   "name": "Attack 1",
+   "detail": "three quick stitches",
+   "frames": [
+    "04_attack_1_1.png",
+    "04_attack_1_2.png",
+    "04_attack_1_3.png",
+    "04_attack_1_4.png"
+   ],
+   "times": "6 6 8 12"
+  },
+  {
+   "row": 4,
+   "name": "Warning 2",
+   "detail": "winds into her sail",
+   "frames": [
+    "05_warning_2_1.png",
+    "05_warning_2_2.png",
+    "05_warning_2_3.png"
+   ],
+   "times": "8 9 14"
+  },
+  {
+   "row": 5,
+   "name": "Attack 2",
+   "detail": "whirls the sail",
+   "frames": [
+    "06_attack_2_1.png",
+    "06_attack_2_2.png",
+    "06_attack_2_3.png",
+    "06_attack_2_4.png",
+    "06_attack_2_5.png"
+   ],
+   "times": "5 5 5 5 14"
+  },
+  {
+   "row": 6,
+   "name": "Hit",
+   "detail": "high and low",
+   "frames": [
+    "07_hit_1.png",
+    "07_hit_2.png"
+   ],
+   "times": "28 28"
+  },
+  {
+   "row": 7,
+   "name": "Held in time",
+   "detail": "",
+   "frames": [
+    "08_held_in_time_1.png"
+   ],
+   "times": "hold"
+  },
+  {
+   "row": 8,
+   "name": "Staggered",
+   "detail": "",
+   "frames": [
+    "09_staggered_1.png",
+    "09_staggered_2.png"
+   ],
+   "times": "16 16"
+  },
+  {
+   "row": 9,
+   "name": "Defeated",
+   "detail": "gives up, hands where you can see them",
+   "frames": [
+    "10_defeated_1.png",
+    "10_defeated_2.png",
+    "10_defeated_3.png"
+   ],
+   "times": "10 12 hold"
+  }
+ ],
+ "title": "Sailmaker",
+ "sub": "New foe, a pirate, fits any story. Free method. # drawings.",
+ "spoiler": null
+}

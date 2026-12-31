@@ -1,0 +1,536 @@
+{
+ "name": "Weapon arcs of the six heroes",
+ "cell": [
+  160,
+  137
+ ],
+ "anchor": [
+  60,
+  133
+ ],
+ "anchor_is": "the hero’s own ground point",
+ "unit": "times in 1/60 second",
+ "faces": "right",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Caz. Attack 1, chop",
+   "times": "4 4 3 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Starts with drawing 3 of the attack",
+   "frames": [
+    "01_caz_attack_1_chop_1.png",
+    "01_caz_attack_1_chop_2.png",
+    "01_caz_attack_1_chop_3.png",
+    "01_caz_attack_1_chop_4.png"
+   ],
+   "with": {
+    "hero": "Caz",
+    "attack": "Attack 1, chop",
+    "start_on_drawing": 3
+   }
+  },
+  {
+   "row": 1,
+   "name": "Caz. Attack 2, sweep",
+   "times": "3 4 3 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Starts with drawing 2 of the attack",
+   "frames": [
+    "02_caz_attack_2_sweep_1.png",
+    "02_caz_attack_2_sweep_2.png",
+    "02_caz_attack_2_sweep_3.png",
+    "02_caz_attack_2_sweep_4.png"
+   ],
+   "with": {
+    "hero": "Caz",
+    "attack": "Attack 2, sweep",
+    "start_on_drawing": 2
+   }
+  },
+  {
+   "row": 2,
+   "name": "Caz. Attack 3, rising spin",
+   "times": "4 4 3 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Starts with drawing 2 of the attack",
+   "frames": [
+    "03_caz_attack_3_rising_spin_1.png",
+    "03_caz_attack_3_rising_spin_2.png",
+    "03_caz_attack_3_rising_spin_3.png",
+    "03_caz_attack_3_rising_spin_4.png"
+   ],
+   "with": {
+    "hero": "Caz",
+    "attack": "Attack 3, rising spin",
+    "start_on_drawing": 2
+   }
+  },
+  {
+   "row": 3,
+   "name": "Caz. Air attack",
+   "times": "4 4 3 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Starts with drawing 2 of the attack",
+   "frames": [
+    "04_caz_air_attack_1.png",
+    "04_caz_air_attack_2.png",
+    "04_caz_air_attack_3.png",
+    "04_caz_air_attack_4.png"
+   ],
+   "with": {
+    "hero": "Caz",
+    "attack": "Air attack",
+    "start_on_drawing": 2
+   }
+  },
+  {
+   "row": 4,
+   "name": "Severine. Attack 1, thrust",
+   "times": "4 3 3 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Starts with drawing 3 of the attack",
+   "frames": [
+    "05_severine_attack_1_thrust_1.png",
+    "05_severine_attack_1_thrust_2.png",
+    "05_severine_attack_1_thrust_3.png",
+    "05_severine_attack_1_thrust_4.png"
+   ],
+   "with": {
+    "hero": "Severine",
+    "attack": "Attack 1, thrust",
+    "start_on_drawing": 3
+   }
+  },
+  {
+   "row": 5,
+   "name": "Severine. Attack 2, sweep",
+   "times": "3 4 3 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Starts with drawing 2 of the attack",
+   "frames": [
+    "06_severine_attack_2_sweep_1.png",
+    "06_severine_attack_2_sweep_2.png",
+    "06_severine_attack_2_sweep_3.png",
+    "06_severine_attack_2_sweep_4.png"
+   ],
+   "with": {
+    "hero": "Severine",
+    "attack": "Attack 2, sweep",
+    "start_on_drawing": 2
+   }
+  },
+  {
+   "row": 6,
+   "name": "Severine. Attack 3, the lift",
+   "times": "3 4 3 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Starts with drawing 2 of the attack",
+   "frames": [
+    "07_severine_attack_3_the_lift_1.png",
+    "07_severine_attack_3_the_lift_2.png",
+    "07_severine_attack_3_the_lift_3.png",
+    "07_severine_attack_3_the_lift_4.png"
+   ],
+   "with": {
+    "hero": "Severine",
+    "attack": "Attack 3, the lift",
+    "start_on_drawing": 2
+   }
+  },
+  {
+   "row": 7,
+   "name": "Severine. Attack 3, the strike",
+   "times": "4 4 3 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Starts with drawing 5 of the attack",
+   "frames": [
+    "08_severine_attack_3_the_strike_1.png",
+    "08_severine_attack_3_the_strike_2.png",
+    "08_severine_attack_3_the_strike_3.png",
+    "08_severine_attack_3_the_strike_4.png"
+   ],
+   "with": {
+    "hero": "Severine",
+    "attack": "Attack 3, the strike",
+    "start_on_drawing": 5
+   }
+  },
+  {
+   "row": 8,
+   "name": "Severine. Air attack",
+   "times": "4 3 3 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Starts with drawing 2 of the attack",
+   "frames": [
+    "09_severine_air_attack_1.png",
+    "09_severine_air_attack_2.png",
+    "09_severine_air_attack_3.png",
+    "09_severine_air_attack_4.png"
+   ],
+   "with": {
+    "hero": "Severine",
+    "attack": "Air attack",
+    "start_on_drawing": 2
+   }
+  },
+  {
+   "row": 9,
+   "name": "Zenobia. Attack 1, jab",
+   "times": "3 3 3 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Starts with drawing 3 of the attack",
+   "frames": [
+    "10_zenobia_attack_1_jab_1.png",
+    "10_zenobia_attack_1_jab_2.png",
+    "10_zenobia_attack_1_jab_3.png",
+    "10_zenobia_attack_1_jab_4.png"
+   ],
+   "with": {
+    "hero": "Zenobia",
+    "attack": "Attack 1, jab",
+    "start_on_drawing": 3
+   }
+  },
+  {
+   "row": 10,
+   "name": "Zenobia. Attack 2, bonk",
+   "times": "3 4 3 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Starts with drawing 3 of the attack",
+   "frames": [
+    "11_zenobia_attack_2_bonk_1.png",
+    "11_zenobia_attack_2_bonk_2.png",
+    "11_zenobia_attack_2_bonk_3.png",
+    "11_zenobia_attack_2_bonk_4.png"
+   ],
+   "with": {
+    "hero": "Zenobia",
+    "attack": "Attack 2, bonk",
+    "start_on_drawing": 3
+   }
+  },
+  {
+   "row": 11,
+   "name": "Zenobia. Attack 3, turn and rap",
+   "times": "5 4 3 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Starts with drawing 3 of the attack",
+   "frames": [
+    "12_zenobia_attack_3_turn_and_rap_1.png",
+    "12_zenobia_attack_3_turn_and_rap_2.png",
+    "12_zenobia_attack_3_turn_and_rap_3.png",
+    "12_zenobia_attack_3_turn_and_rap_4.png"
+   ],
+   "with": {
+    "hero": "Zenobia",
+    "attack": "Attack 3, turn and rap",
+    "start_on_drawing": 3
+   }
+  },
+  {
+   "row": 12,
+   "name": "Zenobia. Air attack, parasol",
+   "times": "4 4 3 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Starts with drawing 2 of the attack",
+   "frames": [
+    "13_zenobia_air_attack_parasol_1.png",
+    "13_zenobia_air_attack_parasol_2.png",
+    "13_zenobia_air_attack_parasol_3.png",
+    "13_zenobia_air_attack_parasol_4.png"
+   ],
+   "with": {
+    "hero": "Zenobia",
+    "attack": "Air attack, parasol",
+    "start_on_drawing": 2
+   }
+  },
+  {
+   "row": 13,
+   "name": "Briska. Attack 1, Pell cuts",
+   "times": "4 3 3 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Starts with drawing 2 of the attack",
+   "frames": [
+    "14_briska_attack_1_pell_cuts_1.png",
+    "14_briska_attack_1_pell_cuts_2.png",
+    "14_briska_attack_1_pell_cuts_3.png",
+    "14_briska_attack_1_pell_cuts_4.png"
+   ],
+   "with": {
+    "hero": "Briska",
+    "attack": "Attack 1, Pell cuts",
+    "start_on_drawing": 2
+   }
+  },
+  {
+   "row": 14,
+   "name": "Briska. Attack 2, Mell cuts",
+   "times": "4 3 3 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Starts with drawing 2 of the attack",
+   "frames": [
+    "15_briska_attack_2_mell_cuts_1.png",
+    "15_briska_attack_2_mell_cuts_2.png",
+    "15_briska_attack_2_mell_cuts_3.png",
+    "15_briska_attack_2_mell_cuts_4.png"
+   ],
+   "with": {
+    "hero": "Briska",
+    "attack": "Attack 2, Mell cuts",
+    "start_on_drawing": 2
+   }
+  },
+  {
+   "row": 15,
+   "name": "Briska. Attack 3, spinning kick",
+   "times": "4 4 3 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Starts with drawing 3 of the attack",
+   "frames": [
+    "16_briska_attack_3_spinning_kick_1.png",
+    "16_briska_attack_3_spinning_kick_2.png",
+    "16_briska_attack_3_spinning_kick_3.png",
+    "16_briska_attack_3_spinning_kick_4.png"
+   ],
+   "with": {
+    "hero": "Briska",
+    "attack": "Attack 3, spinning kick",
+    "start_on_drawing": 3
+   }
+  },
+  {
+   "row": 16,
+   "name": "Briska. Air attack",
+   "times": "4 3 3 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Starts with drawing 2 of the attack",
+   "frames": [
+    "17_briska_air_attack_1.png",
+    "17_briska_air_attack_2.png",
+    "17_briska_air_attack_3.png",
+    "17_briska_air_attack_4.png"
+   ],
+   "with": {
+    "hero": "Briska",
+    "attack": "Air attack",
+    "start_on_drawing": 2
+   }
+  },
+  {
+   "row": 17,
+   "name": "Evariste. Attack 1, heave",
+   "times": "3 4 3 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Starts with drawing 3 of the attack",
+   "frames": [
+    "18_evariste_attack_1_heave_1.png",
+    "18_evariste_attack_1_heave_2.png",
+    "18_evariste_attack_1_heave_3.png",
+    "18_evariste_attack_1_heave_4.png"
+   ],
+   "with": {
+    "hero": "Evariste",
+    "attack": "Attack 1, heave",
+    "start_on_drawing": 3
+   }
+  },
+  {
+   "row": 18,
+   "name": "Evariste. Attack 2, let it fall",
+   "times": "3 4 3 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Starts with drawing 3 of the attack",
+   "frames": [
+    "19_evariste_attack_2_let_it_fall_1.png",
+    "19_evariste_attack_2_let_it_fall_2.png",
+    "19_evariste_attack_2_let_it_fall_3.png",
+    "19_evariste_attack_2_let_it_fall_4.png"
+   ],
+   "with": {
+    "hero": "Evariste",
+    "attack": "Attack 2, let it fall",
+    "start_on_drawing": 3
+   }
+  },
+  {
+   "row": 19,
+   "name": "Evariste. Attack 3, round and round",
+   "times": "4 4 3 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Starts with drawing 3 of the attack",
+   "frames": [
+    "20_evariste_attack_3_round_and_round_1.png",
+    "20_evariste_attack_3_round_and_round_2.png",
+    "20_evariste_attack_3_round_and_round_3.png",
+    "20_evariste_attack_3_round_and_round_4.png"
+   ],
+   "with": {
+    "hero": "Evariste",
+    "attack": "Attack 3, round and round",
+    "start_on_drawing": 3
+   }
+  },
+  {
+   "row": 20,
+   "name": "Evariste. Air attack, straight down",
+   "times": "4 4 3 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Starts with drawing 2 of the attack",
+   "frames": [
+    "21_evariste_air_attack_straight_down_1.png",
+    "21_evariste_air_attack_straight_down_2.png",
+    "21_evariste_air_attack_straight_down_3.png",
+    "21_evariste_air_attack_straight_down_4.png"
+   ],
+   "with": {
+    "hero": "Evariste",
+    "attack": "Air attack, straight down",
+    "start_on_drawing": 2
+   }
+  },
+  {
+   "row": 21,
+   "name": "Torquil. Attack 1, the string lets go",
+   "times": "3 4 4 4",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Starts with drawing 3 of the attack",
+   "frames": [
+    "22_torquil_attack_1_the_string_lets_go_1.png",
+    "22_torquil_attack_1_the_string_lets_go_2.png",
+    "22_torquil_attack_1_the_string_lets_go_3.png",
+    "22_torquil_attack_1_the_string_lets_go_4.png"
+   ],
+   "with": {
+    "hero": "Torquil",
+    "attack": "Attack 1, the string lets go",
+    "start_on_drawing": 3
+   }
+  },
+  {
+   "row": 22,
+   "name": "Torquil. Attack 2, the string lets go",
+   "times": "3 4 4 4",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Starts with drawing 3 of the attack",
+   "frames": [
+    "23_torquil_attack_2_the_string_lets_go_1.png",
+    "23_torquil_attack_2_the_string_lets_go_2.png",
+    "23_torquil_attack_2_the_string_lets_go_3.png",
+    "23_torquil_attack_2_the_string_lets_go_4.png"
+   ],
+   "with": {
+    "hero": "Torquil",
+    "attack": "Attack 2, the string lets go",
+    "start_on_drawing": 3
+   }
+  },
+  {
+   "row": 23,
+   "name": "Torquil. Attack 3, stab with the arrow",
+   "times": "3 4 3 3",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Starts with drawing 2 of the attack",
+   "frames": [
+    "24_torquil_attack_3_stab_with_the_arrow_1.png",
+    "24_torquil_attack_3_stab_with_the_arrow_2.png",
+    "24_torquil_attack_3_stab_with_the_arrow_3.png",
+    "24_torquil_attack_3_stab_with_the_arrow_4.png"
+   ],
+   "with": {
+    "hero": "Torquil",
+    "attack": "Attack 3, stab with the arrow",
+    "start_on_drawing": 2
+   }
+  },
+  {
+   "row": 24,
+   "name": "Torquil. Attack 3, the string lets go",
+   "times": "3 4 4 4",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Starts with drawing 5 of the attack",
+   "frames": [
+    "25_torquil_attack_3_the_string_lets_go_1.png",
+    "25_torquil_attack_3_the_string_lets_go_2.png",
+    "25_torquil_attack_3_the_string_lets_go_3.png",
+    "25_torquil_attack_3_the_string_lets_go_4.png"
+   ],
+   "with": {
+    "hero": "Torquil",
+    "attack": "Attack 3, the string lets go",
+    "start_on_drawing": 5
+   }
+  },
+  {
+   "row": 25,
+   "name": "Torquil. Air attack, the string lets go",
+   "times": "3 4 4 4",
+   "loop": false,
+   "layer": "front",
+   "blend": "normal",
+   "use": "Starts with drawing 2 of the attack",
+   "frames": [
+    "26_torquil_air_attack_the_string_lets_go_1.png",
+    "26_torquil_air_attack_the_string_lets_go_2.png",
+    "26_torquil_air_attack_the_string_lets_go_3.png",
+    "26_torquil_air_attack_the_string_lets_go_4.png"
+   ],
+   "with": {
+    "hero": "Torquil",
+    "attack": "Air attack, the string lets go",
+    "start_on_drawing": 2
+   }
+  }
+ ]
+}

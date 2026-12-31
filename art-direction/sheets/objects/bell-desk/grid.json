@@ -1,0 +1,38 @@
+{
+ "name": "Desk bell",
+ "what": "ring for the innkeeper",
+ "cell": [
+  26,
+  29
+ ],
+ "ground_point": [
+  13,
+  22
+ ],
+ "solid": null,
+ "lights": "x, y in the cell, colour, reach in pixels",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Waiting",
+   "frames": 1,
+   "times": "held",
+   "lights": [
+    []
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Struck",
+   "frames": 5,
+   "times": "6 4 4 4 held",
+   "lights": [
+    [],
+    [],
+    [],
+    [],
+    []
+   ]
+  }
+ ]
+}

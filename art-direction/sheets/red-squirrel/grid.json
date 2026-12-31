@@ -1,0 +1,184 @@
+{
+ "name": "Red Squirrel",
+ "cell": [
+  88,
+  72
+ ],
+ "foot": [
+  44,
+  60
+ ],
+ "faces": "right; mirror for left",
+ "unit": "times in 1/60 second",
+ "rows": [
+  {
+   "row": 0,
+   "name": "Stand down",
+   "frames": 2,
+   "times": "30 8",
+   "files": [
+    "01_stand_down_1.png",
+    "01_stand_down_2.png"
+   ]
+  },
+  {
+   "row": 1,
+   "name": "Stand side",
+   "frames": 3,
+   "times": "26 6 10",
+   "files": [
+    "02_stand_side_1.png",
+    "02_stand_side_2.png",
+    "02_stand_side_3.png"
+   ]
+  },
+  {
+   "row": 2,
+   "name": "Stand up",
+   "frames": 2,
+   "times": "30 10",
+   "files": [
+    "03_stand_up_1.png",
+    "03_stand_up_2.png"
+   ]
+  },
+  {
+   "row": 3,
+   "name": "Scurries down",
+   "frames": 4,
+   "times": "4 4 5 4",
+   "files": [
+    "04_scurries_down_1.png",
+    "04_scurries_down_2.png",
+    "04_scurries_down_3.png",
+    "04_scurries_down_4.png"
+   ]
+  },
+  {
+   "row": 4,
+   "name": "Scurries side",
+   "frames": 4,
+   "times": "4 4 5 4",
+   "files": [
+    "05_scurries_side_1.png",
+    "05_scurries_side_2.png",
+    "05_scurries_side_3.png",
+    "05_scurries_side_4.png"
+   ]
+  },
+  {
+   "row": 5,
+   "name": "Scurries up",
+   "frames": 4,
+   "times": "4 4 5 4",
+   "files": [
+    "06_scurries_up_1.png",
+    "06_scurries_up_2.png",
+    "06_scurries_up_3.png",
+    "06_scurries_up_4.png"
+   ]
+  },
+  {
+   "row": 6,
+   "name": "Climbs up a trunk",
+   "frames": 2,
+   "times": "5 5",
+   "files": [
+    "07_climbs_up_a_trunk_1.png",
+    "07_climbs_up_a_trunk_2.png"
+   ]
+  },
+  {
+   "row": 7,
+   "name": "Climbs down head first",
+   "frames": 2,
+   "times": "6 6",
+   "files": [
+    "08_climbs_down_head_first_1.png",
+    "08_climbs_down_head_first_2.png"
+   ]
+  },
+  {
+   "row": 8,
+   "name": "Nibbles a nut",
+   "frames": 3,
+   "times": "16 6 6",
+   "files": [
+    "09_nibbles_a_nut_1.png",
+    "09_nibbles_a_nut_2.png",
+    "09_nibbles_a_nut_3.png"
+   ]
+  },
+  {
+   "row": 9,
+   "name": "Notices you",
+   "frames": 1,
+   "times": "34",
+   "files": [
+    "10_notices_you_1.png"
+   ]
+  },
+  {
+   "row": 10,
+   "name": "Flicks its tail and scolds",
+   "frames": 3,
+   "times": "5 5 5",
+   "files": [
+    "11_flicks_its_tail_and_scolds_1.png",
+    "11_flicks_its_tail_and_scolds_2.png",
+    "11_flicks_its_tail_and_scolds_3.png"
+   ]
+  },
+  {
+   "row": 11,
+   "name": "Leaps",
+   "frames": 3,
+   "times": "7 12 8",
+   "files": [
+    "12_leaps_1.png",
+    "12_leaps_2.png",
+    "12_leaps_3.png"
+   ]
+  },
+  {
+   "row": 12,
+   "name": "Buries a nut",
+   "frames": 3,
+   "times": "12 5 5",
+   "files": [
+    "13_buries_a_nut_1.png",
+    "13_buries_a_nut_2.png",
+    "13_buries_a_nut_3.png"
+   ]
+  },
+  {
+   "row": 13,
+   "name": "Washes its face",
+   "frames": 2,
+   "times": "6 6",
+   "files": [
+    "14_washes_its_face_1.png",
+    "14_washes_its_face_2.png"
+   ]
+  },
+  {
+   "row": 14,
+   "name": "Sleep in its tail",
+   "frames": 2,
+   "times": "46 46",
+   "files": [
+    "15_sleep_in_its_tail_1.png",
+    "15_sleep_in_its_tail_2.png"
+   ]
+  },
+  {
+   "row": 15,
+   "name": "Held in time",
+   "frames": 1,
+   "times": "hold",
+   "files": [
+    "16_held_in_time_1.png"
+   ]
+  }
+ ]
+}

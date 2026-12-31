@@ -1,0 +1,103 @@
+{
+ "name": "Guard 2",
+ "cell": [
+  160,
+  152
+ ],
+ "foot": [
+  70,
+  136
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Stand down",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 1,
+   "name": "Stand side",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 2,
+   "name": "Stand up",
+   "frames": 3,
+   "times": "44 44 6"
+  },
+  {
+   "row": 3,
+   "name": "Walk down",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 4,
+   "name": "Walk side",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 5,
+   "name": "Walk up",
+   "frames": 4,
+   "times": "8 8 8 8"
+  },
+  {
+   "row": 6,
+   "name": "Talk",
+   "frames": 3,
+   "times": "10 8 10"
+  },
+  {
+   "row": 7,
+   "name": "Salutes everyone",
+   "frames": 3,
+   "times": "8 40 30"
+  },
+  {
+   "row": 8,
+   "name": "Practises alone",
+   "frames": 3,
+   "times": "16 10 12"
+  },
+  {
+   "row": 9,
+   "name": "Drops it",
+   "frames": 3,
+   "times": "10 34 50"
+  },
+  {
+   "row": 10,
+   "name": "Who goes there?",
+   "frames": 1,
+   "times": "50"
+  },
+  {
+   "row": 11,
+   "name": "It\u2019s only the cat",
+   "frames": 1,
+   "times": "50"
+  },
+  {
+   "row": 12,
+   "name": "Laugh",
+   "frames": 2,
+   "times": "8 8"
+  },
+  {
+   "row": 13,
+   "name": "Surprise",
+   "frames": 1,
+   "times": "40"
+  },
+  {
+   "row": 14,
+   "name": "Sad",
+   "frames": 1,
+   "times": "60"
+  }
+ ]
+}

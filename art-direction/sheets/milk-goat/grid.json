@@ -1,0 +1,157 @@
+{
+ "name": "Milk goat",
+ "cell": [
+  128,
+  112
+ ],
+ "foot": [
+  60,
+  96
+ ],
+ "coats": [
+  "white",
+  "brown",
+  "tan",
+  "pied"
+ ],
+ "rows": [
+  {
+   "row": 0,
+   "name": "Stand down",
+   "frames": 3,
+   "times": "40 40 6"
+  },
+  {
+   "row": 1,
+   "name": "Stand side",
+   "frames": 3,
+   "times": "40 40 6"
+  },
+  {
+   "row": 2,
+   "name": "Stand up",
+   "frames": 2,
+   "times": "40 40"
+  },
+  {
+   "row": 3,
+   "name": "Walk down",
+   "frames": 4,
+   "times": "7 7 7 7"
+  },
+  {
+   "row": 4,
+   "name": "Walk side",
+   "frames": 4,
+   "times": "7 7 7 7"
+  },
+  {
+   "row": 5,
+   "name": "Walk up",
+   "frames": 4,
+   "times": "7 7 7 7"
+  },
+  {
+   "row": 6,
+   "name": "Run",
+   "frames": 5,
+   "times": "5 5 5 5 5"
+  },
+  {
+   "row": 7,
+   "name": "Trots",
+   "frames": 4,
+   "times": "6 6 6 6"
+  },
+  {
+   "row": 8,
+   "name": "Bleats",
+   "frames": 3,
+   "times": "7 16 10"
+  },
+  {
+   "row": 9,
+   "name": "Chews the cud",
+   "frames": 3,
+   "times": "9 9 9"
+  },
+  {
+   "row": 10,
+   "name": "Browses",
+   "frames": 4,
+   "times": "12 9 9 10"
+  },
+  {
+   "row": 11,
+   "name": "Rears up to reach",
+   "frames": 4,
+   "times": "8 14 14 16"
+  },
+  {
+   "row": 12,
+   "name": "Climbs up on a crate",
+   "frames": 3,
+   "times": "30 30 14"
+  },
+  {
+   "row": 13,
+   "name": "Eats the washing",
+   "frames": 4,
+   "times": "10 10 10 24"
+  },
+  {
+   "row": 14,
+   "name": "Lowers its horns",
+   "frames": 3,
+   "times": "14 10 8"
+  },
+  {
+   "row": 15,
+   "name": "Scratches",
+   "frames": 2,
+   "times": "5 5"
+  },
+  {
+   "row": 16,
+   "name": "Flicks its tail",
+   "frames": 3,
+   "times": "5 5 5"
+  },
+  {
+   "row": 17,
+   "name": "Turns to look",
+   "frames": 3,
+   "times": "40 30 6"
+  },
+  {
+   "row": 18,
+   "name": "Shakes itself",
+   "frames": 2,
+   "times": "4 4"
+  },
+  {
+   "row": 19,
+   "name": "Startled",
+   "frames": 2,
+   "times": "6 12"
+  },
+  {
+   "row": 20,
+   "name": "Lies down",
+   "frames": 4,
+   "times": "10 10 10 40"
+  },
+  {
+   "row": 21,
+   "name": "Asleep",
+   "frames": 2,
+   "times": "56 56"
+  },
+  {
+   "row": 22,
+   "name": "Held in time",
+   "frames": 1,
+   "times": "hold"
+  }
+ ]
+}

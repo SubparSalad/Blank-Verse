@@ -1,0 +1,426 @@
+// Chapter 1. Entities may give their place as at=x,y (doors and triggers: at=x,y,w,h). dir: 0 down 2 right 4 up 6 left
+@@ strand
+name Sennet Strand
+theme beach
+music strand
+bt beach
+map
+##########################################
+#........................................#
+#........................................#
+.........................................#
+..................................444....#
+..................................444....#
+#.............................11.........#
+#.............................11.........#
+#........................................#
+#........................................#
+#,,,.....................................#
+#.............,,,,.......................#
+~~~~~~~...............~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+end
+spot h at=8,6.3
+spot a at=2.6,4.4
+spot mumf at=31,6.4
+spot seat at=31,6.9
+put wreckhut 8 3 0
+put wreckhut 14 3 0 w=4.4
+put well 19 4 0
+put hulk 25 2.4 0
+put hulk 36.5 2.2 0
+put rib 21.5 9 0
+put gear 28 9.6 0
+put plates 23 6.2 0
+put crates 5 8 0
+put barrel 11 4.8 0
+put barrel 11.8 5.2 0
+put boat 12 10.4 0
+put lamp 17 6.4 0
+put fence 4 5.6 0 w=3
+put bucket 20.6 5.2 0
+put laundry 11 8 0 w=5
+well at=19,4
+door map strand at=0,3,.7,3
+door gran:e 4 at=7.4,4.7,1.2,.9
+npc gran gra 0 at=9.8,6.2 if st>=12 !left1
+npc lars man 2 at=22.2,7.3
+npc wyn wom 0 at=16.3,5.4
+npc tam boy 0 at=6.5,9.4
+npc nan gir 2 at=7.6,9.6
+npc old old 0 at=13.4,8.8
+shop store mer 0 yard at=14.4,5.3
+npc mum mum 6 held far stay pose=shout label=mum at=35.5,4.8
+rest 2.4 at=35.5,4.8
+obj plate at=23.2,7.4 if !ch1plate
+trig plate_done at=30,5,4,5 if ch1plate !ch1axe
+trig bye at=29,5,4,5 if st=13 !left1
+trig not_yet at=.8,2.5,1.2,4 again=1 if st<13
+trig not_bye at=.8,2.5,1.2,4 again=1 if st=13 !left1
+trig mum_quiet at=30,5,4,5 if gomum !mumquiet
+@@ strandn
+like strand
+theme beachn
+music supper
+put longtable 22 7.6 0 w=10
+put lamp 16.5 8.6 0
+put lamp 27.5 8.6 0
+put fire 30 9.6 0
+spot wellside at=20.2,5.6
+spot wellgran at=17.6,5.6
+@@ gran
+name Gran’s Hut
+theme wood
+music strand
+camp 1
+map
+##############
+#............#
+#............#
+#............#
+#............#
+#............#
+#............#
+#............#
+####.ee.######
+end
+spot e at=6,7.2
+spot bed at=3.4,3.2
+spot seat6 at=10,6
+spot door6 at=6,7
+spot mumsit at=8.2,5
+key e door strand:h 0
+put bed 2.2 2.4 0
+put stove 7 1.7 0
+put shelf 10.6 1.4 0
+put table 9.6 4.4 0
+put chair 8.2 4.4 0
+put rug 6 5.4 0
+put barrel 12.4 2 0
+put sack 12.2 6.4 0
+npc granin gra 0 label=t_gran at=7,3 if st=12
+enter home_bed if st=40 homed !homebed
+@@ underfoot
+name Underfoot
+theme town
+music underfoot
+map
+##########################
+#........................#
+#........................#
+#........................#
+#........................#
+#........................#
+#........................#
+#........................#
+#........................#
+#........................#
+#........................#
+#........................#
+#........................#
+#........................#
+##########.xxxx.##########
+end
+spot a at=13,12.6
+spot t at=4.5,6.4
+spot l at=13,9.4
+key x door map under
+put house 4.5 3 0 w=5 d=3 h=3.6
+put house 21.5 3 0 w=5 d=3 wall=.9,.8,.7
+put house 13 2 0 w=6 d=2 roof=.4,.45,.55
+put foot 13 6.4 4.4
+put stall 3.6 8 0
+put stall 21.6 8 0 c=.3,.45,.6
+put stall 4.4 11.6 0 c=.35,.5,.3
+put stall 21 11.8 0
+put well 8 10.4 0
+put swing 16 10.4 0
+put laundry 11.4 12.2 0 w=5
+put lamp 13 12.6 0
+put bench 17.6 5.2 0
+put barrel 7.4 4.6 0
+put crates 24 5.6 0
+put flowers 1.8 5.2 0
+put sign 6.8 5.4 0
+well at=8,10.4
+door toe:e 4 at=4,4.6,1,1
+obj duty at=6.8,5.4
+shop smith man 0 under at=3.6,9.2
+npc pieman mer 0 at=21.6,9.2 stay
+npc rolf mer 0 at=4.4,12.8 stay
+npc ivy wom 0 at=20.4,13 stay
+npc skip1 gir 0 pose=jump at=15.4,11.8
+npc skip2 boy 6 at=17.4,11.7
+npc hob old 2 at=16.4,5.9 stay
+npc mags wom 2 at=9.4,12.6
+npc lullout lul 2 at=10.4,8.6 label=t_lull if lullsq
+npc braskt bra 0 at=19,7.4 if st>=17
+trig arrest at=8,9,10,3 if !ch1arrest
+trig ladder at=12.3,7.6,1.6,1 if st=15
+trig drop at=9,7,9,4 if ch1lunch st<15
+trig notyet_u at=9,13.4,8,1 again=1 if st>=14 st<17
+@@ toe
+name The Big Toe
+theme wood
+music inn
+camp 1
+map
+################
+#..............#
+#..............#
+#..............#
+#..............#
+#..............#
+#..............#
+#..............#
+#..............#
+######.ee.######
+end
+spot e at=8,8.2
+key e door underfoot:t 0
+put counter 4 2.6 0
+put shelf 3 1.3 0
+put shelf 5.4 1.3 0
+put table 11.4 4.6 0
+put chair 10 4.6 0
+put chair 12.8 4.6 0
+put stove 9.4 1.6 0
+put table 4 6.6 0
+put barrel 7.4 1.6 0
+put bed 14 2.4 0
+put rug 8 7 0
+npc innk wom 0 at=4,1.8 far
+npc guest mer 0 pose=sit at=2.6,6.6 stay
+npc sevin sev 6 at=12.8,5.4 label=t_sevout stay if st=14 !ch1lunch
+@@ ankle
+name Grandstride: The Ankle
+theme brass
+music stride
+bt leg
+wh 5
+map
+########################
+#4444444444444444444444#
+#4444444444444444444444#
+#4444444444444444444444#
+#......................#
+#......................#
+#......................#
+#......................#
+#......................#
+#......................#
+#......................#
+#......................#
+#......................#
+##########.xx.##########
+end
+spot e at=12,12.4
+spot s at=20.4,2.6
+key x door underfoot:l 0
+put pipe 3 4.8 0
+put pipe 21 4.8 0
+put boiler 4 9 0
+put gear 18 11 0
+put pipe 14.4 5 0
+put lamp 9 12 0
+put rwindow 12 .9 2.8 r=1
+piston p1 0 2 5 0 at=8,5
+piston p2 0 2 4 2 at=19,5
+door shin:e 4 at=20,1,2,.8
+chest c1 pie at=2.5,2.5
+chest c2 gold*80 at=21.4,11.4
+foe f1 moth enc=moth,moth once at=16,8
+foe f2 walker enc=walker at=6,7.6 once if ch1hold
+trig hold_lesson at=9,8.6,6,1.4 if !ch1hold
+@@ shin
+name Grandstride: The Shin
+theme brass
+music stride
+bt leg
+wh 7
+map
+##################
+#8888888888888888#
+#8888888888888888#
+#8888888888888888#
+#4444444444444444#
+#4444444444444444#
+#4444444444444444#
+#4444444444444444#
+#4444444444444444#
+#................#
+#................#
+#................#
+#................#
+#................#
+#................#
+#................#
+########.ee.######
+end
+spot e at=10,15.2
+spot t at=14.4,2.6
+key e door ankle:s 0
+put pipe 2 9.8 0
+put pipe 16 9.8 0
+put gear 9 14 0
+put pipe 9 4.8 2
+put boiler 3 13.6 0
+piston p1 0 4 6 0 at=5,10
+piston p2 2 4 5 1 at=13,5
+door mess:w 2 at=15,1,2,.8
+chest c1 tea*2 at=15,13
+chest c2 ground at=2.5,5.5
+foe f1 walker enc=walker,moth once at=12,12
+foe f2 sentry enc=sentry once at=8,7
+trig shin_in at=7,14,5,1.4 if !ch1shin
+@@ mess
+name Grandstride: The Mess Room
+theme brass
+music -
+bt leg
+map
+######################
+#....................#
+#....................#
+#....................#
+#....................#
+w....................e
+w....................e
+#....................#
+#....................#
+#....................#
+######################
+end
+spot w at=2,6
+spot f at=20,6
+key w door shin:t 0
+key e door loft:w 2
+put longtable 11 5.6 0 w=11
+put shelf 5 1.3 0
+put stove 9 1.6 0
+put shelf 14 1.3 0
+put rwindow 18 .9 1.4 r=.9
+put lamp 2 2 0
+npc c1 lam 0 held stay label=crew at=6.6,4.5
+npc c2 lam 0 held stay label=crew at=8.4,4.5
+npc c3 lam 0 held stay pose=laugh label=crewl at=10.2,4.5
+npc c4 lam 0 held stay label=crew at=12,4.5
+npc c5 lam 0 held stay label=crew at=13.8,4.5
+npc c6 lam 0 held stay label=crew at=15.6,4.5
+npc c7 lam 4 held stay label=crew at=7.4,7
+npc c8 lam 4 held stay label=crew at=9.4,7
+npc c9 lam 4 held stay label=crew at=13.2,7
+npc c10 lam 4 held stay label=crew at=15.2,7
+npc c11 lam 2 held stay label=crewp pose=reach at=9,2.8
+rest 5.6 at=11,5.4
+trig mess_in at=1,3,2.4,6 if !ch1mess
+@@ loft
+name Grandstride: The Gear Loft
+theme brass
+music stride
+bt leg
+wh 5
+map
+########################
+#4444444444#...........#
+#4444444444#...........e
+#4444444444#...........e
+#..........#...........#
+#..........#...........#
+#..........#...........#
+#..........####..#######
+w......................#
+w......................#
+#......................#
+#......................#
+########################
+end
+spot w at=2,9
+spot x at=21.6,3
+key w door mess:f 6
+key e door knee:w 2
+put gear 14 11.4 0
+put gear 21 8.8 0
+put well 19 10.6 0
+put pipe 9.6 5.6 0
+put boiler 21.6 1.8 0
+put crates 2 11.6 0
+well at=19,10.6
+piston p1 0 2 4 0 at=4,5
+lever l1 loftgate then=loft_jolt at=8.6,2.4
+gate g1 2 loftgate at=16,7.5
+chest c1 gear at=2,2
+chest c2 pie*2 at=14,2
+foe f1 sentry enc=sentry,moth once at=9,10
+foe f2 walker enc=walker,walker once at=16,4.6
+trig loft_in at=1,7.6,2,3 if !ch1loft
+@@ knee
+name Grandstride: The Knee
+theme brass
+music stride
+bt knee
+map
+####################
+#..................#
+#..................#
+#..................#
+#..................#
+#..................#
+w..................#
+w..................#
+#..................#
+#..................#
+####################
+end
+spot w at=2,7
+key w door loft:x 6
+put rwindow 10 .9 1.7 r=1.6
+put bigchair 10 3.6 0
+put console 5 2 0
+put console 15 2 0
+put pipe 1.8 1.8 0
+put pipe 18.2 1.8 0
+put gear 17 9 0
+npc brask bra 4 at=14,3.6 stay if !ch1brask
+trig brask1 at=6,4.6,7,3 if !ch1brask
+@@ milkrest
+name The Milkmaid’s Rest
+theme field
+music road
+bt field
+map
+########################
+#......................#
+#......................#
+#......................#
+#......................#
+,......................#
+,......................#
+#......................#
+#......................#
+#......................#
+#......................#
+########################
+end
+spot a at=2,6
+key , door map milk on=,
+put house 18 3 0 w=5 d=3
+put tree 3 3 0
+put tree 8 2.4 0
+put fence 14 6.6 0 w=4
+put fence 21 6.6 0 w=3
+put bucket 15.6 5.6 0
+put wheat 5 9.4 0
+put wheat 6 9.4 0
+put wheat 7 9.4 0
+put wheat 5 10.2 0
+put wheat 6 10.2 0
+put flowers 11 10 0
+put well 20 9.6 0
+well at=20,9.6
+npc milkm mil 0 held stay label=milkheld at=14.4,5 if !ch1milk
+npc milkm2 mil 0 label=t_milk at=14.4,5 if ch1milk
+rest 2 at=14.4,5 if !ch1milk
+npc lull1 lul 2 at=11,6 label=t_lull stay if !ch1milk
+npc sev1 sev 2 at=9.6,7.4 label=t_sevm if !ch1milk
+trig milk_in at=5,3,3,8 if !ch1milk
