@@ -1,10 +1,93 @@
-__pycache__/
-*.pyc
+# Keep large media, builds, caches and personal files out of git.
+
+# Build output, engine binaries and packaged downloads
+out/
+builds/
+engine/
+*.pck
+*.x86_64
+*.exe
+*.zip
+*.tar
+*.tgz
+*.7z
+*.rar
+*.zst
+*.whl
+*.AppImage
+*.dmg
+*.apk
+
+# Large media: images, audio, video, fonts and art source files
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.bmp
+*.tga
+*.tif
+*.tiff
+*.ico
+*.psd
+*.kra
+*.xcf
+*.wav
+*.ogg
+*.mp3
+*.flac
+*.m4a
+*.aif
+*.aiff
+*.mid
+*.midi
+*.mp4
+*.mov
+*.webm
+*.mkv
+*.avi
+*.ttf
+*.otf
+*.woff
+*.woff2
+*.blend
+*.blend1
+*.fbx
+*.glb
+*.gltf
+
+# Godot caches and generated import data
 .godot/
 .import/
 *.import
-out/
+
+# Python caches and environments
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Research, uploads, scratch space and logs
+research/
+uploads/
 scratch/
+tmp/
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+
+# Secrets and personal settings
+.env
+.env.*
+*.pem
+*.key
+
+# OS and editor files
 .DS_Store
 Thumbs.db
-*.log
+desktop.ini
+.vscode/
+.idea/
